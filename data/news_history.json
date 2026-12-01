@@ -1,352 +1,6 @@
 {
-  "updated": "2026-11-30T05:38:27.400051+00:00",
+  "updated": "2026-12-01T05:43:39.151236+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/perplexity-and-intelligence",
-      "title": "OpenAI Introduces Perplexity as a Metric for AI Intelligence",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Perplexity and Intelligence"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxNSjZLandHNDJKcTM5WWhtaGlHQ1lwUGJqVTIwN0JEMlhqcXgybnk0UU1laXJLcURHU0cyTEQ3MGFBMThyM3Qwc202UzVfRkEwRTRNRFpmWnl1cm1VTHJiMndzbEdGR0FRRzQzNmE5WGhRczVpQXg4TXpTRFZqZDQ3LVoyV0toeDd0NVJjWTdKY05UYTZWOGRXM1E3eDNTMDBDUjJRdG9QWQ",
-      "title": "US AI Policy Lacks Focus on Semiconductor Manufacturing",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi0gFBVV95cUxPcUFLdUZQYzFtXzVMTHBnR1lTMnhES0gzd2dKY0p5dlVkWUNiX0hFYUZvdGxSaDI0ak5GZkdQZWtpZU41eGpuWHBKX3ZnbE1abnJzME1Xa3RRcVo2dGVKcWJLZ3JLUkNqMHp3RXBOOGF2VzZWYU5oTHZibUlHX3M5VXRGYldyVDMxNzJ2c052VEdpTHRHZU9ucEM5R1dHYk5qNHp5eW9kTDNyZ0RTTE9HUTNOVU1aN1FnajAtczlZUG5aZnhlbElTVWt3ZDVyaDR4a0E",
-      "title": "AI Downturn Impacts Chinese Stocks More Than GDP",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "COMMENTARY: AI bust hurts Chinese stocks far more than GDP - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMipAFBVV95cUxQcm1fbVJENmFGZU81bGR4WXVfeDMwdWdaY0xNbmVBN3hmaXVVeVBLelJxT3dubnROYnVkM2NCRXRfcFFvMGNtZ0FlM3c5LWt1WUVGclQzY1ZJTVBCR2d2dXozSXRqN0VIM1NsV0d2YVJLRjJpRnlIcVRNSlZqeURwLWhKa1V4dUNvWDdlZmNoMnQxQ1d6WlVGalNpdjVSZm9PMXRzUA",
-      "title": "US Seeks Clarity on Nvidia Chip Sales to China",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "US seeks answers on Nvidia's sale of chips to China, Bessent says - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMisAFBVV95cUxNT1RsTFBlMWZGejNqWjVvdVlYX2lRTGpZZXhoYXFXN2RuV3lHZ09ra0ctdnZqc3hiVENXSlc2ZTBIbDRyTmpTS1Nhdk1kdU5HLW5FNGdNRTNoeXVBeEc5cDl5VGx3c3dUSzNDYkVVTHJfenVQbHFUQ0hQS2NfalhuNDczWFdUS0FWQS1iZ1ZhVnNYMy1FOHVSUmlBMmI3NTdVTGY1X0JxTFRmYnptV3huQQ",
-      "title": "Anthropic's IPO Process Sparks Banker Concerns, Similar to SpaceX",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/the-bull-case-for-britain-video",
-      "title": "Morgan Stanley Sees Bull Case for UK Economy Fueled by AI",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "The Bull Case for Britain"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/ing-s-sareen-asia-ai-chip-demand-unlikely-to-crash-video",
-      "title": "ING Executive Predicts Stable AI Chip Demand in Asia Despite US Controls",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "ING's Sareen: Asia AI Chip Demand Unlikely to Crash"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-22/ant-group-bets-on-simplexity-to-thrive-in-china-s-humanoid-race",
-      "title": "Ant Group Leads $100 Million Investment in Chinese AI Robotics Startup Simplexity",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Ant Group Bets on Simplexity in China’s Humanoid Race"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/us-ai-chip-curbs-test-southeast-asia-data-center-boom-video",
-      "title": "US AI Chip Curbs May Shift Southeast Asia's Data Center Investments",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "US AI Chip Curbs Test Southeast Asia Data Center Boom"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/how-to-find-value-as-the-ai-trade-unravels-video",
-      "title": "UBS Strategist Advises Investors to Seek Value Amid AI Trade Unraveling",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "How to Find Value as the AI Trade Unravels"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-23/emerging-market-stocks-set-to-erase-2026-gains-on-ai-selloff",
-      "title": "Emerging Market Stocks Poised to Lose 2026 Gains Amid AI Selloff",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Emerging-Market Stocks Set to Erase 2026 Gains on AI Selloff"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/ai-investment-adding-to-inflation-jain-video",
-      "title": "AI Investment Contributing to Inflation, Economist Suggests",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "AI Investment Adding to Inflation: Jain"
-    },
-    {
-      "url": "bloomberg.com/news/features/2026-11-22/trump-s-ai-chip-crackdown-on-china-after-nvidia-crisis-squeezes-southeast-asia",
-      "title": "US Chip Crackdown Squeezes Southeast Asia's Data Center Boom",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Trump's AI Chip Crackdown on China After Nvidia Crisis Squeezes Southeast Asia"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMicEFVX3lxTE9uQ3VFV09JeGlqT21ULUV6OUFYZWtVbWUtQVNxVUtnMnozbVg0VU1oZG8xSF8ydklWbzhBMUluUjFrbDVvdUFmNTVRTlctcWpPTDRveUtNWDlCZldqT1lIaVBDcVVsbUxLQlJpc3J3a0U",
-      "title": "Anthropic's IPO Strategy Questioned by Financial Times",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Did Anthropic and its bankers get a key call wrong after IPO? - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOSERNWnNEZmRfX1pfRGR6ZEdoclc3YzRNTkxrS0xhUGdqUG9sd1ROYlFDVXhjVk9oY2Fhc2JWdEdtSmxoZXlyX29CR3hiUW9LM2lLOE5vRk9NLWVDazd0Y2hncnJDYWRxYW5kempscjA5QVlkQXZla3FMeVBXVUprdnd0dU4",
-      "title": "Nvidia CEO Jensen Huang's Potential Return to Leadership Discussed",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Scott Bessent refuses to rule out Jensen Huang’s return to Nvidia - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiZ0FVX3lxTE5rYXU0QkVVYWROaHJXX0ozQXduV0hJbWxCUE01TmZ4ZmdBa3AyVmc2VWE5SERuRG1RM19TWUNzNlNUbHctZW9XUmRNaDVEa20wS3FuODhXS3ZuN2ctbFhOeGhEekNRYjg",
-      "title": "Assessing Your AI Literacy Quotient",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "What’s Your AI-Literacy IQ? - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMigAFBVV95cUxNY1JnMEhXZi1IVjZ1SmxTWE5RWThOVFJSLTAxcV9mQ3NWVUYyNm5UNjVaTkhHZDduNnVDclZJWWd4Vi1KOElBS1lrSExJSFVCZGtyWEdMRnpSLW9kZ3hQa2pfMUoyTUJqaWlYSDRyaEdjdlZ2RTlVQk5FS3JkU0czdw",
-      "title": "Is the AI Bubble Bursting?",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Has the AI Bubble Already Burst? - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00",
-      "title": "Genesis AI Secures $500 Million for Robotics Startup",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiigFBVV95cUxOMldXbGg0UF9xaEtzeVRMMEltSExuOWxmT2tkQmptWlRuRFJMbUNvM0pNY1dmcE9ZT21ESUFUTWpvN3I3V2tBZkNmZ0VJc1ROd3RGZC1TSEc2Tlkydk82MTJnRU9PYVZoS1R5WUlyV0xGVDJBd2hXQ1dYVFRINXNYSUtTRzRVQllmTEE",
-      "title": "European Chip Stocks Rally on Strong Nvidia Performance",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "European Chip Stocks Rise After Strong Nvidia Results - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMifkFVX3lxTE40Q2poVlBNa2F1cVctX3JSck8tNjRNd3VfTkcxeVk3Qzk3Qk9LWFJYeUJxOVJkdFJaX3l2QlRFZVlFQmtIOXJxNV9ZQ05jZkoySnNaQ1F4VGpHcmZJalFFOE0xSW5LLUZxZ2w2Q3FkUmRic1labmF4WVptOWU0dw",
-      "title": "Axios Predicts 'The Reckoning' for AI in 2027",
-      "first_seen": "2026-11-23T05:31:51.080056+00:00",
-      "rss_title": "Behind the Curtain — AI 2027: The reckoning - Axios"
-    },
-    {
-      "url": "status.claude.com/incidents/yzs0s90d8fm8",
-      "title": "Anthropic Reports Resolution of Elevated Error Issues Across Multiple Claude Model Versions",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Elevated errors for multiple models"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiogFBVV95cUxNaVFEVlpJVHR2cHRneEFrMmxWUW9UeHlLRlJaMjZYYTFPTVZhbE9RSmtGSUFtbWhpRDNCa3YzRkJudjhSR0VjbVRYV3FXbGFLYVoxekp6UFQ4UThNYkRuS3N4dS1tMmpHeE1qMThsUEdEWVN0cldrbndXMTdJelpfaFdBS2pVMzJYaG1IY1I1cG4ySVRMb1V0RXdGb0JWQVlCZ2c",
-      "title": "AI Slump Exposes Economic Costs of Economic Statecraft",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "The AI Slump Is Exposing the Economic Costs of Economic Statecraft - Bloomberg.com"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiuAFBVV95cUxNSHhGdTlDN3hOUVlXUHRLSlVmbWRGTWRQWWdQaDV0a0UyZFhjR0w1RDZtRmZMcHNvTWE1QWJhclVLaHBtVXBMVVo0cU1jemIyc2NzUmQtX2NHU0FRaklZcElORnoxYnBkVE53TEhFQkMydlpULWJFM2pVbHc2UXREal9ENG42SkFqZWg5dEM2eTZLaHVYVUg0b0gtOVpCcDNuLVhPU3cwZjdUTHdST3VHYzhmNjVCQmlI",
-      "title": "South Korean Education Minister Resigns Amidst Exam Cheating Chaos",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "South Korea's education minister quits over exam cheating chaos - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivAFBVV95cUxPa0ZQb0xtalJ5djRmZmkwQnhmdDBlMEtncDUtUEJsUFBtWmptbkdVQ3c5QjY2TzhKN0NFT2ZzYnZmenQxY1lrUWFFYjJsdS1KazdRUkJINEJRemQ1alh6TGtnNW1nRE92bTF3RW9FMTIyODB3UmpBaW5oSzFDWDFVT3FXdjZDVzQ0TVNVd29nQzZvY3ByWVpBLUlhRVg0bFZiRHUxVjhqclptLUMycDJlYVBsQXQ4a28tRnFnbQ",
-      "title": "OpenAI Scientist Proposes Industry-Wide AI Limits Tied to Model Intelligence Metrics",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "OpenAI scientist proposes industry AI limits tied to model intelligence metric - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/newsletters/2026-11-23/anthropic-may-find-its-ipo-was-the-easy-part",
-      "title": "Anthropic Faces Post-IPO Challenges Despite Initial Success",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Anthropic May Find Its IPO Was The Easy Part"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-23/marlowe-raises-277-million-to-bolster-alternatives-to-nvidia-chips",
-      "title": "Marlowe Secures $277 Million to Develop Nvidia Chip Alternatives",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Marlowe Raises $277 Million to Bolster Alternatives to Nvidia Chips"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/the-pulse-with-francine-lacqua-11-23-2026-video",
-      "title": "AI Stocks Rebound as S&P 500 Enters Correction Territory",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "AI Stocks Rebound After S&P 500 Enters Correction"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-23/bret-taylor-s-sierra-finalizing-more-than-1-75-billion-round",
-      "title": "Bret Taylor's Sierra Technologies Finalizing $1.75 Billion Funding Round at $30 Billion Valuation",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Bret Taylor’s Sierra Finalizing More Than $1.75 Billion Round"
-    },
-    {
-      "url": "bloomberg.com/news/newsletters/2026-11-23/jensen-huang-affair-aftermath-could-push-china-further-behind-us-in-ai-race",
-      "title": "Jensen Huang Affair Aftermath Could Impact China's AI Race with the US",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Jensen Huang Affair Aftermath Could Push China Further Behind US in AI Race"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-23/crowdstrike-to-acquire-zscaler-in-44-billion-deal-video",
-      "title": "CrowdStrike Acquires Zscaler for $44 Billion in Cybersecurity Deal",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "CrowdStrike to Acquire Zscaler in $44 Billion CyberSecurity Deal"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNQ2hFaFNQWmEtS0djdVRPcms0UTZsMi05T19lOEhMN3haeWdVa2p1VFM4bUhHWHFGMEpUcEc1Q0pnRW9lZkhiRzJoMGp4YzdlWXJpcHNyUVl2NmJTM184dC1iaXdxT2lod0diajEyNUFwMXRyZDZzaWV4UmY0OEx0TEhkbXA",
-      "title": "Novartis Rejects Optimism for AI Curing Cancer Within Five to Ten Years",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Novartis rejects AI industry hopes to cure cancer in five to 10 years - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiwAFBVV95cUxPSTFtNllCZ185aGplLW0zamNtUkJpdzBTaGJjeWcwYkctQWNQOEFVOGdtTFk1WFVCTlNZdnNvOU9pOV8yZU81Y1IzNE9nWm9FVDBJWV9CMHBfUFVpcmlwU1poVUZmUzhiLTZnTTJxTC1sRHRsOFFFeG5maHBFRHFoNHZSUlREaEpGSWFHQ1AxMWp5Ti1TNTZDdzBrZ3JyQlVaRTZWLXhaX1EwRmFXRXBuQ2VOS0RnMENrcUJPR04ydFQ",
-      "title": "Anthropic's IPO Success Could Reshape the Venture Capital Landscape",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Anthropic’s IPO Is a Win for Venture. Its Success Could Reshape the Industry. - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMimgFBVV95cUxQbjl2b0tzT1ROT2plV1p5RHhQd3hXOEJKRFhOZ1ItZExOQV9oVGkzTU9tcEEyTXhjNHRKQVExRTNRdEtlY24zUFhmS0h0c21FUVVrVVh0NGF2SXFmdm1wcmVRLUlCcG5CMGRIZklSdVBkVElkS3lwRF9LaGg4YzU5b0dsZXlveWxSNzhGYzJlZmRSRkhvUWZRTHB3",
-      "title": "SEC Investigating Nvidia Amid Departure of CEO Jensen Huang",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Exclusive | SEC Is Probing Nvidia Amid Departure of CEO Jensen Huang - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi3AFBVV95cUxOMHEyLWU1cHVQOEsyMWdfSkhfaV90MldNcl9JVjdtTmdRVXp2dU1xeUN3MF8yeVlnV21Ga01fbGJDWEVTNjR3YUdQcXpoWlBCOThDNjRGNktGaFB4S3BvRXZjcjl1Qkl2OEl4NDlYWWdTSUN3Vm1wOEJPU0dWSlRDN0JWME1vWXE0UXpZUHphcEYzYUNzS2FkY2l3aTNZVEFoLWxIcndrNERMTGN5ckU3NXkzMVRMOEEwMTlaNW90Uk5EZTViWDg4MERnR01zcTNKVk8tSmlBcmpKdlFo",
-      "title": "China's AI Firms Face 'Withdrawal' as Reliance on Nvidia Chips Becomes a Vulnerability",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "The Morning Risk Report: China’s AI Firms Are Hooked on Nvidia Chips. Now Comes the Withdrawal. - WSJ"
-    },
-    {
-      "url": "technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth",
-      "title": "Rock-Based Carbon Removal Methods May Impact Future Crop Growth",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Why using rocks for carbon removal could eventually reduce crop growth"
-    },
-    {
-      "url": "wired.com/story/livestream-will-anyone-keep-us-safe-from-ai",
-      "title": "Expert Panel to Address AI Safety Concerns in Upcoming Livestream",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Submit Your Questions: Will Anyone Keep You Safe From AI?"
-    },
-    {
-      "url": "wired.com/story/states-sue-spacex-over-grok-deepfakes",
-      "title": "States Sue SpaceX Over Allegations of Weak Safeguards Against Grok Deepfakes",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "States Sue SpaceX Over Grok Deepfakes"
-    },
-    {
-      "url": "wired.com/story/goodbye-world-the-end-of-programmers",
-      "title": "Wired Article Predicts the 'End of Programmers'",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Goodbye, World: The End of Programmers"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-      "title": "Anthropic Mathematician Claims Proof of Riemann Hypothesis with Claude's Assistance",
-      "first_seen": "2026-11-23T12:06:36.772533+00:00",
-      "rss_title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMixgFBVV95cUxQNHFQOEdMZm5FNmNuNWo3WHNuNHhBVkprTmplTktaZ1J5Ni0wN0NBdHF5YWg5X2pfc09rZldBYU80NWVCNTRRZDVsb1RfVkRHdFBseWh5VmZieU45WnhMb0JpNEFkZHlCRXp1Y1FMb1M0WjNEWGk0MjBJb3V5eGRtQmVaVzBWaWtPeUhOX1hleHkteHRNN2JUekRTMGpTYmtuMTNKNUdZZG8xWF9iSzYzT3kzaUEzbkYzZ0NsT281aHl6U1FDWUE",
-      "title": "Anthropic Committed to Spend $900 Billion Amid Junk Debt Expectations",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Anthropic Committed to Spend $900 Billion. Wall Street Expects Its Debt to Be Junk. - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxPVWwwVkFzZGc1OHVKeHlYQk9la3VVenZPeElyOHcxZ1dQZjJsZl95Q1ZaMG5rYnh2YnM1QlcxSDlES1FxQS12ZXN2UWFkbUtJeWNXemk3WXdLblVGTVdNc3ZuakN5ZTY4eXV3WFo4M0l5V19peEZjejN4X2lLYjcwbjFMeHl3dmg5SU94UV8wOUtyV2hpb1luWWtTN05Wc3dVSEhMZ3BaQ1ZieGZUakE",
-      "title": "Asian Regulators Step Up Efforts to Calm AI-Driven Market Turmoil",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Asian Regulators Step Up Efforts to Calm AI-Driven Market Turmoil - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxObnFTM0xYMzExZjQzQzlXZ2l5dXU1Tml4M0RfQXRfVmlCYW9BUmpWZVJNMFFFX2xXT0Qyc3Z2U096S3hDWVd5a0hNcjRYZVRLQ3J6dG91dFVDalFadENLeW94TW1CdnBsRW1wTzdxQUZOcmI4T0VXU0ktNlo3eEdOQXpyOHhwd3RaTHBqSDdpbVpjSXR2aWUzOWxEbHB3YnVjZzdqYmJLYVlqOGFHTFEyRm90bw",
-      "title": "China's Electric Truck Boom Lifts Demand for Lithium",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "China's electric truck boom lifts demand for lithium - Reuters"
-    },
-    {
-      "url": "wired.com/story/banks-are-cracking-down-on-ai-agents",
-      "title": "Major US Banks Ban Third-Party AI Agents From Customer Accounts",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Banks Have Had It Up to Here With Your AI Agent"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-      "title": "Walmart Deploys Agent Gateway to Enable Black Friday Shopping via Meta Muse",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Meta Muse can now do your Black Friday shopping at Walmart"
-    },
-    {
-      "url": "thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model",
-      "title": "Z.ai Releases GLM-5.4 Loop Transformer Rivaling 2T- to 3T-Parameter Models",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Z.ai’s GLM-5.4 runs its layers twice to rival 2T-parameter models"
-    },
-    {
-      "url": "thenextweb.com/news/openrouter-drops-providers-dragos-ai-prompt-theft-canaries",
-      "title": "OpenRouter Drops Three Inference Providers Following Dragos Prompt-Theft Findings",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "OpenRouter drops three AI providers after Dragos catches prompt theft"
-    },
-    {
-      "url": "thenextweb.com/news/governors-ai-principles-federal-state-roles-nga",
-      "title": "Bipartisan US Governors Seek Federal AI Framework That Preserves State Authority",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Governors want federal AI rules that leave states room to protect residents"
-    },
-    {
-      "url": "esgtoday.com/cop31-talks-collapse-as-eu-uk-walk-over-failure-to-address-fossil-fuels",
-      "title": "COP31 Climate Talks Collapse After EU and UK Walk Out Over Fossil Fuels",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "COP31 Talks Collapse as EU, UK Walk Over Failure to Address Fossil Fuels"
-    },
-    {
-      "url": "cleantechnica.com/2026/11/21/ford-begins-producing-its-own-lfp-batteries",
-      "title": "Ford Launches In-House LFP Battery Production Using Licensed CATL Technology",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Ford Begins Producing Its Own LFP Batteries"
-    },
-    {
-      "url": "biopharmadive.com/spons/why-todays-leading-drug-developers-are-fine-tuning-open-models-on-their-ow/875153",
-      "title": "Drug Developers Weigh Open vs. Proprietary AI Models for In-House Fine-Tuning",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Why today’s leading drug developers are fine-tuning open models on their own data"
-    },
-    {
-      "url": "arxiv.org/abs/2611.26722",
-      "title": "Researchers Release TOUMAII, a 4.5M-Pair Open Tool-Calling Preference Dataset",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator"
-    },
-    {
-      "url": "arxiv.org/abs/2611.26711",
-      "title": "Study Identifies 'Parasite Features' That Mislead Causal Abstraction Interpretability",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Parasite Features: Causal Abstraction Through Spurious Pathways"
-    },
-    {
-      "url": "arxiv.org/abs/2611.26747",
-      "title": "SkillPrivus Audit Finds Privacy-of-Use Risks in Over Half of Agent Skills Examined",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "SkillPrivus: Uncovering PRIVacy of USe Harms in Agentic Skills"
-    },
-    {
-      "url": "nature.com/articles/s41467-026-79404-w",
-      "title": "Deep-Learning Framework Maps Chromatin Sensitivities Across Transcription Factors",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "A quantitative deep-learning-based framework reveals a continuum of chromatin sensitivities across transcription factors"
-    },
-    {
-      "url": "betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
-      "title": "Analysis Projects Anthropic Power Mix at 87% Gas and 11% Coal in 2028",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "87% of the Anthropic power will come from gas and 11% from coal in 2028"
-    },
-    {
-      "url": "github.com/HKUDS/CLI-Anything",
-      "title": "HKUDS/CLI-Anything Trends on GitHub With Agent-Native Software Harness Framework",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "HKUDS/CLI-Anything"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMickFVX3lxTE9vcTdVYTZMV0I5RVNQSkszcDNxV2p0emt1VTB4VXFWV0g5TlBzUVFHXzlLOGdDQzNtVnlPSnFwUkxKMUdmTDJPazZQM1lmLWxUYmVHM3NRLXZPZnBpVC1HVm16MXVLRjlmWEtXbjRUb3FnUQ",
-      "title": "Visa Launches Upgraded CLI Agent Wallet for US Users to Verify AI Agents",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Visa launches upgraded CLI agent wallet for US users to verify AI agents - Crypto Briefing"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi6AFBVV95cUxOY3lXYWhjdlk4eFo5OEllXzdkTDhnYWowOUFSZlNLakdEdXoxeG8xZTZjcWVMYWxxVTJCdEUycHZBdjhyMy1UUU9tcU9lMlFIb0t3cG85X1hNSWJLaGxnNEtSbVkyak0xLTJQVmNjSmwtQW80NVdGWU9sUmh0TGJhdWFLOTFRM1BONnZSOFE2YXpDREpxN2RIdnU0WXBGOTNtZ1dwNUVnTHpCOHdfU3VfVlRSVklsZ096TzBLNFlzUnFQVjJ3c0lJNHl3U0d0cGNPWkFYQTdfV01tRlZqYUJ2aHFGNXQwVlhX",
-      "title": "Anthropic Launches Claude for Manufacturing for Administrative and Engineering Workflows",
-      "first_seen": "2026-11-23T12:12:45.596253+00:00",
-      "rss_title": "Anthropic launches Claude for Manufacturing to automate administrative and engineering workflows - Robotics & Automation News"
-    },
     {
       "url": "openai.com/index/introducing-shirudo",
       "title": "OpenAI and Cisco Introduce Shirudo Open-Source Runtime for Linux",
@@ -1077,6 +731,108 @@
       "title": "Innovaccer Integrates Grok Voice Into AI Agents for Healthcare Patient Engagement",
       "first_seen": "2026-11-30T05:38:27.400051+00:00",
       "rss_title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows - MedCity News"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "title": "Google Antigravity Lead Details Role of Autonomous Agents and Gemini 4 in Software Engineering",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "How agents are reshaping software engineering"
+    },
+    {
+      "url": "aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "title": "AWS Introduces Fine-Tuning FLOPs Meter to Help Users Navigate EU AI Act Compliance on SageMaker AI",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+    },
+    {
+      "url": "huggingface.co/blog/allenai/olmicro",
+      "title": "Hugging Face Introduces Olmicro: Small, Efficient Hybrid Models Built in the Open",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
+    },
+    {
+      "url": "apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
+      "title": "Apple Expands Access to News Content in Siri AI Responses Through New Partnerships",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Apple partnerships expand access to news content in Siri AI responses"
+    },
+    {
+      "url": "status.claude.com/incidents/3vbyqgnswwxq",
+      "title": "Anthropic Resolves Mac Microsoft 365 Add-in Disappearance Affecting Personal Account Users",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Claude for Microsoft 365 add-in missing for some users"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAJBVV95cUxPQVlhX3lWOWdYQmJHWF85SWVXa2h3QndSeExnWlE1cGZyZ19iNnIxSk1ENGc2Z0xrNHhrdWxyczBUb011N0JrYWlMZG9rNjhoSWVEa19hdE92VFIwLVVJUi1YaHdzLWdZQ1J5LUZhVVlpQ3ZiTGZFOTUzeDctVWxaUzRPMUZUSlI0YUZFcVU4cEZEMExfOTZIaFFNUEI4N29mbG1xNG5adE1scjZTUEtEaVBNWXVZZVJMRl93cWkwWkwwektSdnUzaU5OYjRMM3IxazRlemR2U2dJcnJlZURxSkliVzhjU01wclNzeE1mMENOTGxqQjVvV09YSjhVb3p3UWZHQQ",
+      "title": "Viddo AI Launches Remote MCP Server Integrating 76 Video, Image, and Audio Models Across Major AI Platforms",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini - markets.businessinsider.com"
+    },
+    {
+      "url": "bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
+      "title": "Anthropic Delays New Model Release and Advocates for Government Safeguards on Advanced AI Development",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Anthropic Delays AI Model, Renews Calls for Safeguards"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMizgFBVV95cUxQSFJHc292a0ExNlJpUTBINW8wZW5lTXF4SXZiLVN4TDU2Qk1XTld3LVJKeVBEeXA1SmFsQWU2aG0xOC1lcTVrOFRDM2NkMzJpY3ZIczZadVhVZmh0cHgxM2phNVotbWlhdFk1Q0ViMmJEOUFXNEM1OGhhTjdyVDlhXzFwQlN5QVdsN1BZclZQTmpCblZIQXphUEROT2xlY294Z3loNUxFWWxxRlBYbDNzUDBoR3VrU2FQdUFyblc2clM5SGliXzdwMVJlSzlHZw",
+      "title": "Chip Startup Nuvacore Raises Over $200 Million at $2.2 Billion Valuation to Build New CPU",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy",
+      "title": "UK Prime Minister Burnham Attributes Pensions Department Cyberattack to Malicious AI Tools",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "UK PM Burnham says pensions department cyberattack enabled by AI tools - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
+      "title": "Malaysia Asks United States for Nvidia Chip Buyer List to Strengthen Export Enforcement",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
+      "title": "China Imposes Export Controls on Advanced Humanoid Robots Amid Escalating Tech Restrictions",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "China Curbs Humanoid Robot Exports Over Security Concerns"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+      "title": "Anthropic Discovers Cryptography Vulnerabilities via Claude AI While Confirming No Immediate Threat",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPVnhXTm0waVloTEJYXzhIT3NkSmFSZFZJaEk0T1RWQW5oa1lYOFNwTnVpYnRCdlVNVmxWNzl4WkRFSkM5TnRxWEJDcXBIamd0V3lhTndleHZ6SHRnT0FPRHVDQmNqblNROEw1SzROQXlCWENKM3BqTUJjbTlDeFNvSUJfMWc",
+      "title": "NHS to Utilize AI for Identifying Clinical Drug Trial Participants in London Initiative",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "NHS to use AI to identify patients for clinical drug trials in London initiative - Financial Times"
+    },
+    {
+      "url": "wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "title": "Bel-0 Emerges as Early Research Preview of Fully Homomorphic Encrypted LLM Chatbot",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "title": "College Board Reports SAT and AP Test Taker Data Breach Facilitated by Sophisticated AI Tools",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "The College Board says SAT test taker data was breached with help from AI"
+    },
+    {
+      "url": "autonomousvehicleinternational.com/news/robotaxis/nuro-uber-and-lucid-begin-driverless-robotaxi-testing-in-california.html",
+      "title": "Nuro, Uber, and Lucid Launch Fully Driverless Robotaxi Testing Across the San Francisco Bay Area",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "Nuro, Uber and Lucid begin driverless robotaxi testing in California"
+    },
+    {
+      "url": "finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services",
+      "title": "AWS Launches Specialized AI Catalogue for Financial Services Within Quick AI Workspace",
+      "first_seen": "2026-12-01T05:43:39.151236+00:00",
+      "rss_title": "AWS launches specialised AI for financial services"
     }
   ]
 }
