@@ -1,95 +1,6 @@
 {
-  "updated": "2026-12-01T05:43:39.151236+00:00",
+  "updated": "2026-12-02T05:32:59.760797+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/introducing-shirudo",
-      "title": "OpenAI and Cisco Introduce Shirudo Open-Source Runtime for Linux",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "OpenAI and Cisco introduce Shirudo"
-    },
-    {
-      "url": "blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "title": "Google Search Integrates Personal Intelligence with Apps and Wallet",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "A more tailored Google Search that’s uniquely yours"
-    },
-    {
-      "url": "deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-      "title": "Google DeepMind Applies Agent Teams to Quantum Algorithms for Fusion and Chemistry",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Finding faster quantum algorithms with agents and formal verification"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "title": "Amazon Bedrock Introduces Trusted Access API Featuring Anthropic Safeguards and Data Controls",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-24/malaysia-data-centers-us-blacklist",
-      "title": "Malaysia Directs Data Centers to Restrict Firms on US Trade Blacklist",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-24/us-blacklists-alibaba-owned-company-in-setback-to-ai-ambitions",
-      "title": "US Administration Blacklists Alibaba Singapore Subsidiary and Megaspeed Affiliates",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "US Blacklists Alibaba-Owned Company in Setback to AI Ambitions"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-23/openai-staffer-likely-captured-secrets-on-hidden-bug-us-says",
-      "title": "US Prosecutors Detail Evidence in OpenAI Office Bugging and Trade Secret Case",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "OpenAI Staffer Likely Captured Secrets on Hidden Bug, US Says"
-    },
-    {
-      "url": "wired.com/story/nvidia-is-powering-brain-computer-interfaces-now",
-      "title": "Paradromics Integrates Nvidia Hardware and Software to Process Brain-Computer Interface Data",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Nvidia Is Powering Brain-Computer Interfaces Now"
-    },
-    {
-      "url": "theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "title": "Nothing Announces Ear Note Wireless Earbuds Featuring AI Transcription and Summaries",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription"
-    },
-    {
-      "url": "engadget.com/2325684/anthropic-softens-its-data-retention-policy-for-mythos-and-fable-model-use",
-      "title": "Anthropic Relaxes Data Retention Policy for Mythos and Fable Model Enterprise Users",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Anthropic softens its data retention policy for Mythos and Fable model use"
-    },
-    {
-      "url": "thenextweb.com/news/child-safety-groups-amazon-ebay-ai-toys",
-      "title": "Child Safety Coalitions Petition Amazon and eBay to Halt Sales of AI-Powered Toys",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Over 150 child safety groups urge Amazon and eBay to drop AI toys"
-    },
-    {
-      "url": "thenextweb.com/news/sierra-1-75b-series-f-30b-valuation-ai-agents",
-      "title": "Sierra Secures $1.75 Billion at $30 Billion Valuation for AI Customer Service Agents",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "Sierra raises $1.75B at a $30B valuation for AI customer service agents"
-    },
-    {
-      "url": "thenextweb.com/news/ai-reskinning-creators-videos-copied-bbc",
-      "title": "BBC Investigation Reveals Pervasive 'Reskinning' of Creator Videos Using AI Deepfakes",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "AI copycats are cloning creators’ videos for millions of views, BBC finds"
-    },
-    {
-      "url": "therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio",
-      "title": "John Deere Integrates Orchard AI to Enhance Agricultural Technology Portfolio",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "How does Orchard AI fit into John Deere’s technology portfolio?"
-    },
-    {
-      "url": "autonomousvehicleinternational.com/news/robotaxis/california-dmv-ban-leads-waymo-to-pause-freeway-services.html",
-      "title": "California DMV Ban Forces Waymo to Temporarily Halt US Freeway Autonomous Services",
-      "first_seen": "2026-11-24T05:33:04.028218+00:00",
-      "rss_title": "California DMV ban leads Waymo to pause freeway services"
-    },
     {
       "url": "openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "title": "OpenAI's GPT-6 Models Demonstrate Intrinsic Protein-Design Capabilities",
@@ -833,6 +744,120 @@
       "title": "AWS Launches Specialized AI Catalogue for Financial Services Within Quick AI Workspace",
       "first_seen": "2026-12-01T05:43:39.151236+00:00",
       "rss_title": "AWS launches specialised AI for financial services"
+    },
+    {
+      "url": "openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS Expand Partnership at re:Invent for Enterprise AI and Cyber Defense",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "OpenAI and AWS expand partnership at re:Invent"
+    },
+    {
+      "url": "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "title": "CellGemma Aims to Predict Cell Responses and Accelerate Cancer Research",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+      "url": "blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "title": "NVIDIA Unveils Kyber Galaxy to Launch Vera Rubin Supercomputer Into Orbit in 2027",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+    },
+    {
+      "url": "blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "title": "NVIDIA Vera Rubin Platform Reaches General Availability on Amazon EC2",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
+    },
+    {
+      "url": "huggingface.co/blog/allenai/dr-tulu2",
+      "title": "DR Tulu 2 Introduced as Open Deep Research Agent Trained in Simulated Environments",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMi5gFBVV95cUxPUm5jamg4ZmtweF9lNzdSQnhhQ1ExdEliWUpkbmd2bi1IMVFUQTNYRjVuSjlJVUN5RS11ejRqMXIwakhFMlBiNEo3V3U2NXFFWGNDbkNXLUNlOVNSRWlpeVE5TWs3cWNLcThSeHFIb3N1cFVMY1Y4YUlXNDhlT2xkcm5BWmhxWlBCUmlXWkRaSXdXdFpEeExGM0VXZkpWbnYwRnZLd1VaX3haVVdoc1pJYlF3LXp4ZVRSckZfZDJCYi13SnQ1S0gwR0N6Y05PaFlncUxSRWhhcndCS2hUeFJXaUxoY25Xdw",
+      "title": "Lawmakers Demand DOJ Investigation Into Google AI Requirements for Students",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Casar, Jayapal, Balint Lead Demand for Department of Justice Investigation Into Google AI Requirements for Students - House.gov"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMivAFBVV95cUxPT1JRN2pqU2p6TGJDQWJ0alVkOU1saHM1U192amxyY0NxN3l4NlFyTXptYnJjLWxEV3ZaQUh6QVVDV1Nlems3VFFtZ2FHbS1hX1l1VnlxTzY3Tkh4UUNWVVhUV3lwczF2bXhjTUN2OUgtZ2lYQy0tSHR1bHZwcjhkTFVjTXNZd1hRSndvX3lkcTEyYTVqZC1rd1VpR29ZN3ljeXllVEJ6YlJBQ3FtRzlqMmNLXy1Rdkk1VFNHdA",
+      "title": "Meta Makes $299 Charm AI Device Available to Order via Muse App",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Meta announces Charm AI device is available to order through Muse app for $299 - CNBC"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE",
+      "title": "Amazon Releases Open-Weight AI Model Ahead of Potential China Crackdown",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMikgFBVV95cUxOVVgwNFN5QlVFemNQY3JndGVJSmhvMVl4cUZtWnZpMzgta005Zk5Xbkx1RVdpU2ZKS1RyeXZ3X24xR0p1NXAwQTVYQXFfWW5xU0s1ckRFQXVvT215MkEyZGFLT2xfMkJ0Y0tRNVJQRjNTVXRyT0xhT1pZc3MtbnBISllURkNKaWZLSlh6aGxrbG9SZw",
+      "title": "Baidu Opens Image-to-Vector Model Built on DeepSeek-OCR",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Baidu opens image-to-vector model built on DeepSeek-OCR - TechNode"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+      "title": "Nvidia CEO Jensen Huang Testifies Under Oath That AI Chips Were Diverted to China",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOeVhPa0ljcUs3MGNxbkxKWWd3ejRMNmxsZW41ZHNOcTZScjZTVG41MDdqb3V3R0JhR2dGTmwyRnlHSmlHdmJXN29MUG9tSl9EYnFQYWZub2VPejExTTQ5U05PRVR0VnRLdmZGd0FsTm16UmNjWG5TN2hnX21mQWNSNDBJZUc",
+      "title": "UK Watchdog Says OpenAI Frontier Models Take Major Step in Cyber Capability",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPYmV6Ql82MmpuUXNxZlNUY1dhUTNqSlBmNGJOdkpXT0FDZVlqUDdEYXRNTjNqMktBZ2VPN0FPemNfaHBxTXNTTDJ2Z25rbWloQkc3Xzg2dTVkYlFyWVpEb1daZWdYZ1gwaHpaZWoyMDc1Sk1COWxKUHpWbXd0RWxWNVBZMWY",
+      "title": "OpenAI Faces Growing Investor Doubts Over Valuation and Cash Requirements",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMisAFBVV95cUxPZ3VhVlFTOEdKLTRuMmNkUHlSX3g5Y3BjTGxQeVg4WWkwbi1jWFY3ZTRRN0FRc0ZZNlVvRW5zckFhV2FySzBqOFZJLTgwSjB2QkQzbVRKQVU4VUMyYW53N2hfM0MzVUtDclowSE9mVlVaamhEelVkc3pkTnp1WXRfdjJYVi1sQ3BXYTVlajJXamZrd0VqWmJzTnVHTWxMS0RsbWRvOXVob0pfdnBIYnNreQ",
+      "title": "Insurer ASR Nederland Projects 15% Workforce Reduction Over Three Years With AI",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirAFBVV95cUxPbXgyZ2hnMHFSV25fNU5UenoyU0lwRk1YbWlQUzNGRTJVbTJqMFFNS21XTjZ0azhqRzhrdlZEaU4xQmU3TVFPZ1ZXTUtyNDN6cmdiWWwwaE9MdnZlUnlETzRzZ0JFYWdSUGlFUG9QMElUa0h4cXFLMU5KSTZDd3dtYmF4RXVzd09VMTk4bDlnb3cxRjl6c2M2djlUblVpMUMyMnZSSWpFY0ZibTNZ",
+      "title": "Nvidia to Supply Over 200,000 Chips to Israel Amid Expanded U.S. Mideast Exports",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMibEFVX3lxTE9jb1lUX2pxSWJ5cWc0VVZCR3NvZHBRQThsZVA0azNnQmNsUzloTDhjcUMzZjllWS1uNVUtTEJpZ1pMQnh3YnE1X1l0S3oyc0ZPa18xWDdjRXVlWUtaZnBLNThIMHNOdVZUUGdfNg",
+      "title": "New FBI Program Targets AI-Driven Cyberattacks",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Exclusive: New FBI program targets AI cyberattacks - Axios"
+    },
+    {
+      "url": "arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+      "title": "Valve Cancels February Steam Next Fest Amid Surge of AI Slop Submissions",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
+    },
+    {
+      "url": "arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "title": "Amazon Re-Enters Productivity Software With AI Agents for Documents and Spreadsheets",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Amazon takes another shot at productivity software, this time with AI agents"
+    },
+    {
+      "url": "wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
+      "title": "Neuralink Wins FDA Approval for First U.S. Pivotal Brain Implant Trial",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race"
+    },
+    {
+      "url": "theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "title": "Google Reportedly Plans to Transform Search Into a Personal Knowledge Agent",
+      "first_seen": "2026-12-02T05:32:59.760797+00:00",
+      "rss_title": "Google reportedly plans to ‘fundamentally shift’ Search with AI"
     }
   ]
 }
