@@ -1,120 +1,6 @@
 {
-  "updated": "2026-12-03T05:36:14.499071+00:00",
+  "updated": "2026-12-04T05:32:49.890101+00:00",
   "entries": [
-    {
-      "url": "deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-      "title": "Google DeepMind Introduces Mass Spec Skills for Google Antigravity to Identify Molecules",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity"
-    },
-    {
-      "url": "huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "title": "Hugging Face Blog Examines Where Scientists Draw the Line on AI Agents",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Where scientists draw the line on AI agents"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNb2g1bERMSlZJUWZRQ0hCcURVVUJnUXRxZWlGNDVORlE0Yko1RkNXZE10VW1EUnpsQUxUOXl0Ulg0bjlzUXRNcGpleDdDWXJoVEJuUld2ZHRrb3prOWdQMnI4ZUVPZ1JyeGprUG5nNmFxMENkckE5amRqbkxkZ1Rid2VfUmrSAYoBQVVfeXFMT0pGcEgwaDgwQU9OVUh3R0QyWGNTVXVIVVJkbEY5Yi1qMG1vS3d2b1dva3pJRzE2YUdpUEVsa3Naalc0ZXJfTmpxZTNEZnRyVFk1V0dPeW9MSHNJdEJhUjhnV3IyVWZQVWdXQlo2aUU5Q21VQTB4T0R3RDJ4c2RKQVVXbGc2cGVacjRB",
-      "title": "Saudi National in OpenAI Bugging Case Released on Bond Despite DOJ Opposition",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Saudi national in OpenAI bugging case is out on bond after DOJ tries to block release - CNBC"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiggFBVV95cUxOLVR2OXI5dkJUZ2U5UXNvWllBeTJXVGVyaG9ZZmhqLWFXcXVGNFdoRE9sTnhLaXVyZkZLQWZQVndpNnJtRzJiWmRiLWRKNThfQlZCRXd4dWliUndRVzV3M3Jib0hFc2tIUjhpMEdKLWJhcmpWV1UxdHFXRWlTNU9UN2dn",
-      "title": "Rival AI Leaders Push Back Against Anthropic Vision on Human Agency",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Rival AI leaders push back against Anthropic vision of surrendering human agency to AI - Axios"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiuwFBVV95cUxNb1ZBby1iVDJnTmJwX3hDYWJpU2lxTUdLTHdlWHFqRHJUcmtTOWFuQkFRTlUyZTJBcGdNMWR3N3d1YlJIV05kWk1mU21JSDZmSVpZR1BlanpqRzFXSkg3NkxkeElWcHM0Q2Y4eFJKb3Fha29XakxYNFJ4cXExZHo4MFVDOHdDbENrQWs0d0lqQ3Z5cEVDRVBQR1hNNWZxSmhiUll4NFg1amZlU01oWm9fN2hkUFBBNkdKT21v",
-      "title": "S&P Places Nvidia Rating on Downgrade Watch Over Board Governance Concerns",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxNVk5uRnprd285MEw5V2prcHR6bXljVGN4cUZuOHA4eHJUZkFzOVFnS1QtYnZaal8yYUYxa0t1cW84WjVzQWpub0czSGxUblh3STB6WnZxcThWZUxNRDk2emliZ0tfTmk5U3YxY3FZRXdEYWNyb2VMTmlkZE5RNWZHOS12OWdjSkpNdzhGU0Z4NWo3VmpSZHNXWGNJZUFpZjl2T2xuUkRKRXBpOTFqVFdFLXFvV0xHd1czWDFKbFU3OWFGU21B",
-      "title": "US Authorizes SpaceX to Deploy 1 Million Satellites for Orbital Data Centers",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-26/xpeng-says-its-humanoid-robot-will-cost-the-same-as-an-ev",
-      "title": "Xpeng Plans Second-Quarter Public Launch of Humanoid Robot Priced Like an EV",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Xpeng Says Its Humanoid Robot Will Cost the Same as an EV"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix",
-      "title": "Huawei Prepares Next-Gen High-Bandwidth Memory Chip to Challenge Samsung and SK Hynix",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Huawei Teases Next-Gen AI Memory Chip to Take On Samsung, Hynix"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOQ3FPSGJQTVhoMEZQb1luaFY2US1lMkpsRDI3a1h5NGtZVTktM0FxS1lSb0g5NEh5NVhHdGJCM2JYSXdHcEE5VUN0akVCLU9sOFV4dWpDZF9kUUQydEs4VlJzUjk1aGJWVWloaWs0ZUtLRDUwLVNJUDZldUdlQnc2ZmMtbGQ",
-      "title": "EU Plans €50 Billion Tech Fund to Narrow Gap With US and China",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "EU plans €50bn tech fund to close gap with US and China - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiowFBVV95cUxObk5GZm9mdm5WV1hxX3JqcnkyeEdaWTdPRmpuUnRvQ3NDSnQ3b0VXbEFUMjNXQVpGQ2dZRlJWTzczbzZsbHprRHFpUzhadnpUQU5GRlppYU01MkV2RzV1LTJVcnNvd3ZCSDhpdHlqTU5oMjJvLUwzTGNTR3Y5VlRvc29IdnhtSUhKQ3NOcE1NNjl5ekFqeng1ZHJ2QzRCTFJTbXJZ",
-      "title": "Dell Raises Financial Outlook as Server Demand Doubles Revenue",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Dell Lifts Outlook as Revenue Doubles on Server Demand - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMixgFBVV95cUxQbXJXdFVUTFZpNnl3SlJWbU9iV0ZaOGh1QUVUR1o5WjYtOXhwb3M1NUROaFFTb3NpOUJRZ1ROZ2Y0NlVlOWhwb0htcUY3SV9hYlRmZnMxT2Rnc21UMUlmazQwZk50TF9SY0U2enpKTzQ1a1hwbTY2aGlLbmM3Z0xkODBrQWg1YVdSREgtMjRKR1JHUk1RN3hrZjEwNmZpUk5EZktvRFVNdklzVzl5R0x0Mlh4Q3k2UmoxY203SFU3R1kwWDBQUnc",
-      "title": "Copper Prices Slump Amid AI Market Volatility While Physical Supply Stays Tight",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight - WSJ"
-    },
-    {
-      "url": "technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems",
-      "title": "AI-Driven Requests Strain Small US Municipal Open Records Systems",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "AI is straining America’s open records systems"
-    },
-    {
-      "url": "wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid",
-      "title": "Machine Learning and Crowdsourced Data Advance Airplane Turbulence Prediction",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long"
-    },
-    {
-      "url": "theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "title": "Amazon in Talks to Lift Block on Meta's Muse AI Shopping Agent",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "Amazon is reportedly in talks to end Muse AI shopping block"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "title": "The New York Times Warns Freelance Photographers Against Photoshop's 2027 AI Update",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "The New York Times warns photographers not to update Photoshop over AI features"
-    },
-    {
-      "url": "engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories",
-      "title": "State Attorneys General Seek to Block Character.AI From Auctioning User Chat Histories",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "State AGs are trying to stop Character.AI from auctioning off users' chat histories"
-    },
-    {
-      "url": "thenextweb.com/news/elevenlabs-33bn-valuation-funding-talks-2027",
-      "title": "ElevenLabs Reportedly Targets $33 Billion Valuation in Early 2027 Funding Talks",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "ElevenLabs is in early talks to raise at a $33B valuation, Bloomberg says"
-    },
-    {
-      "url": "thenextweb.com/news/openai-private-inference-testing-customers",
-      "title": "OpenAI Begins Alpha Testing Confidential Computing Feature Private Inference",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "OpenAI is testing a way to shield business prompts while its models run"
-    },
-    {
-      "url": "finextra.com/newsarticle/48804/commerzventures-launches-50m-fund-for-ai-fintechs",
-      "title": "CommerzVentures Launches €50 Million Fund for Early-Stage AI Fintech Startups",
-      "first_seen": "2026-11-26T05:33:18.530162+00:00",
-      "rss_title": "CommerzVentures launches €50m fund for AI fintechs"
-    },
     {
       "url": "huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -864,6 +750,113 @@
       "title": "Narrative Emerges From Stealth With $30 Million for AI Compliance Platform",
       "first_seen": "2026-12-03T05:36:14.499071+00:00",
       "rss_title": "Narrative raises $30 Million for AI-powered compliance judgement"
+    },
+    {
+      "url": "huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMizwFBVV95cUxQX1RnQ29MUE5JOXBpTnhUWmdNNkpHMjR6d0hBQ0dsYU00Rk9UT2F4YmhVOUN6ZDJXVFlIenZIRFhKMjJwMWwtNE95SWpNWkNteVZwVWEwTWJtNnRvRUFRLU14b0l2NEpWRWVZWTJDbDNidjVYenZlTlo0SW4yU0NuNkdYVWRLX3RQRmt3bFhkaE1POUxkaGJmVnhHT29UZWlEdW04cHJlSklmRVJyR0JYeXdEUVZnbUllVHNvOU1xbDZYRUp0N21lZkJmUUUyQm8",
+      "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "Google achieves approval for NATO restricted workloads across cloud and AI services - Google Cloud"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "AI startup Cognition valued at $78 billion in $3 billion funding round - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+      "title": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+      "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+      "title": "Largest ByteDance Data Center Outside China Faces Loan Delay",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+      "title": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ",
+      "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirwFBVV95cUxQN1V1aWlOSWE3SjMzbXJsRUotZElKaVo3QjdRMlNJN1RCcjdCaXN3Zm11ZVlDLVVkLVVfRkVpcFBQemdmWU1QNzBNdVdna1VPTU1BanlBMl9jUjJENERYVS1adFBObXlSRUtZRUs5YXNPZHFoMGtha0hYbzlXVmo1eHo1QmZYM001ejVDWmhfVGRMTDRRZmI4RGt5XzZRUWZRMkg2Q21oUU02ZV9xdkY4",
+      "title": "Character.ai to sell app and ongoing business for $24.7 million cash",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "Character.ai to sell app and ongoing business for $24.7 million cash - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiqAFBVV95cUxPSkVpYWdiZmhXX2kzZDIxdkFpRkg1eVowLUVlam9PUnRmZjFWYms1dWNpLXkyRC14Z1hOTExJUnBDb09NX25UMkt6clF6QzdPSGZQVTh0Ri04WnUyeTMtR3YtMTZZcmhHSkk5NEI2dVE5NFlDRVRNZHZ3V2tIWUdETHZ5VloxbUltRkpCWW90QjVZMDdlMTBUamgwTFpDMzBGeDJwbnlSTHE",
+      "title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipgFBVV95cUxObjVQQjdJN3JkYklGaG0zTGtwZ2VvNi0zem0tLVpDR3ZZc1R5dUQyTnZPdXNjSk9aVTV1THVtLXNHT3gtMW1NNWUzRUxneFR0RWhlZURCS2NicU5Td25tNHpOQTRoeHlscU5hS2xObTdXZFdUdzlrRU11RklfNDdLUDhXcE51RzdkczNZWkNPbmhFS1BzQ0VtZUo3dlVJTXVHRjdacmZn",
+      "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMitgFBVV95cUxNcjhoMktnYllxeGNONFRyVEczd3pCYVk4d3VsbjlSSjlLemEwVkp6UVJsMDFqdzk0cVBDWDBPcm51aTNoUmE5Tms0RjRPQzVzVU5oa3BrM09wOWdNRXBGWDhza0VmUkxnNUFaOVN4cXFQR2RJZ0JyUmNWazJaVFlaUnloeWc5YllOZ1loLThSaEJFcVpFTWFqVWdWUjViRGhOeGZtVGhfR2dESGtUalI1NWhhMnM0UQ",
+      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00",
+      "rss_title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It - WSJ"
+    },
+    {
+      "url": "theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "thenextweb.com/news/method-security-140m-series-b-1-4b-valuation-thrive-elad-gil",
+      "title": "Method Security raises $140M at a $1.4B valuation to scale AI cyber defence",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "thenextweb.com/news/salesforce-sov-omni-1-mini-open-weight-voice-agent-model",
+      "title": "Salesforce releases an open voice agent model built on Google’s Gemma",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
+    },
+    {
+      "url": "autonomousvehicleinternational.com/news/robotaxis/zoox-expands-robotaxi-service-in-san-francisco.html",
+      "title": "Zoox expands robotaxi service in San Francisco",
+      "first_seen": "2026-12-04T05:32:49.890101+00:00"
     }
   ]
 }
