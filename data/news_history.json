@@ -1,102 +1,6 @@
 {
-  "updated": "2026-12-05T05:40:19.163384+00:00",
+  "updated": "2026-12-06T05:33:49.717102+00:00",
   "entries": [
-    {
-      "url": "news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ",
-      "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00",
-      "rss_title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMitwFBVV95cUxNUUhZaXItb2lOYVhHRHBoUkpGZFM2Y0ZpQ1dSN3QwUnEyQlBKdmlRVG9fdFM5WS1UNm41dGZnRVhyY1FIbjBvOUNFWEREN1F4S1l1amVSUGFheGl4N1NNbk1ieF9HU3N0azQ1djN1bjA2RWhIc1VhVWVWb0RVbG1HMVlPbFQyb0N5N1ZLTUVZeXlxMDk4d3d0UHh1ajdZeWd3ekx5TU52Z3BDaXdhOU9uN3dtd1lLMXM",
-      "title": "SAP considers at least 10,000 job cuts in AI restructuring",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00",
-      "rss_title": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw",
-      "title": "US chip curbs and distillation crackdown threaten Chinese AI model development",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00",
-      "rss_title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-      "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-      "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-      "title": "Poland Signs $300 Million Palantir Deal to Use AI in Defense",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-11-27/black-friday-shoppers-turn-to-ai-bots-to-find-deals-video",
-      "title": "Black Friday Shoppers Turn to AI Bots to Find Deals",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi1wFBVV95cUxPMGtrQlF3TVNLeldkeWlpVXRtUl9IRktQWUREX19RUUltZ2JzWkNuRElUNl9tSHVmVW9PYWVmaVVzU3B1UkVrYjZIeGY1bGVhalZFWUFVb0hIUUJ2SVVjSTFwMk16WUpLVFI4ZXhhQ3hKUkY3T25BV05nckRIN0VLSlctWHFvRHozZ3V2S01ZMmh0a04tcE1QWkd1MTVLZmNvdWxpakQxbDdaMV9tVG9hYlRHcDZCYURNZVEtd0VsQ1ZDZ1hnRmpxSS13Qm5ORUlWaFkzNF9RMA",
-      "title": "Top EU development bank makes first-ever $330 million investment outside EU in Africa's rare-earth and critical minerals sector",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00",
-      "rss_title": "A top EU development bank makes its first-ever $330 million investment outside the EU in Africa’s richest country’s rare-earth and critical minerals sector - Business Insider Africa"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOcXdGeU02TjRKZTRpRDFCVlRzemxUYkdnRHdJS0NoMlgzaFV3Q1J4MFNnTnphNlhqS0JhbDRPbU4zbjc5VTFiV3o2RkpWTDJhOUZlOWF6SkJaTUc3aVVTcUhpTXNCLWVtRmtDQlI3VGpIeHFxemR0MkhQSGI4NEJBajY1dE_SAYoBQVVfeXFMT0R0RURoZHN3bEIzdk5TaDJOOWhheW5vS1V1UFJXeUZSWWZxbGFyVlBwTTR2VDRVUG9wU2ZndWdNYmg2NU1Na0ZZU1pEMUV1SEJ3dzhmMzMwQnpidlUxNG5xVFRDSHhpWU5XcVNETU9IempSeDFMRENwZGVNcUl3X2o3bDUzZHJnWGVB",
-      "title": "Latin America has the copper and energy the AI build-out needs, with infrastructure as the test",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00",
-      "rss_title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test - CNBC"
-    },
-    {
-      "url": "wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "engadget.com/2329851/la-school-district-blocks-google-ai-search-features",
-      "title": "LA school district blocks Google's AI search features",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/neura-robotics-gym-aragon-spain-costa-group",
-      "title": "NEURA plans a robot training gym in Spain with Aragón’s government",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/google-data-centre-wallonia-halt-farciennes-permit",
-      "title": "Belgium’s Wallonia halts Google data centre after permit was revoked",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "therobotreport.com/gxo-doubling-down-on-robotics-in-2027",
-      "title": "GXO doubling down on robotics in 2027",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "finextra.com/newsarticle/48825/truelayer-and-papa-johns-transact-ai-powered-agentic-pay-by-bank-payment",
-      "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "nature.com/articles/s42256-026-01330-9",
-      "title": "Generating proteins with complex functions",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "nature.com/articles/d41586-026-03849-8",
-      "title": "Why the incoming US Congress should ban the development of self-improving AI",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00"
-    },
-    {
-      "url": "github.com/cursor/plugins",
-      "title": "Cursor Releases Open-Source Plugin Specification and Marketplace Repository",
-      "first_seen": "2026-11-28T05:35:43.017899+00:00",
-      "rss_title": "cursor/plugins"
-    },
     {
       "url": "news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR",
       "title": "Cisco, OpenAI Launch Project to Safeguard Agentic AI",
@@ -861,6 +765,125 @@
       "title": "New York Financial Regulator Probes Customer-Facing AI Use Across Banks and Fintechs",
       "first_seen": "2026-12-05T05:40:19.163384+00:00",
       "rss_title": "New York regulator seeks details of AI use in financial services"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw",
+      "title": "King Charles and tech giants set out principles for human-centred AI",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "King Charles and tech giants set out principles for human-centred AI - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw",
+      "title": "Few clients report cost savings from law firms' AI use",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Few clients report cost savings from law firms' AI use - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiwwFBVV95cUxPNWhEY1p2N0t3VURfZFpITVhIQjk1S1hBX3o3djBPLUhOcEQ2X3VpUTFTX2VGdU5mWkZqZkhRWmZWS0FJb2tPM1o1TnhORm10S1dnLU5Ga1hsV3k1MFpSdEtLdHZDcnlpMFJwWjA5VzFselpaekFNZnZOeW5seXJzNDFRVlBSeGhfRVZBZk9PR1R1cl9aVnFKZ1JCUnlaaWt5ZWhMSjU4M2dGX0N1WVNBaVY2MEpBbklrRFlvM1NzWXZRX3M",
+      "title": "Portugal could attract $28 billion in data centre investment by 2032, industry says",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Portugal could attract $28 billion in data centre investment by 2032, industry says - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+      "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+      "title": "Google's $10 Million Spirit Airlines Data Deal Highlights AI Privacy Alarms",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Why Growing AI Adoption Raises Alarms About Privacy"
+    },
+    {
+      "url": "bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
+      "title": "Nvidia’s Legal Risks Grow as Shares Slide Despite Strong AI Chip Demand",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Nvidia’s Legal Risks Grow as Shares Slide"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQQWJ0UmdJd3VTTXFaUC1JelpqRTU4V1daWElFRmRfVzh0YTVydU00bGRmM2ZuZXhMeDlFNTM0QkxVVjUwOG1KRzFqX1dCOVRHakJuc3VkV09RRzlHWm9VSnVGUW9JdGl6V2NITFY4c0U1Q2RYRTJaVGJ2ajZQRHhzRmlET3o",
+      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’ - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMisgFBVV95cUxQVVJ3emx0WDBDMEc3Ti1PbnpmMXVSTmdiOW9rRldKbFhhbnptWG0xWHRxQzhXSk1oYlpBVmVpMGlleVdhV2FuLTlwTTRja0ltMXoyMVJxb01DTFdSSEZQRG1ONWQ1OWhUaXdDVGlkcHZFTEVqRU9fRkIwQUFPcENockVKMUU4Z1ZuMlNoa0ZGTE5sZXRqQWJ6MF9wTldodVBSZzdhR0w0VDl4YkZYMkpVUUdn",
+      "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipgFBVV95cUxPZEYyUFlXbXY1ZXlsSWljVl8takJqWEIyWHRpTEhnZnM1WmxPWHB1WjN2WFEwRTZKX1RYS281aTFQeHpkQWFSaFgtZFY0SFcyNk4yRWd1WThOMm9vekhhQURxMzJtMlV2U0xnUTlSYVc2c2pCUGZmbXJfOXFoOTJTUnJodkl1NjhwMnR6eUJ3bllnX3lSbXhRT0R3LWlOdzBMN3MzV0tR",
+      "title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMikAFBVV95cUxOUF9lb2dNby1jZHg3YUx6dWo2OU5mSGRaWTUzR3BqSnF3ZkVoNk1xTE41elZpM240UklqLV9VOTZtc0hnMHMtc3JPTGdKT1V4Yi1ZSWFxUGdwSERDTGI4b1hxTzIzOWhRWGg2T3pPc19KVDlUVHdvUnItTDZaeVJXMkZDQzFSYnVzMkJ4MHowcTQ",
+      "title": "Walmart, United and More Under FTC Investigation for Surveillance Pricing",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Why Walmart, United And More Are Under FTC Investigation For Surveillance Pricing - Engadget"
+    },
+    {
+      "url": "arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge",
+      "title": "Robot Dogs and Drones Win DARPA's Disaster Triage Challenge",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Robot dogs and drones win DARPA's disaster triage challenge"
+    },
+    {
+      "url": "thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch",
+      "title": "China Proposes Mandatory National Ethics Standard Requiring Emotional Off-Switch on Humanoid Robots",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "China wants humanoid robots to have a one-click off switch for emotions"
+    },
+    {
+      "url": "thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
+      "title": "IBM Open-Sources CoFrNets Architecture to Build Models with 30% to 50% Fewer Parameters",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters"
+    },
+    {
+      "url": "autonomousvehicleinternational.com/news/safety/empiric-earth-launches-open-weight-autonomy-and-safety-model-trained-on-110000-hours-of-video.html",
+      "title": "Empiric Earth Releases Open-Weight BADAS 3 Autonomy Safety Model Trained on 110,000 Hours of Video",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Empiric Earth launches open weight autonomy and safety model trained on 110,000 hours of video"
+    },
+    {
+      "url": "autonomousvehicleinternational.com/news/trucks/plusai-and-t2-to-bring-level-4-autonomous-trucks-to-japan.html",
+      "title": "PlusAI and T2 Partner to Deploy Level 4 Autonomous Trucks on Japanese Highways",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "PlusAI and T2 to bring Level 4 autonomous trucks to Japan"
+    },
+    {
+      "url": "esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
+      "title": "EU Commission Approves €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas",
+      "title": "Motional Launches Fully Driverless Robotaxi Rides on Uber in Las Vegas",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas"
+    },
+    {
+      "url": "biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399",
+      "title": "Google Launches MedGemma 2 Open Health AI Model for Clinical Developers",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Google deepens clinical AI push with new open model for developers"
+    },
+    {
+      "url": "mining.com/critical-metals-completes-pilot-plant-build-at-tanbreez-rare-earth-project-in-greenland",
+      "title": "Critical Metals Completes Pilot Plant Build at Greenland's Tanbreez Rare Earth Project",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "Critical Metals completes pilot plant build at Tanbreez rare earth project in Greenland"
+    },
+    {
+      "url": "nature.com/articles/d41586-026-03994-0",
+      "title": "OpenAI Claims Another Maths Breakthrough as Poincaré Conjecture Falls to AI",
+      "first_seen": "2026-12-06T05:33:49.717102+00:00",
+      "rss_title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI"
     }
   ]
 }
