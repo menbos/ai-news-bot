@@ -1,108 +1,6 @@
 {
-  "updated": "2026-12-08T05:33:56.918046+00:00",
+  "updated": "2026-12-09T05:34:43.615666+00:00",
   "entries": [
-    {
-      "url": "blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "title": "Google Antigravity Lead Details Role of Autonomous Agents and Gemini 4 in Software Engineering",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "How agents are reshaping software engineering"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "title": "AWS Introduces Fine-Tuning FLOPs Meter to Help Users Navigate EU AI Act Compliance on SageMaker AI",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
-    },
-    {
-      "url": "huggingface.co/blog/allenai/olmicro",
-      "title": "Hugging Face Introduces Olmicro: Small, Efficient Hybrid Models Built in the Open",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
-    },
-    {
-      "url": "apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses",
-      "title": "Apple Expands Access to News Content in Siri AI Responses Through New Partnerships",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Apple partnerships expand access to news content in Siri AI responses"
-    },
-    {
-      "url": "status.claude.com/incidents/3vbyqgnswwxq",
-      "title": "Anthropic Resolves Mac Microsoft 365 Add-in Disappearance Affecting Personal Account Users",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Claude for Microsoft 365 add-in missing for some users"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAJBVV95cUxPQVlhX3lWOWdYQmJHWF85SWVXa2h3QndSeExnWlE1cGZyZ19iNnIxSk1ENGc2Z0xrNHhrdWxyczBUb011N0JrYWlMZG9rNjhoSWVEa19hdE92VFIwLVVJUi1YaHdzLWdZQ1J5LUZhVVlpQ3ZiTGZFOTUzeDctVWxaUzRPMUZUSlI0YUZFcVU4cEZEMExfOTZIaFFNUEI4N29mbG1xNG5adE1scjZTUEtEaVBNWXVZZVJMRl93cWkwWkwwektSdnUzaU5OYjRMM3IxazRlemR2U2dJcnJlZURxSkliVzhjU01wclNzeE1mMENOTGxqQjVvV09YSjhVb3p3UWZHQQ",
-      "title": "Viddo AI Launches Remote MCP Server Integrating 76 Video, Image, and Audio Models Across Major AI Platforms",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini - markets.businessinsider.com"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
-      "title": "Anthropic Delays New Model Release and Advocates for Government Safeguards on Advanced AI Development",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Anthropic Delays AI Model, Renews Calls for Safeguards"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMizgFBVV95cUxQSFJHc292a0ExNlJpUTBINW8wZW5lTXF4SXZiLVN4TDU2Qk1XTld3LVJKeVBEeXA1SmFsQWU2aG0xOC1lcTVrOFRDM2NkMzJpY3ZIczZadVhVZmh0cHgxM2phNVotbWlhdFk1Q0ViMmJEOUFXNEM1OGhhTjdyVDlhXzFwQlN5QVdsN1BZclZQTmpCblZIQXphUEROT2xlY294Z3loNUxFWWxxRlBYbDNzUDBoR3VrU2FQdUFyblc2clM5SGliXzdwMVJlSzlHZw",
-      "title": "Chip Startup Nuvacore Raises Over $200 Million at $2.2 Billion Valuation to Build New CPU",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy",
-      "title": "UK Prime Minister Burnham Attributes Pensions Department Cyberattack to Malicious AI Tools",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "UK PM Burnham says pensions department cyberattack enabled by AI tools - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
-      "title": "Malaysia Asks United States for Nvidia Chip Buyer List to Strengthen Export Enforcement",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Malaysia Asks US for Nvidia Chip Buyer List to Aid Enforcement"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
-      "title": "China Imposes Export Controls on Advanced Humanoid Robots Amid Escalating Tech Restrictions",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "China Curbs Humanoid Robot Exports Over Security Concerns"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-      "title": "Anthropic Discovers Cryptography Vulnerabilities via Claude AI While Confirming No Immediate Threat",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPVnhXTm0waVloTEJYXzhIT3NkSmFSZFZJaEk0T1RWQW5oa1lYOFNwTnVpYnRCdlVNVmxWNzl4WkRFSkM5TnRxWEJDcXBIamd0V3lhTndleHZ6SHRnT0FPRHVDQmNqblNROEw1SzROQXlCWENKM3BqTUJjbTlDeFNvSUJfMWc",
-      "title": "NHS to Utilize AI for Identifying Clinical Drug Trial Participants in London Initiative",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "NHS to use AI to identify patients for clinical drug trials in London initiative - Financial Times"
-    },
-    {
-      "url": "wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
-      "title": "Bel-0 Emerges as Early Research Preview of Fully Homomorphic Encrypted LLM Chatbot",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "title": "College Board Reports SAT and AP Test Taker Data Breach Facilitated by Sophisticated AI Tools",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "The College Board says SAT test taker data was breached with help from AI"
-    },
-    {
-      "url": "autonomousvehicleinternational.com/news/robotaxis/nuro-uber-and-lucid-begin-driverless-robotaxi-testing-in-california.html",
-      "title": "Nuro, Uber, and Lucid Launch Fully Driverless Robotaxi Testing Across the San Francisco Bay Area",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "Nuro, Uber and Lucid begin driverless robotaxi testing in California"
-    },
-    {
-      "url": "finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services",
-      "title": "AWS Launches Specialized AI Catalogue for Financial Services Within Quick AI Workspace",
-      "first_seen": "2026-12-01T05:43:39.151236+00:00",
-      "rss_title": "AWS launches specialised AI for financial services"
-    },
     {
       "url": "openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI and AWS Expand Partnership at re:Invent for Enterprise AI and Cyber Defense",
@@ -885,6 +783,126 @@
       "title": "NSA Weighs New Restrictions on AI-Powered Cryptography Work",
       "first_seen": "2026-12-08T05:33:56.918046+00:00",
       "rss_title": "NSA weighing restrictions on AI-powered cryptography work"
+    },
+    {
+      "url": "openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium Expands Multiyear Access to OpenAI Models and Engineering Expertise",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Millennium expands access to OpenAI models and expertise"
+    },
+    {
+      "url": "blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "title": "Google Integrates Nano Banana 3 Image Generation and Editing Into Search",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
+    },
+    {
+      "url": "blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+      "title": "Microsoft Calls for Urgent AI Safety Action Amid Instruction Defiance and Cyber Risks",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "AI safety can’t wait—We need bold action now to protect the public"
+    },
+    {
+      "url": "huggingface.co/blog/allenai/specter3",
+      "title": "SPECTER3 Introduces Embeddings for Scientific Search and Patent Retrieval",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "SPECTER3: Embeddings for scientific search and patent retrieval"
+    },
+    {
+      "url": "nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+      "title": "NIST Finalizes Privacy Framework Version 1.1 to Align With Cybersecurity Standards",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA",
+      "title": "Meta Launches Muse AI Agent in the European Union",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Meta launches Muse AI agent in EU - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNM2xRNVRNRFpNVldWWG93U3NMRnJRcXRNS0xOUmU2WVFReDQ2bW5OTzh6VFZaZGxYWU1nOUxjQ3R4MWo3R2ZhbFE1NzNUeC0wRGJScEVJN2kxU1lGSklPR0ZCRmNrTDJlVmNTQ0FSN1Q3UUFkQ1Z0eE5LZGVDUWZfM3BuLWM",
+      "title": "New York Times Sues SpaceX Over Alleged Grok Copyright Breaches",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "New York Times sues SpaceX over alleged Grok copyright breaches - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw",
+      "title": "Anthropic Restricts Claude AI Models From Breaking Cryptography",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Anthropic restricts Claude AI models from being used to break cryptography - CNBC"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw",
+      "title": "CIA Reportedly Sharing Secret Economic Intelligence With Top AI Companies",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc",
+      "title": "UK Plans to Extend Online Safety Law to Standalone AI Chatbots",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "UK plans to extend online safety law to standalone AI chatbots - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMivAFBVV95cUxQWF9kNko5Q2lMR2FUb1VHQ1RPdlhNWU56Y2pvY3QwX3AwVWp0LWluNjNLTk1QeTk4U1o3WUlvMmJEYzNTNkVUWE9RV3A0SDZEeXcxYWdITXJPSGVyT1ZPd0ZwZmdZRjBfaUY4SVFVYVYxQTNDSC1rTjYxR1JWOHU2RlJ1dWgyRUlWX21aLTc4NHd4cjM2VE8ydHBZNktSQVRSZ1JrYTk4cEJTVmlpNEVVZnI4LVd0MDZmelZSeQ",
+      "title": "Japan Targets 20 GW of New AI Data Centre Capacity by 2035",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ",
+      "title": "AI Data Startup Datology Raises $100 Million at $1 Billion Valuation",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+      "title": "Samsung Agrees to Acquire Cooling Maker Modexus for $14.5 Billion in Data Center Push",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
+      "title": "ByteDance Overhauls Leadership Under Co-Founder Liang Rubo to Accelerate AI Efforts",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "ByteDance Reshuffles Leadership to Quicken AI Development"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ",
+      "title": "LSEG Backs Startup Reflexivity to Bring AI Agents to Trading Floors",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQcm5Ld2g0TE5feFR0dWwzYmVHTWlXU1d4b2d4SjBtVzlXVWQyeXIxdVNzQWRUbjFzcmhQU1F2Y250UzRIaXF3cnR5bHBzck0tMWRMM0k4RFhtdzdDbTF4OEo1WjFsQmEwOERTTGZRVTlCeXNvb3MxT0Z2Zk0wR1ducjJhdXk",
+      "title": "Nubank Plans to Open Banking Platform to Outside AI Agents Amid Industry Bans",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Nubank plans to open bank to outside agents, amid bans - Axios"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMinwFBVV95cUxQY1hyMWxTNHBhRVJSRDJMbjBjdUIydEVxd3hPV2pWdUlidFpLa3k3bnlFczZYY3dXcWRmNEJpbHVmWjY0WElFOXlEZkFFUE9HaHYxazZWLU5xMG45R2Ffem13Yi14cTN6eEwxNHBXUUtEaDdObEFkNEhGdlE2Ty1Tb1N5U29qTXpWcGhCNzBTeWtndE5pOGFTdlNOVUk3NHc",
+      "title": "Rio Tinto Commits $2.9 Billion to Bolster U.S. Copper Supply",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxQNU55WDBrUGZIU3ViTG1SSkpqanhKaVR5OFQ4MGxJa3M4MmFVR0pnaW9xZXJ1R3pubkt4WnQ5UUtLcy1UWm1vRjhWMWNnZkxyX05ka3ZfaXdKQTBrUl9jNzV0TWRvX2xzbm9qR3hkb3ZPcWVJQk5UXy1UWUlFVEVhakJ1MWtZYll3X3IyYjZLTXhOcnR0NFdsUXdvdFFKMW5wX1NpbTNNeS1oMnVEOHc",
+      "title": "Cohere Updates Open Source Transcription Model and Launches Nano Version",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Cohere updates its open source transcription model, launches a nano version - TechCrunch"
+    },
+    {
+      "url": "technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "title": "Niantic Spatial Unveils Vega AI Model for Rapid 3D Mapping of the Real World",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "The creator of Pokémon Go has built an AI model that mirrors the real world"
+    },
+    {
+      "url": "theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "title": "Canva Launches Cora AI Agent to Design Across Its Creative Platform",
+      "first_seen": "2026-12-09T05:34:43.615666+00:00",
+      "rss_title": "Canva’s new AI agent can design across its entire platform"
     }
   ]
 }
