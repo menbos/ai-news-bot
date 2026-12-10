@@ -1,120 +1,6 @@
 {
-  "updated": "2026-12-09T05:34:43.615666+00:00",
+  "updated": "2026-12-10T05:35:55.433029+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/openai-aws-reinvent-2026",
-      "title": "OpenAI and AWS Expand Partnership at re:Invent for Enterprise AI and Cyber Defense",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "OpenAI and AWS expand partnership at re:Invent"
-    },
-    {
-      "url": "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "title": "CellGemma Aims to Predict Cell Responses and Accelerate Cancer Research",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "CellGemma: Predicting cell responses to help accelerate cancer research"
-    },
-    {
-      "url": "blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
-      "title": "NVIDIA Unveils Kyber Galaxy to Launch Vera Rubin Supercomputer Into Orbit in 2027",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit"
-    },
-    {
-      "url": "blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
-      "title": "NVIDIA Vera Rubin Platform Reaches General Availability on Amazon EC2",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
-    },
-    {
-      "url": "huggingface.co/blog/allenai/dr-tulu2",
-      "title": "DR Tulu 2 Introduced as Open Deep Research Agent Trained in Simulated Environments",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi5gFBVV95cUxPUm5jamg4ZmtweF9lNzdSQnhhQ1ExdEliWUpkbmd2bi1IMVFUQTNYRjVuSjlJVUN5RS11ejRqMXIwakhFMlBiNEo3V3U2NXFFWGNDbkNXLUNlOVNSRWlpeVE5TWs3cWNLcThSeHFIb3N1cFVMY1Y4YUlXNDhlT2xkcm5BWmhxWlBCUmlXWkRaSXdXdFpEeExGM0VXZkpWbnYwRnZLd1VaX3haVVdoc1pJYlF3LXp4ZVRSckZfZDJCYi13SnQ1S0gwR0N6Y05PaFlncUxSRWhhcndCS2hUeFJXaUxoY25Xdw",
-      "title": "Lawmakers Demand DOJ Investigation Into Google AI Requirements for Students",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Casar, Jayapal, Balint Lead Demand for Department of Justice Investigation Into Google AI Requirements for Students - House.gov"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivAFBVV95cUxPT1JRN2pqU2p6TGJDQWJ0alVkOU1saHM1U192amxyY0NxN3l4NlFyTXptYnJjLWxEV3ZaQUh6QVVDV1Nlems3VFFtZ2FHbS1hX1l1VnlxTzY3Tkh4UUNWVVhUV3lwczF2bXhjTUN2OUgtZ2lYQy0tSHR1bHZwcjhkTFVjTXNZd1hRSndvX3lkcTEyYTVqZC1rd1VpR29ZN3ljeXllVEJ6YlJBQ3FtRzlqMmNLXy1Rdkk1VFNHdA",
-      "title": "Meta Makes $299 Charm AI Device Available to Order via Muse App",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Meta announces Charm AI device is available to order through Muse app for $299 - CNBC"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE",
-      "title": "Amazon Releases Open-Weight AI Model Ahead of Potential China Crackdown",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMikgFBVV95cUxOVVgwNFN5QlVFemNQY3JndGVJSmhvMVl4cUZtWnZpMzgta005Zk5Xbkx1RVdpU2ZKS1RyeXZ3X24xR0p1NXAwQTVYQXFfWW5xU0s1ckRFQXVvT215MkEyZGFLT2xfMkJ0Y0tRNVJQRjNTVXRyT0xhT1pZc3MtbnBISllURkNKaWZLSlh6aGxrbG9SZw",
-      "title": "Baidu Opens Image-to-Vector Model Built on DeepSeek-OCR",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Baidu opens image-to-vector model built on DeepSeek-OCR - TechNode"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-      "title": "Nvidia CEO Jensen Huang Testifies Under Oath That AI Chips Were Diverted to China",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOeVhPa0ljcUs3MGNxbkxKWWd3ejRMNmxsZW41ZHNOcTZScjZTVG41MDdqb3V3R0JhR2dGTmwyRnlHSmlHdmJXN29MUG9tSl9EYnFQYWZub2VPejExTTQ5U05PRVR0VnRLdmZGd0FsTm16UmNjWG5TN2hnX21mQWNSNDBJZUc",
-      "title": "UK Watchdog Says OpenAI Frontier Models Take Major Step in Cyber Capability",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPYmV6Ql82MmpuUXNxZlNUY1dhUTNqSlBmNGJOdkpXT0FDZVlqUDdEYXRNTjNqMktBZ2VPN0FPemNfaHBxTXNTTDJ2Z25rbWloQkc3Xzg2dTVkYlFyWVpEb1daZWdYZ1gwaHpaZWoyMDc1Sk1COWxKUHpWbXd0RWxWNVBZMWY",
-      "title": "OpenAI Faces Growing Investor Doubts Over Valuation and Cash Requirements",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMisAFBVV95cUxPZ3VhVlFTOEdKLTRuMmNkUHlSX3g5Y3BjTGxQeVg4WWkwbi1jWFY3ZTRRN0FRc0ZZNlVvRW5zckFhV2FySzBqOFZJLTgwSjB2QkQzbVRKQVU4VUMyYW53N2hfM0MzVUtDclowSE9mVlVaamhEelVkc3pkTnp1WXRfdjJYVi1sQ3BXYTVlajJXamZrd0VqWmJzTnVHTWxMS0RsbWRvOXVob0pfdnBIYnNreQ",
-      "title": "Insurer ASR Nederland Projects 15% Workforce Reduction Over Three Years With AI",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirAFBVV95cUxPbXgyZ2hnMHFSV25fNU5UenoyU0lwRk1YbWlQUzNGRTJVbTJqMFFNS21XTjZ0azhqRzhrdlZEaU4xQmU3TVFPZ1ZXTUtyNDN6cmdiWWwwaE9MdnZlUnlETzRzZ0JFYWdSUGlFUG9QMElUa0h4cXFLMU5KSTZDd3dtYmF4RXVzd09VMTk4bDlnb3cxRjl6c2M2djlUblVpMUMyMnZSSWpFY0ZibTNZ",
-      "title": "Nvidia to Supply Over 200,000 Chips to Israel Amid Expanded U.S. Mideast Exports",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMibEFVX3lxTE9jb1lUX2pxSWJ5cWc0VVZCR3NvZHBRQThsZVA0azNnQmNsUzloTDhjcUMzZjllWS1uNVUtTEJpZ1pMQnh3YnE1X1l0S3oyc0ZPa18xWDdjRXVlWUtaZnBLNThIMHNOdVZUUGdfNg",
-      "title": "New FBI Program Targets AI-Driven Cyberattacks",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Exclusive: New FBI program targets AI cyberattacks - Axios"
-    },
-    {
-      "url": "arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
-      "title": "Valve Cancels February Steam Next Fest Amid Surge of AI Slop Submissions",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
-    },
-    {
-      "url": "arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
-      "title": "Amazon Re-Enters Productivity Software With AI Agents for Documents and Spreadsheets",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Amazon takes another shot at productivity software, this time with AI agents"
-    },
-    {
-      "url": "wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
-      "title": "Neuralink Wins FDA Approval for First U.S. Pivotal Brain Implant Trial",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race"
-    },
-    {
-      "url": "theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "title": "Google Reportedly Plans to Transform Search Into a Personal Knowledge Agent",
-      "first_seen": "2026-12-02T05:32:59.760797+00:00",
-      "rss_title": "Google reportedly plans to ‘fundamentally shift’ Search with AI"
-    },
     {
       "url": "openai.com/index/joint-statement-post-quantum-cryptography",
       "title": "Major Tech and AI Firms Back U.S. Call for Post-Quantum Cryptography Adoption",
@@ -903,6 +789,126 @@
       "title": "Canva Launches Cora AI Agent to Design Across Its Creative Platform",
       "first_seen": "2026-12-09T05:34:43.615666+00:00",
       "rss_title": "Canva’s new AI agent can design across its entire platform"
+    },
+    {
+      "url": "openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot Partner to Introduce Violence Interventions in ChatGPT",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+    },
+    {
+      "url": "openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "OpenAI Publishes New Research on Resource Consumption of ChatGPT and Codex Queries",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "How much water and electricity does AI use?"
+    },
+    {
+      "url": "aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+      "title": "AWS Introduces AgentCore Payments for Safe Agentic E-Commerce Checkouts",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Enable safe agentic payments through your agent with AgentCore payments"
+    },
+    {
+      "url": "nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "title": "NIST Releases Draft Super Intelligence Risk Management Framework 2.0 for Public Comment",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMikgFBVV95cUxPSTJtWUwxc1B6MVUxeHdzSFJXanVGVFJBbXVFNHI2THkyQnNXTnpLNmJZYlU2MWY2Y3JtYWloc1BnR0xtM3VQR21aakVubzg0OHgxQm5lMFBjRHNOXzdYalplaVVQbjFHRE5IbXVMU2MybkpIbkpua05YLVhjU3ZOWGUtcUVzRy0yYmlKYzdGRWxBdw",
+      "title": "Lawmakers Urge Financial Stability Oversight Council Action on AI Threats",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability - U.S. House Committee on Financial Services Democrats (.gov)"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiuAFBVV95cUxQWldOQ1RDaGVwZzczb2JGcUdqc0EwXzBqSlZ4ejlxRE5wTnJ1Z2UzT1V1alluS2ExNVF2Z0hwU0M3OF9nb25MWWVZNC1rdG1aQ2oyYVFMTGhKTGNBbEJUWlhpRC03LWx6TFlBLWFDREpFaHV3T1VRRUdIWGFQQy1OaFZqazVOaUlRWElzSkpNX1RsVzhPcjdNM3Y0N1RHZlVLYVNMbmFZdGtSNVk2X2NRS0VaYnlXX2RJ",
+      "title": "Trump Meets with AI Advisers and Corporate Executives Regarding AI-Powered Hacks",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Trump meets with AI advisers, corporate executives about AI-powered hacks - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0",
+      "title": "AI Chip Export Controls Added to Defense Bill Amid Funding Deadlines",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals - CNBC"
+    },
+    {
+      "url": "bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
+      "title": "Nvidia Files Delayed 10-Q Disclosing Potential Taiwan Fines and Executive Pay Cuts",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Nvidia’s Delayed 10-Q Flags Possible Taiwan Fines"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+      "title": "Fitch Ratings Warns AI Infrastructure Debt Boom Increases Financial Contagion Risks",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n",
+      "title": "Broadcom Authorizes $20 Billion Share Buyback as AI Demand Drives Revenue Growth",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxNQWJxa1Bycmk3YjVMM1hlT01hNFBITGF3cW5CUzEtVTJ5V19YaEt1OUltS2RLM0doU3NibWMxMDVvR2V4eWtxb1dYOHJiVlI1eTlVaGtmaWJqYV9FcWhNOU04NWs3dEFsbjBRcl8tZm5fVEN3S0dpam1wWWVkOUNHYXpHREctZURWdmwxd183QUdzMDU1OEp1WlI0TjRYS1lrT1dNUm01RQ",
+      "title": "Nscale Cancels Planned Acquisition of AI Software Startup Anyscale",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Nscale Cans Planned Purchase of AI-Software Startup Anyscale - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMikAFBVV95cUxOZEJ0d1R6RzFyMDNfMnJ4NkNxMTBzVWRFSVBpNGNsTnhjdm0xSm9rVG9GRzNMZndZRFlpZTZ4bkZCc2tkaDJYMFNiWGo4VERvTXV0eG5JYzA1eUlVTElqSlRXR1RsczNrdDFlYmg1bjI0ZmJ5dEt5RU0xczlVTTY0elE1RnlJU25sbDRPZDEzSlo",
+      "title": "Meta Faces Antitrust Scrutiny from United Kingdom Regulators Over AI Agents",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMinAFBVV95cUxOZExMcDZXUDBFd1d4UnZ2YkFwczFsVnVrZi1hOUVOakV5c2FvUmpNUzViT3JSLVNQNTBMbG51eks3Q0czS3ZEM05lQXQ3WmVtLU45Zk5IWERoY1JNNmFiOFplbTNoNmtPRGV1VnlpUk1JNE04dzBtM0t6bm9vMWp6bHFQREV1TjFsOHhtVGQtM19rYUIxSUlrX1NvRHQ",
+      "title": "Path Robotics Secures Over $2B Valuation to Address Welder Shortages with AI",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Valued over $2B, Path Robotics tackles welder shortage with AI - Axios"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxNelR5dlZIOFJDV3VUSFZGRE9FbFZhc1ViQzhxTXBtSmVCeS12ZkRsMEcxeWZ5UDlnZXhVc3VOZ2IwR0ZHU3ZwT2NPNEoxWWFVZUVNU055SzNQMWdXTEE5bGVualF0NWNFVldtRHo0ajZxdHBDQUxVUkVVNkpnTHlxUkw4MUtoYS03cWNEbTYzNUY4ZlJQdHplRERfcFBka2o1Z2xBa1kyUFdHRy1NRk5Qd1pVUkhKWjQxX09jZHlpbGd2RURQ",
+      "title": "Meta Launches Muse Ember 1.1 Small Proprietary Model with Halved Per-Task Costs",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task costs in half - VentureBeat"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiowFBVV95cUxQNTF5dnNvRldaWjZFVEhLMC03c2xxT25MSl8zcmotZFZQQVVZTTFITmRPMWpXbHlXSjBodEE0Qm1PMWc2LXQ4LTNnWWVXVFZ1VmFZRDdKTlpsVHJDbnRZWHB5LUVURERnbFM1MWdJT3EtUUR6bkQ5cE4xakZDOVR0dnlHcjJsb20xbjRxLU9sZm5pUnUtWDFORDJQSVhnM2hnQi1Z",
+      "title": "White House, FDA, and State Officials Wrestle with Oversight Puzzle for Health AI",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight - STAT"
+    },
+    {
+      "url": "wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+      "title": "Security Firm Dragos Attributes US Water Utility Hacks to Simple, AI-Coded Malware",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded"
+    },
+    {
+      "url": "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction",
+      "title": "Missouri Senator Proposes First Republican-Led Federal Moratorium on AI Data Centers",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Missouri senator proposes a one-year moratorium on AI data center construction"
+    },
+    {
+      "url": "thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day",
+      "title": "Rivian Unveils Uber Robotaxi Partnership, Autonomy Rollout, and Claude Integration",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi"
+    },
+    {
+      "url": "thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges",
+      "title": "UK AI Security Institute Finds Moonshot's Kimi K3.1 Pro Matches Claude Mythos 5 in Hacking",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking"
+    },
+    {
+      "url": "finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets",
+      "title": "JPMorgan Chase Establishes AI Market Lab to Build Financial Foundation Models",
+      "first_seen": "2026-12-10T05:35:55.433029+00:00",
+      "rss_title": "JPMorgan creates AI lab to develop foundation models for financial markets"
     }
   ]
 }
