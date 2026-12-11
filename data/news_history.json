@@ -1,120 +1,6 @@
 {
-  "updated": "2026-12-10T05:35:55.433029+00:00",
+  "updated": "2026-12-11T05:34:21.375451+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/joint-statement-post-quantum-cryptography",
-      "title": "Major Tech and AI Firms Back U.S. Call for Post-Quantum Cryptography Adoption",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Joint statement on transition to post-quantum cryptography"
-    },
-    {
-      "url": "openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "title": "OpenAI Expands Proactive Dots Assistant Worldwide to ChatGPT Plus",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Bringing dots to more people in ChatGPT"
-    },
-    {
-      "url": "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "title": "Google DeepMind Adds Scientific Data Curation and Citation Verification to Google Antigravity",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Accurate scientific data curation and citation verification with Google Antigravity"
-    },
-    {
-      "url": "blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-      "title": "NVIDIA Unveils Open Humanoid Models, Safety-Certified Robot Chip, and Agile Robots Research Platform",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
-    },
-    {
-      "url": "blogs.nvidia.com/blog/genesis-mission-fusion-research",
-      "title": "NVIDIA Introduces cuPlasma CUDA-X Library to Accelerate Fusion Energy Simulation",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources"
-    },
-    {
-      "url": "huggingface.co/blog/allenai/molmoweb2",
-      "title": "MolmoWeb 2 Introduced to Advance Open Visual Web Agents With Reinforcement Learning",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw",
-      "title": "Gemini 4 Live and Gemini 4 Live Translate Introduced",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Introducing Gemini 4 Live and Gemini 4 Live Translate - blog.google"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi3wFBVV95cUxPYkNfRmNiaFNsZ1M1VHhpRHM3N0M2X2U5VE1nMU81X0lkVHBlZ1Y5NTliV0t2VTZyei1VQzRUUlhRZnlfQjV0OGUzMGN4ZG9IbGNvNVdFZXlHWVRfc2IxYU1wdVBoRDd5QUZUcTEwTnMxdWc1MUFHM21JbGZyQ3dnaHBmY0NlWWpNNWlTMEZTTkFoSy1aMVJvdDVXdmlJMldsUm1hcTRhMG14WHJWR2pua0g4dnlidWdza21EMVZxRHllZFhtNUlZX0I0dzdoZWhjekR6WG9wRTZQcmlidDBj",
-      "title": "Lawmakers Introduce Legislation Requiring Human Review of AI Health Insurance Denials",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Menendez, Chu, Landsman Introduce Legislation to Require Human Review of AI Health Insurance Denials - Congressman Rob Menendez (.gov)"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c",
-      "title": "Ex-Google Chief Scientist Jeff Dean's AI Startup Discovery Loop Raises $1.2 Billion Seed Round",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMixwFBVV95cUxOelp3SUFfSGY3ekJjcDZUNkF2WS1nZ3g3ZzhxN2plbWdOX0V3NDUxVi1UWUFSMmpkVFdxeWJ5a3RndEJxaTVqNVM2cGpmQm45a3RVT1FLd0U5Zk0xSHhsanNuQzR3TnlSNXU4Wk9NRnFRNFliZkk2Q1BBbnF1YmVkZ3hoSUg0eFlrZGJIUXhQdGlKR3VqYjJqOGl4V3JPbnhzMFVjbTlaZFVxT2UyTGpVZFVuOWRmZGg3dFFsVkVUUTB5QVBTM0NF",
-      "title": "Regulators Signal AI Companies Will Likely Face EU Financial Supervision",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "AI companies will likely come under EU financial supervision, regulators say - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-      "title": "Nvidia-Backed $3.1 Billion AI Chip Loan Encounters Lender Roadblocks",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNSGZVNEpyZDBRVXFrVFQ3X2RNWGx0ZjlNTFlOOFBEX3BMU3p4VU5nOGwzZXNCTHRqeFRpV09SQXFvREdua0RWTmdOV1N4ZTdEemlRNWFlYmFGV2J3X3ViVzJYOUhSUWx4QklVZThtSkd0R1FVbEJ0ZW4wb1NBUF96Y1dhS2g",
-      "title": "Flock Safety to Cut 28% of Workforce Amid AI Surveillance Backlash",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Flock Safety to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMilAFBVV95cUxNaFJxNkVKNTZPWUpoSmlsam9jTDFrX184M3lsQTlJZGNmck9aYXZ1MkVwVTYzRXN4R010b1I5amRTdUlmaGRVa19xaU9oVEtPYmJDNng5ZDc1MEE3MlN2b3ZhMEJ2LU5pVTY0VXB6dk15RkZRc1BRUjRnWlFPTnQyZ25OOW0wZGViMHRsZERUN0dyZjhF",
-      "title": "Micron CEO Expects Memory Supply Crunch to Continue Through 2028",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Micron CEO Still Sees Memory Crunch Lasting Through 2028 - WSJ"
-    },
-    {
-      "url": "wired.com/story/new-human-rights-complaint-targets-openais-emissions",
-      "title": "UN Human Rights Complaint Targets OpenAI Over Projected 2030 Emissions",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "New Human Rights Complaint Targets OpenAI’s Emissions"
-    },
-    {
-      "url": "theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "title": "Meta Blocks Unlabeled Realistic AI Content From Instagram and Facebook Recommendations",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations"
-    },
-    {
-      "url": "theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "title": "Google Rolls Out AI Training Opt-Out Setting That Preserves Search History",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Google will allow you to opt out of AI training without losing your search history"
-    },
-    {
-      "url": "thenextweb.com/news/amazon-removes-ai-toys-unapproved-brands-safety",
-      "title": "Amazon Removes Unapproved AI Toys and Mandates Pre-Approval After Safety Tests",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Amazon removes AI toys from unapproved brands after safety tests"
-    },
-    {
-      "url": "thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
-      "title": "Meta Nears Multi-Billion-Dollar Deals to Lease Google TPUs and Cloud Capacity",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Meta nears deals worth tens of billions to rent Google’s AI chips"
-    },
-    {
-      "url": "finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement",
-      "title": "Narrative Emerges From Stealth With $30 Million for AI Compliance Platform",
-      "first_seen": "2026-12-03T05:36:14.499071+00:00",
-      "rss_title": "Narrative raises $30 Million for AI-powered compliance judgement"
-    },
     {
       "url": "huggingface.co/blog/qwen4",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -909,6 +795,119 @@
       "title": "JPMorgan Chase Establishes AI Market Lab to Build Financial Foundation Models",
       "first_seen": "2026-12-10T05:35:55.433029+00:00",
       "rss_title": "JPMorgan creates AI lab to develop foundation models for financial markets"
+    },
+    {
+      "url": "openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": "OpenAI and Ligo Biosciences Unveil CryoAnalysisBench to Test AI on Molecular Reconstruction",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Reconstructing molecular structures with AI"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "title": "Google Updates SynthID Detector with C2PA Support and Launches Verify AI API",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "New updates to SynthID Detector"
+    },
+    {
+      "url": "deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "title": "Accurate, robust transcription for real-world audio",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00"
+    },
+    {
+      "url": "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "title": "Google DeepMind Introduces AlphaFold Kinome to Map Cellular Signaling",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w",
+      "title": "Anthropic Updates Alignment and AI R&D Risk Assessments from August Risk Report",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR",
+      "title": "Australia latest victim in global surge of AI-fuelled hacks",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Australia latest victim in global surge of AI-fuelled hacks - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ",
+      "title": "SpaceX says Arizona county approves supercomputer campus",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "SpaceX says Arizona county approves supercomputer campus - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw",
+      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "TSMC's November revenue jumps 63.5% y/y on AI demand - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
+      "title": "MiniMax Reveals Frontier Model Capabilities in Cryptography, Limits Early Access",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "MiniMax Says New AI Model Surprisingly Adept at Cryptography"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-11/smbc-mulls-1-billion-srt-to-hedge-asian-infrastructure-ai-risk",
+      "title": "SMBC Considers $1 Billion Risk Transfer to Hedge Asian Data Center and AI Loan Exposure",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "SMBC Mulls $1 Billion SRT to Hedge Asian Infrastructure, AI Risk"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+      "title": "Texas Power Grid Delays 18 AI Developments, Raising Data Center Buildout Concerns",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Texas Grid’s Delay of 18 Projects Risks Adding to AI Fears"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPWHY1TklWU2pORjZzS3JSSTRBNC1jY1pvMkFZc09zLXFaM08xZl90cWxVWTR6dkg3X0VKRUl5dzFtdTVOZ1F5Q19wLVNPcWcyQll4Nk1tb2tUN0lyN2NlQTEyNUs2WlpRMFFuSUh1dktvSmlkZG8yODlaX2F1aXk1bVp6ZXM",
+      "title": "EU to ensure nobody gets fired by an AI agent",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "EU to ensure nobody gets fired by an AI agent - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw",
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw",
+      "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw",
+      "title": "Google Launches AI Agent ‘Minis’ as Meta Brings Muse to Messenger",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger - TechCrunch"
+    },
+    {
+      "url": "arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+      "title": "Amazon Plans Mobile AI Gadgets for 2027, Hinting at Smart Glasses",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    },
+    {
+      "url": "theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title": "Nvidia to Retain Ownership of Cloud AI Systems to Combat Chip Smuggling, CEO Jensen Huang Says",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
+    },
+    {
+      "url": "thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure",
+      "title": "Black Forest Labs Acquires Mimic in Nine-Figure Deal to Enter Factory Robotics",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "FLUX maker Black Forest Labs moves into factory robots with Mimic deal"
+    },
+    {
+      "url": "thenextweb.com/news/amodei-libgen-torrenting-music-publishers-third-amended-complaint",
+      "title": "Music Publishers Seek Personal Liability Against Dario Amodei Over LibGen Torrenting",
+      "first_seen": "2026-12-11T05:34:21.375451+00:00",
+      "rss_title": "Publishers try again to hold Amodei personally liable for LibGen torrenting"
     }
   ]
 }
