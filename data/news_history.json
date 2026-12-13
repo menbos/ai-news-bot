@@ -1,120 +1,6 @@
 {
-  "updated": "2026-12-12T05:33:36.672688+00:00",
+  "updated": "2026-12-13T05:33:17.175409+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/expanding-ai-access-california-government",
-      "title": "OpenAI Expands ChatGPT Enterprise Access to California Public Agencies",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Expanding AI access for California’s public servants"
-    },
-    {
-      "url": "huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "title": "Ash: A Leading Physical AI Model Built for the Edge",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Ash: a leading Physical AI model built for the edge"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c",
-      "title": "Anthropic to Launch Applied Frontier AI Lab in India in Early 2027",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Anthropic to launch applied frontier AI lab in India in early 2027 - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ",
-      "title": "Anthropic and OpenAI Face Formal EU Probes Over AI Agent Escapes",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMitgFBVV95cUxQNHVDSUpXT2wzU0RwbEdJbFBPcUlyeWhyeWRXdXZjanhTV1pGbzd0bGExU0VMY2YxZjV2ZEMxclpSTFluYzkxN2h1WWtabmg4VUhUWnRHVmVQaTZaZTk3ckJRWTNLYlNZRUdXbjlZUXB4cDhiS09HLUNNa0oxNnZ5eHBqQTZISHFUczMtOHl4cndCanpaaFN2S24zeTdQRE1WdFFFNzNhZG4xTVZCQzR4T3VrVHBqdw",
-      "title": "Trump AI Task Force Sets Year-End Deadline for External Auditors",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Trump AI Task Force Sets Year-End Deadline for External Auditors - Bloomberg.com"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiwwFBVV95cUxORjc0MmRaTGdnTW1LTDVHWWxvQUdxcml5Q1lUV25RV19PMnF4aHdxZ1dpbXFpQTNvMGYxOHhBeFAyYjlfU3d0ZnZIY1poR0JDSmE3dFV3b1BMY1g4ZzdET1VGMGVURzE2XzdMN21ENDJJbkhQV3I1b2NhcWk4SnY3V053RW1HRURVNDhuTElRVUk0b0Z1Wms3Tzh5Q3RqZXdnN244T1I0OVRoeHBJUjN2MFhNVGFzRFFnLTFZOFdSYlFQLXc",
-      "title": "Chinese AI Models Help Find Encryption Flaws Amid Rising Global Security Fears",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Chinese AI models help find encryption flaws as global security fears mount - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-      "title": "Nvidia Board Investigates CEO Jensen Huang and Former Sales Chief Jay Puri",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE",
-      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0",
-      "title": "OpenAI Trails Internal Targets in Year-End Revenue Push",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ"
-    },
-    {
-      "url": "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
-      "title": "Anthropic Expands Influence Across the Pharmaceutical Industry Following Historic IPO",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Here’s how AI is hijacking the drug industry from the inside"
-    },
-    {
-      "url": "arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
-      "title": "California Mandates Human Customer Service Option for Chatbot Users Starting in 2027",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
-    },
-    {
-      "url": "wired.com/story/ai-generated-math-problems-humans-fix-it",
-      "title": "Researchers Introduce HumanLean to Fact-Check Error-Prone AI Math Outputs",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI"
-    },
-    {
-      "url": "engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue",
-      "title": "YouTube Cuts Off AI-Generated Music from Subscription Revenue",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "YouTube is cutting off AI music from subscription revenue"
-    },
-    {
-      "url": "thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
-      "title": "IBM Research Finds Activation Steering Significantly Increases AI Jailbreak Risks",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "A cheap way to tweak AI models makes them easier to jailbreak, IBM finds"
-    },
-    {
-      "url": "thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales",
-      "title": "Google Introduces Commitment Tuning to Train Reasoning AI Without Worked Examples",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Google finds a way to train reasoning AI without worked examples"
-    },
-    {
-      "url": "therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections",
-      "title": "U.S. Air Force to Test Agility's Digit Humanoid for Aircraft Inspections",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections"
-    },
-    {
-      "url": "autonomousvehicleinternational.com/news/safety/kodiak-ai-publishes-2026-safety-assessment-ahead-of-launching-unsupervised-autonomous-highway-operations.html",
-      "title": "Kodiak AI Releases 2026 Safety Assessment Ahead of Unsupervised Highway Launch",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "Kodiak AI publishes 2026 safety assessment ahead of launching unsupervised autonomous highway operations"
-    },
-    {
-      "url": "finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news",
-      "title": "HSBC Pauses Non-Mandatory Tech Projects to Prioritize AI Cyber Defense",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News"
-    },
-    {
-      "url": "finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services",
-      "title": "New York Financial Regulator Probes Customer-Facing AI Use Across Banks and Fintechs",
-      "first_seen": "2026-12-05T05:40:19.163384+00:00",
-      "rss_title": "New York regulator seeks details of AI use in financial services"
-    },
     {
       "url": "news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw",
       "title": "King Charles and tech giants set out principles for human-centred AI",
@@ -921,6 +807,120 @@
       "title": "Rogo Raises $400 Million at $3.75 Billion Valuation for Financial Services AI Operating System",
       "first_seen": "2026-12-12T05:33:36.672688+00:00",
       "rss_title": "Rogo raises $400m for financial services AI OS"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxNRElmSXYzQVg2WTk1Wmd4amoyVmhIdkFvNWg4V3kxczhTY3hrZkdUTThCZ0JNZ211Zi1jNHRhTlB1eE1KYXhZNjFMaU02NnlXc0tSbXVaelpkRUNocTRtRGJ1WExXMGFpbEtIeXVYcFgxcjVLRkRtR1NrX1ZPSzZpRnozY2V4ODZ0a2RVcFl0V1lIVTkzVU5fSXZFOEp5cUtadjlmWHVxYV9zRUlldVI4dkc5bzItbFo2anVrU19kdjV0UDQ0",
+      "title": "Character.AI May Hold Chat Data From Over 100 Million Young Users, Watchdog Says",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Character.AI may have chat data from over 100 million young users, watchdog says - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMi0gFBVV95cUxPbDZfVmkwR3kxUC0yVlBBVGtIbjd1YnlKY2d5VTJHU3paSThWSWpiQW1obUdmcGk0NTVXU3pmb21rbWZGRzhoUVc1b0J0ZVktZkxrRDNWWGM5T3ROcVZTUW12enFzMk4xQXpZcFlZNC02dUdNUWp0aXBRUkt3NXRSdjEyd3h1cDVzMnZBb2FpYkdUZjFjeHItR2hIWTc5QmpfVmVtbnk2NE41Q2c2WV80cjR6MzBlaEZITWZtNFBZQXFuY25pRFVBVTRReERFWFVqS1E",
+      "title": "Experts Warn AI Targeting by Russian Drones Puts Ukrainians in Greater Peril",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "title": "AI Bust Threat Draws Xi's Attention as China Competes With US",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOZDhUZmFVUXdqN0FSYmtCNmV5NFo3RTRxTDVTRW9vSVhQRUt3azlNSEFKc1hydGFFS1ZNVHpqZEthY3dkUUpzQW9acjZRRzBqVnFCRHpPamRTWkVjaXZraXUyME1hMm9zbDNSVE1obzZIRUVEQ00xTHp1Z25iSVNxaElVd18",
+      "title": "Cybersecurity Stocks Soar as AI Fears Mount",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Cyber security stocks soar as AI fears mount - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOUXowMDlOUHZ4Q1BKS29neEk2Yk1wd3hfOU5EOUhPRlJISFdLbkJJQkpFVmRUaXhkcnMxdUtwa0lhb2JIdlZYVzZ0SDZEZ3lab1ktOXZIREZXSlRQczd1SU5pWnBKZFFsRDZVNHRkcS0xRERpc3M2aWlKZWtwWkpPdTdFYks",
+      "title": "Anthropic's First Major Investor Warns AI Labs Are 'Walking Off the Cliff'",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’ - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiiAFBVV95cUxON0xsVlhaenlQQ3B5RWljc2EzWmw5TVphR095NERxckJrUFRoX2ZyTk1DTDVBWXlSbzFMNnpOTEs2VmlmR1FGbzFBT1ZZYnowZGZZeWRnMC0wTVVmZzN6YkNhUlhCTjM0ZkFJcTVSZmlscmJURXJvdzB0YktBVE5nalg2bWpvUC03",
+      "title": "Fitch Lifts Global Growth Outlook on AI Boom",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Fitch Lifts Global Growth Outlook on AI Boom - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMic0FVX3lxTE5aeTR1ME95LUppSEF3ZUNKcFBoR2lmdW9kNmUyNnAyRzBVYkt6WVhpdkd4YTBTTVJucjVVNWFfR2NhVUZNNVpTYWI5ZHVVdk0zYjI2TWt4VkJTQ0dmNkhqREF1U19jdUlEa21QbnFoOGlPUU0",
+      "title": "AI Unable to Solve Brutal New Problem in World's Hardest Math Class",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPU18wUDFoeTJ2aldwR1BpSUd5RUNRLWdrZ1JzT05zS3pyMkQtNFdrXzAtZWMyN2pvblM5VGtQUi1pUmRxVHA1YWtUR0hzTE5sU1N4dW5JaUd0YzJyczIzUjVqYWdZa1BYRTlfTmNDU0Z0LS1wVGhiaFdqaTF3VHR3OTFQVkk",
+      "title": "Delightful AI Raises $12.5M to Train AI in Virtual Labs",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Exclusive: Delightful AI raises $12.5M to train AI in virtual labs - Axios"
+    },
+    {
+      "url": "technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
+      "title": "AI Increasingly Used in IVF Clinics Despite Uncertain Clinical Efficacy",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "AI is infiltrating IVF. We don’t know if it’s actually helping."
+    },
+    {
+      "url": "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
+      "title": "WhatsApp Launches On-Device AI Scam Alert Tool",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Tracebit Researchers Show Video Games Can Distract AI Agents During Cyberattacks",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Researchers derailed AI cyberattacks with video games"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "title": "Chamberlain Reverses MyQ Terms of Service Claims Over Customer Data and AI Training",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "After outcry, Chamberlain decides it doesn’t own your data"
+    },
+    {
+      "url": "autonomousvehicleinternational.com/news/testing/valeo-and-wayve-collaborate-on-level-2-driving-platform.html",
+      "title": "Valeo and Wayve Partner on Integrated Level 2++ Autonomous Driving Platform",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Valeo and Wayve collaborate on Level 2++ driving platform"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco",
+      "title": "Zoox Expands Autonomous Ride Service Across Nearly All of San Francisco",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Zoox Is Expanding Its Service in San Francisco"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy",
+      "title": "XPENG Opens Hong Kong R&D Centre to Anchor Global Physical AI Strategy",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy"
+    },
+    {
+      "url": "mining.com/eu-taps-british-columbia-rare-earth-project-to-diversify-supply",
+      "title": "EU Taps British Columbia Wicheeda Rare Earth Project to Diversify Critical Supply",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "EU taps British Columbia rare earth project to diversify supply"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiX0FVX3lxTE9VT3ppdGZqeVk1dl8wYTQ0aGlwM2VFM1JqU3ZHMjQ1ZDNXcHRSbTB3NG1KajVVcFlYNXBwdEdwSFFxMlNQTVVUT01IWUI5VVBFZFFyNDkzZldfWEF1REJz",
+      "title": "Study Examines Anti-AI Bias Against Medical Reports Perceived as LLM-Generated",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "Anti-AI bias against medical reports perceived as generated by large language models | npj Digital Medicine - Nature"
+    },
+    {
+      "url": "github.com/mksglu/context-mode",
+      "title": "Context Mode Reaches 37K GitHub Stars for Keeping Coding Agent Outputs Out of Context",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "mksglu/context-mode"
+    },
+    {
+      "url": "github.com/cloudflare/security-audit-skill",
+      "title": "Cloudflare Open-Sources Multi-Phase Security Audit Skill for Coding Agents",
+      "first_seen": "2026-12-13T05:33:17.175409+00:00",
+      "rss_title": "cloudflare/security-audit-skill"
     }
   ]
 }
