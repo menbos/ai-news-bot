@@ -36,6 +36,17 @@ CATEGORY_ORDER = [
 # the outlet name, so the model has no article text to summarize.
 HEADLINE_ONLY_MIN_NEW_WORDS = 8
 
+# A Stage-2 summary shorter than this (in characters, after stripping) counts
+# as missing. Even a 2-sentence [HEADLINE ONLY] summary is well above it.
+MIN_SUMMARY_CHARS = 40
+
+# If more than this fraction of Stage-2 items come back without a summary, the
+# response is treated as bad (the model skipped the actual work) and Stage 2 is
+# re-run. Seen with Gemini 4 Hydrogen on 2026-12-14: 18/19 items had only a
+# headline, at about half the usual output tokens.
+MAX_MISSING_SUMMARY_RATIO = 0.2
+STAGE2_MAX_ATTEMPTS = 2
+
 # Prepended to the Stage-2 prompt when the template has no {today}
 # placeholder (e.g. an older custom template), so the date / current-facts
 # grounding is never silently lost. The shipped config.yaml template places
@@ -210,6 +221,53 @@ class NewsGenerator:
                 f"output as a digest. Preview: {preview!r}"
             )
         return items
+
+    @staticmethod
+    def _has_summary(item: Dict) -> bool:
+        summary = item.get("summary") if isinstance(item, dict) else None
+        return isinstance(summary, str) and len(summary.strip()) >= MIN_SUMMARY_CHARS
+
+    def _check_summaries(self, items: list) -> list:
+        """Reject a Stage-2 response where too many items lack a summary, and
+        drop the few that do (a title-only entry is useless in the digest).
+
+        Raises ValueError when the missing share exceeds
+        MAX_MISSING_SUMMARY_RATIO, so the caller can re-run Stage 2 or fail the
+        run rather than send a digest of bare headlines.
+        """
+        missing = [it for it in items if not self._has_summary(it)]
+        if not missing:
+            return items
+        if len(missing) > MAX_MISSING_SUMMARY_RATIO * len(items):
+            raise ValueError(
+                f"Stage 2 returned {len(missing)}/{len(items)} items without a "
+                "summary; refusing to send a headline-only digest"
+            )
+        logger.warning(
+            f"Stage 2: dropping {len(missing)}/{len(items)} item(s) with no summary: "
+            + "; ".join((it.get("headline") or "?")[:80] for it in missing if isinstance(it, dict))
+        )
+        return [it for it in items if self._has_summary(it)]
+
+    def _generate_stage2_items(self, messages: list, max_tokens: int) -> list:
+        """Call the LLM for Stage 2 and return parsed items that all have summaries.
+
+        A parse failure raises (rather than emitting raw JSON), so a truncated
+        response fails the run instead of mailing a raw dict to recipients. A
+        response that parses but skipped most summaries is re-requested, then
+        fails the run the same way if it is still bad.
+        """
+        for attempt in range(1, STAGE2_MAX_ATTEMPTS + 1):
+            response_text = self.provider.generate(messages=messages, max_tokens=max_tokens)
+            items = self._parse_stage2_items(response_text)
+            logger.info(f"Stage 2: parsed {len(items)} structured items")
+            try:
+                return self._check_summaries(items)
+            except ValueError as e:
+                if attempt == STAGE2_MAX_ATTEMPTS:
+                    raise
+                logger.warning(f"{e} (attempt {attempt}/{STAGE2_MAX_ATTEMPTS}); retrying Stage 2")
+        raise AssertionError("unreachable")
 
     def _extract_json_array(self, text: str) -> Optional[list]:
         """Extract and parse a JSON array from LLM output, handling markdown code fences."""
@@ -516,16 +574,8 @@ class NewsGenerator:
 
             # Execute Stage 2: Generate structured JSON
             messages = [{"role": "user", "content": summarization_prompt}]
-            response_text = self.provider.generate(
-                messages=messages,
-                max_tokens=max_tokens
-            )
-
-            # Parse JSON and render markdown deterministically. A parse failure
-            # raises (rather than emitting raw JSON), so a truncated response
-            # fails the run instead of mailing a raw dict to recipients.
-            items = self._parse_stage2_items(response_text)
-            logger.info(f"Stage 2: parsed {len(items)} structured items, rendering markdown")
+            items = self._generate_stage2_items(messages, max_tokens)
+            logger.info(f"Stage 2: rendering markdown for {len(items)} items")
             response_text = self._render_digest_from_json(items)
             # Persist what we published so future runs recognize continuations.
             # Attach the original RSS title to each item (matched by URL) so

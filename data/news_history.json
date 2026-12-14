@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:33:10.804666+00:00",
+  "updated": "2026-12-13T05:33:17.175409+00:00",
   "entries": [
     {
       "url": "openai.com/index/joint-statement-recent-advances-cryptography",
@@ -802,120 +802,6 @@
       "title": "Cloudflare Open-Sources Multi-Phase Security Audit Skill for Coding Agents",
       "first_seen": "2026-12-13T05:33:17.175409+00:00",
       "rss_title": "cloudflare/security-audit-skill"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
-      "title": "Anthropic CEO Dario Amodei Urges US to Maintain AI Lead Over China",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Anthropic’s Amodei Says US Must Overtake China on AI"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
-      "title": "India’s Black Box Signs $500M+ US Data Center Infrastructure Deal",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "India’s Black Box Announces $500 Million US Data Center Deal"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I",
-      "title": "US-China AI Dialogue Stalled Ahead of Xi-Trump Meeting in Miami",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ",
-      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw",
-      "title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is. - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ",
-      "title": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Exclusive | Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ",
-      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi - The New York Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiU0FVX3lxTE5WY3REenF4VmpfZ3lnMXJNUW04NE5PaW5UTHNPbnF4VmNDbGxGelhtMU14ek00RTZpVjFVU3NFR0VCWWwtc0dmQTkxQXpLbUhKazBF",
-      "title": "MiniMax Self-Deploys DeepSeek in Collaboration Between Chinese Large Model Giants",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Two Chinese Domestic Large Model Giants Collaborate: MiniMax Self-Deploys DeepSeek, Ushering in a New Era of AI Industry Competition - eu.36kr.com"
-    },
-    {
-      "url": "wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
-      "title": "Google’s Nano Banana 3 Advances Precision AI Image Editing",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here"
-    },
-    {
-      "url": "wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
-      "title": "Former CISA Chief Jen Easterly Warns of ‘Closing Window of Peril’ From AI Security Risks",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
-    },
-    {
-      "url": "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "title": "OpenAI’s New ChatGPT Power and Water Disclosures Draw Scrutiny Over Data Center Impact",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "OpenAI’s new water and power numbers are missing the big picture"
-    },
-    {
-      "url": "thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
-      "title": "Trump Orders US Civilian Agencies to Use AI to Hunt Cyber Weaknesses",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Trump orders US agencies to use AI to find their own cyber weak spots"
-    },
-    {
-      "url": "cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant",
-      "title": "LEAG to Build 4-Gigawatt-Hour Battery Storage Facility at Former German Coal Plant",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant"
-    },
-    {
-      "url": "statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease",
-      "title": "Beam Therapeutics’ CRISPR Sickle Cell Therapy Eliminates Severe Pain Episodes in Key Study",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results"
-    },
-    {
-      "url": "arxiv.org/abs/2612.17398",
-      "title": "Researchers Audit Semantic Fidelity in Anthropic’s Lean Formalisation of Fermat’s Last Theorem",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem"
-    },
-    {
-      "url": "arxiv.org/abs/2612.17405",
-      "title": "ATSG Framework Uses LLMs to Synthesize Auditable Algorithmic Trading Strategies",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "LLMs as Automated Trading Strategy Generators"
-    },
-    {
-      "url": "arxiv.org/abs/2612.17348",
-      "title": "Study Finds Small Open-Weight LLMs Underperform When Correct Tool Is Listed First",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2"
-    },
-    {
-      "url": "nature.com/articles/s41467-026-80345-7",
-      "title": "Efficient Discovery of Anticancer Peptides via Cost-Aware Ranking Learning",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "Efficient discovery of anticancer peptides via cost-aware ranking learning"
-    },
-    {
-      "url": "github.com/KeygraphHQ/shannon",
-      "title": "Keygraph Open-Sources Shannon, an Autonomous AI Pentester for Web Apps and APIs",
-      "first_seen": "2026-12-14T05:33:10.804666+00:00",
-      "rss_title": "KeygraphHQ/shannon"
     }
   ]
 }

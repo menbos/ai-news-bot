@@ -1,4 +1,6 @@
 """Tests for NewsGenerator pure helpers (provider not constructed)."""
+import json
+
 import pytest
 
 from src.news.generator import NewsGenerator, CATEGORY_ORDER
@@ -37,6 +39,63 @@ def test_parse_stage2_items_raises_on_truncated_json():
     truncated = '[{"headline": "A", "summary": "incomplete'
     with pytest.raises(ValueError):
         g._parse_stage2_items(truncated)
+
+
+_GOOD = "A full analytical summary sentence. Another sentence about why it matters."
+
+
+def test_check_summaries_rejects_mostly_headline_only_response():
+    g = _bare_generator()
+    # 2026-12-14 failure: Gemini returned 19 items, only one with a summary.
+    items = [{"headline": f"Story {i}", "summary": ""} for i in range(18)]
+    items.append({"headline": "Story 18", "summary": _GOOD})
+    with pytest.raises(ValueError, match="18/19 items without a summary"):
+        g._check_summaries(items)
+
+
+def test_check_summaries_drops_a_few_missing_and_keeps_the_rest():
+    g = _bare_generator()
+    items = [{"headline": f"Story {i}", "summary": _GOOD} for i in range(9)]
+    items.append({"headline": "Bare", "summary": "  "})  # 1/10 is within tolerance
+    kept = g._check_summaries(items)
+    assert [i["headline"] for i in kept] == [f"Story {i}" for i in range(9)]
+
+
+def test_check_summaries_treats_missing_key_and_stub_as_missing():
+    g = _bare_generator()
+    items = [{"headline": "No key"}, {"headline": "Stub", "summary": "TBD"}]
+    with pytest.raises(ValueError):
+        g._check_summaries(items)
+
+
+class _ScriptedProvider:
+    def __init__(self, *responses):
+        self.responses = list(responses)
+        self.calls = 0
+
+    def generate(self, messages, max_tokens):
+        self.calls += 1
+        return self.responses.pop(0)
+
+
+_BAD = json.dumps([{"headline": "A", "summary": ""}, {"headline": "B"}])
+_OK = json.dumps([{"headline": "A", "summary": _GOOD}, {"headline": "B", "summary": _GOOD}])
+
+
+def test_stage2_retries_once_when_summaries_missing():
+    g = _bare_generator()
+    g.provider = _ScriptedProvider(_BAD, _OK)
+    items = g._generate_stage2_items([], 1000)
+    assert g.provider.calls == 2
+    assert [i["headline"] for i in items] == ["A", "B"]
+
+
+def test_stage2_fails_after_repeated_missing_summaries():
+    g = _bare_generator()
+    g.provider = _ScriptedProvider(_BAD, _BAD)
+    with pytest.raises(ValueError, match="without a summary"):
+        g._generate_stage2_items([], 1000)
+    assert g.provider.calls == 2
 
 
 def test_deduplicate_items_keeps_longer_summary():
