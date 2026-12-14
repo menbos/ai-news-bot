@@ -1,120 +1,6 @@
 {
-  "updated": "2026-12-13T05:33:17.175409+00:00",
+  "updated": "2026-12-14T06:58:26.675965+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "OpenAI and Anthropic Issue Joint Warning on Online Cryptography and Urge Faster NIST Post-Quantum Adoption",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR",
-      "title": "China-Linked Hackers Behind AI-Powered Breaches at US Agencies",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw",
-      "title": "Taiwan and US Investigate Transshipment of AI Servers to China",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
-      "title": "AI Computing Neoclouds Projected to Cut Spending 40% Through 2030 Amid Data Center Bottlenecks",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
-      "title": "LG Energy Solution Halts Global Battery Production Following Cyberattack",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Battery Maker LG Energy Halts Global Output After Cyberattack"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
-      "title": "SoftBank Credit Risk Reaches Highest Level Since 2009 on OpenAI Growth Concerns",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPMm5qR3QzZXNSMFZjMWF4NlVTZm40Zl90N2tRVWI1XzNwMUNNTmFiZHFTTnhHWENJRWxBMXRpaEVVdlNsaWJWc2xGRTNMZ1l6a0Z6SmFmem96Y0JZZnZ1MXNXeHhZUVZUNkRGRTdwTmF2SFZ5RmtKdGh5dUhkbGl5Q3RrU2Y",
-      "title": "UK Business Secretary Rejects Calls to Regulate Frontier AI Models",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "UK business secretary rejects calls to regulate frontier AI models - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMifEFVX3lxTE54NWVfOTFNaWtZRlViMW9NemRYZUpCMUVQTEVTV2JqMHhmcW51MTNDSzd4RFBMd29GYUNSNkhCRDhuVkFUSDZmNzdyWnViOGotRmlLbk5ETWtBSFRCZzZmMGFET0Jzb1VDUVB4b1F0WC1rNkN4LVF5dlAzc3Q",
-      "title": "Amazon Embraces the Open AI Model Boom",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Amazon Embraces Open Model Boom - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMijwFBVV95cUxPM1c2TFFwM0EwYWFKMHBCNkJYbXlCM24wbmxBSmJjeEtRY1lTWVA1bDQ5UUZGaENsRDFpdWJOWWxqNUpWLW5TNHJQUFY4TGdCSkhZQmZQNE8xRnM1X0JsZTEzM25UMWJJa3dVb0lCSmZDZjV1V09Yb2FqdGxxdmN5ZjRUYnZHMXJ3Yi1BbkJCYw",
-      "title": "Waymo's Robotaxi Rollout Loses Momentum",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Waymo’s Robotaxi Rollout Is Losing Momentum - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE",
-      "title": "NSA Engaged in Secret Scramble to Slow Down AI",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Exclusive: The NSA's secret scramble to slow down AI - Axios"
-    },
-    {
-      "url": "wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
-      "title": "Tidal to Scrub 29 Million AI-Generated Songs and Ban Future Uploads",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Tidal Is Building a Safe Haven From AI Music Slop"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "title": "Apple Reportedly Exploring Dedicated App Store for AI Agents Alongside Siri Overhaul",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Apple could build an App Store for AI agents"
-    },
-    {
-      "url": "thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days",
-      "title": "Bill Gates Urges Incoming US Congress to Prioritize AI, Favor Human Jobs, and Vet Frontier Models",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Bill Gates asks Congress to favour human jobs and vet AI before release"
-    },
-    {
-      "url": "thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
-      "title": "Danish Energy Startup Float Says Insider Used Claude Code to Steal Source Code",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Insider used Claude to copy Danish startup Float’s code, Bloomberg says"
-    },
-    {
-      "url": "arxiv.org/abs/2612.06334",
-      "title": "SWO Framework Boosts Self-Improving AI Agents While Cutting Optimization Token Usage",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents"
-    },
-    {
-      "url": "arxiv.org/abs/2612.06444",
-      "title": "Controlled Study Maps Representation Collapse in Continuous Latent Reasoning Models",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse"
-    },
-    {
-      "url": "nature.com/articles/s41467-026-80260-x",
-      "title": "Protein Language-Driven Method Assesses Mutation-Induced Protein–Protein Interaction Trends",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method"
-    },
-    {
-      "url": "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "title": "Developer Guide on LLM UI Smells Draws Strong Engagement on Hacker News",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "LLM UI smells and how to avoid them"
-    },
-    {
-      "url": "github.com/ChromeDevTools/chrome-devtools-mcp",
-      "title": "ChromeDevTools Releases MCP Server and CLI Connecting AI Coding Agents to Live Chrome Browsers",
-      "first_seen": "2026-12-07T05:34:32.275481+00:00",
-      "rss_title": "ChromeDevTools/chrome-devtools-mcp"
-    },
     {
       "url": "blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
       "title": "Google and Kaggle Launch 5-Day AI Evaluation Intensive Course",
@@ -802,6 +688,120 @@
       "title": "Cloudflare Open-Sources Multi-Phase Security Audit Skill for Coding Agents",
       "first_seen": "2026-12-13T05:33:17.175409+00:00",
       "rss_title": "cloudflare/security-audit-skill"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw",
+      "title": "Microsoft President Urges Congress to Accelerate AI Rulemaking",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg.com"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P",
+      "title": "Australian Prime Minister Calls for Human Control of AI Amid Cyberattack Wave",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
+      "title": "India's Black Box Secures Record $500M+ U.S. Data Center Infrastructure Contract",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "India’s Black Box Announces $500 Million US Data Center Deal"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQd2xiM0RtRGlpSUk0VWUzQm1ENmFxSWN3YUZpcDdUMXBtME9Ha00wMTBEMjgyVnF3WFNXR1loREJZdnNGQ29LdGtITk5hWEhIVTh6MFdCUHgyU082NUx1R0RyX1lBT3MxNkZXTVY1bjVmTDJjTmhMMmk0XzNqWWpQRWk1X2I",
+      "title": "US-China AI Dialogue Stalls Ahead of Miami Meeting Between Trump and Xi",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ",
+      "title": "One-Millisecond Verification Test Designed to Keep Nvidia AI Chips Out of China",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw",
+      "title": "Enterprises Question Financial Return After Driving Employee AI Adoption",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is. - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ",
+      "title": "Rare Earth Shortages Elevate Stakes for Trump-Xi Bilateral Meeting",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi - The New York Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiU0FVX3lxTE5WY3REenF4VmpfZ3lnMXJNUW04NE5PaW5UTHNPbnF4VmNDbGxGelhtMU14ek00RTZpVjFVU3NFR0VCWWwtc0dmQTkxQXpLbUhKazBF",
+      "title": "Chinese Model Makers MiniMax and DeepSeek Collaborate via Self-Deployment",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Two Chinese Domestic Large Model Giants Collaborate: MiniMax Self-Deploys DeepSeek, Ushering in a New Era of AI Industry Competition - eu.36kr.com"
+    },
+    {
+      "url": "wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "title": "Google Launches Nano Banana 3 Image Model Focused on Precision Editing",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here"
+    },
+    {
+      "url": "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI Discloses 0.33 Watt-Hour Median ChatGPT Query Energy Amid Grid Scrutiny",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "OpenAI’s new water and power numbers are missing the big picture"
+    },
+    {
+      "url": "thenextweb.com/news/planqc-beaqcon-14m-proqure-quantum-cambridge",
+      "title": "planqc Leads Nearly £14M UK Consortium to Build 1,000-Qubit Quantum Testbed",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "planqc leads £14M UK project to build a 1,000-qubit quantum testbed"
+    },
+    {
+      "url": "thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "title": "Trump Directs U.S. Civilian Agencies via NSPM-19 to Use AI for Cyber Defense",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Trump orders US agencies to use AI to find their own cyber weak spots"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiU0FVX3lxTE9OWEFfTUxjd3pjYklhU24zWmJhQ25Sd1BtZU1mZVlKOWdrRTNoUXllWEpLMk9VR2pnRUR6YWR5SHNUZzFyRF9HZk45U3A0YXRUUlJn",
+      "title": "Collapse of Dominant African Cobalt Producer Threatens Global Supply Chain",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "African Cobalt King Controlling 70% of Global Output: The Full Collapse of His Empire - eu.36kr.com"
+    },
+    {
+      "url": "arxiv.org/abs/2612.17398",
+      "title": "Researchers Audit Semantic Fidelity in Anthropic's Lean Formalisation of Fermat's Last Theorem",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem"
+    },
+    {
+      "url": "arxiv.org/abs/2612.17405",
+      "title": "ATSG Framework Uses Agentic LLMs to Synthesize Auditable Trading Strategies",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "LLMs as Automated Trading Strategy Generators"
+    },
+    {
+      "url": "nature.com/articles/s41467-026-80345-7",
+      "title": "Cost-Aware Ranking Learning Accelerates Discovery of Anticancer Peptides",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "Efficient discovery of anticancer peptides via cost-aware ranking learning"
+    },
+    {
+      "url": "air.security/blog-posts/ai-hulud",
+      "title": "Live Malicious Campaign 'AI Hulud' Spreads Against AI Agents",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+    },
+    {
+      "url": "github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "title": "OpenAI Releases Preprint Claiming Proof of Schanuel's Conjecture",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+    },
+    {
+      "url": "github.com/KeygraphHQ/shannon",
+      "title": "Keygraph Open-Sources 'Shannon,' an Autonomous AI Pentester for Web Apps and APIs",
+      "first_seen": "2026-12-14T06:58:26.675965+00:00",
+      "rss_title": "KeygraphHQ/shannon"
     }
   ]
 }
