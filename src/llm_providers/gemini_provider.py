@@ -5,6 +5,7 @@ import os
 import random
 import time
 from typing import List, Dict, Any, Optional
+import httpx
 from google import genai
 from google.genai import types
 from google.genai import errors as genai_errors
@@ -17,6 +18,12 @@ logger = setup_logger(__name__)
 # Transient errors worth retrying: 503 (overloaded) and 429 (rate limited).
 _RETRYABLE_STATUS = {429, 503}
 _MAX_ATTEMPTS = 5
+
+# Per-request HTTP timeout. The SDK default is no timeout at all, so a stalled
+# request hung the daily run until GitHub's 6h job limit (2026-12-16). A
+# healthy Stage-1 call on gemini-4-hydrogen has taken up to ~4.5 min, so leave
+# headroom above that. A timed-out request goes straight to the fallback model.
+_REQUEST_TIMEOUT_MS = 7 * 60 * 1000
 
 # Gemini's default safety thresholds are tuned for open-ended chat and can
 # false-positive on a large news digest (headlines about war, drugs, weapons
@@ -74,7 +81,9 @@ class GeminiProvider(BaseLLMProvider):
         # rejects thinking_config ("Thinking is not enabled for api version v1").
         self.client = genai.Client(
             api_key=self.api_key,
-            http_options=types.HttpOptions(api_version="v1beta"),
+            http_options=types.HttpOptions(
+                api_version="v1beta", timeout=_REQUEST_TIMEOUT_MS
+            ),
         )
         logger.info(f"Gemini provider initialized with model: {self.model}")
 
@@ -218,6 +227,19 @@ class GeminiProvider(BaseLLMProvider):
                         f"{_MAX_ATTEMPTS} attempts; falling back to '{models[index + 1]}'"
                     )
                     continue
+                raise
+            except httpx.TimeoutException as e:
+                # A stalled model is usually stalled for a while; retrying it
+                # would just burn another full timeout, so fall back directly.
+                last_error = e
+                is_last = index == len(models) - 1
+                if not is_last:
+                    logger.warning(
+                        f"Gemini model '{model}' timed out after "
+                        f"{_REQUEST_TIMEOUT_MS // 1000}s; falling back to '{models[index + 1]}'"
+                    )
+                    continue
+                logger.error(f"Gemini model '{model}' timed out after {_REQUEST_TIMEOUT_MS // 1000}s")
                 raise
 
         # Should be unreachable (loop either returns or raises), but keep a guard.

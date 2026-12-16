@@ -89,7 +89,7 @@ class EmailNotifier:
             logger.info(f"Sending email via Gmail SMTP to {self.email_to}")
 
             # Connect and send
-            with smtplib.SMTP(self.smtp_server, self.smtp_port) as server:
+            with smtplib.SMTP(self.smtp_server, self.smtp_port, timeout=60) as server:
                 server.starttls()
                 server.login(self.gmail_address, self.gmail_app_password)
                 server.sendmail(self.gmail_address, recipients, msg.as_string())

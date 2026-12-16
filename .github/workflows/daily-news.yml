@@ -12,6 +12,9 @@ permissions:
 jobs:
   generate-and-send-news:
     runs-on: ubuntu-24.04
+    # A normal run takes ~2-7 min. Without a cap, a hung LLM request sits
+    # "in progress" for 6h while cron-job.org still reports the dispatch as OK.
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository

@@ -171,3 +171,30 @@ def test_generate_falls_back_from_3_5_flash_lite_to_3_6_flash(monkeypatch):
     out = p.generate([{"role": "user", "content": "hi"}], max_tokens=100)
     assert out == "ok from 3.6 flash"
     assert calls == ["gemini-3.5-flash-lite", "gemini-3.6-flash"]
+
+
+def test_generate_falls_back_on_request_timeout(monkeypatch):
+    # A stalled request (no timeout) hung the 2026-12-16 run for hours; a
+    # timeout must move straight to the fallback model.
+    import httpx
+
+    p = _bare_provider("gemini-4-hydrogen")
+    calls = []
+
+    def fake(prompt, config, model):
+        calls.append(model)
+        if model == "gemini-4-hydrogen":
+            raise httpx.ReadTimeout("timed out")
+        return "ok from flash-lite"
+
+    monkeypatch.setattr(p, "_generate_with_retries", fake)
+    out = p.generate([{"role": "user", "content": "hi"}], max_tokens=100)
+    assert out == "ok from flash-lite"
+    assert calls == ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
+
+
+def test_client_has_request_timeout():
+    from src.llm_providers import gemini_provider
+
+    p = GeminiProvider(api_key="test-key")
+    assert p.client._api_client._http_options.timeout == gemini_provider._REQUEST_TIMEOUT_MS
