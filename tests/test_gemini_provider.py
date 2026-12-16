@@ -175,16 +175,18 @@ def test_generate_falls_back_from_3_5_flash_lite_to_3_6_flash(monkeypatch):
 
 def test_generate_falls_back_on_request_timeout(monkeypatch):
     # A stalled request (no timeout) hung the 2026-12-16 run for hours; a
-    # timeout must move straight to the fallback model.
-    import httpx
+    # timeout must move straight to the fallback model. Use whichever HTTP
+    # library the installed SDK raises from (httpx2 on new SDKs, httpx on old).
+    from src.llm_providers import gemini_provider
 
+    timeout_cls = gemini_provider._TIMEOUT_ERRORS[-1]
     p = _bare_provider("gemini-4-hydrogen")
     calls = []
 
     def fake(prompt, config, model):
         calls.append(model)
         if model == "gemini-4-hydrogen":
-            raise httpx.ReadTimeout("timed out")
+            raise timeout_cls("timed out")
         return "ok from flash-lite"
 
     monkeypatch.setattr(p, "_generate_with_retries", fake)
@@ -198,3 +200,11 @@ def test_client_has_request_timeout():
 
     p = GeminiProvider(api_key="test-key")
     assert p.client._api_client._http_options.timeout == gemini_provider._REQUEST_TIMEOUT_MS
+
+
+def test_timeout_errors_cover_the_sdk_http_library():
+    # The installed SDK's HTTP library timeout (httpx2 on google-genai 3.x,
+    # httpx on older) must be caught, not just the builtin TimeoutError.
+    from src.llm_providers import gemini_provider
+
+    assert len(gemini_provider._TIMEOUT_ERRORS) >= 2

@@ -4,8 +4,8 @@ Gemini Provider - Google Gemini API implementation (google-genai SDK)
 import os
 import random
 import time
+import importlib
 from typing import List, Dict, Any, Optional
-import httpx
 from google import genai
 from google.genai import types
 from google.genai import errors as genai_errors
@@ -24,6 +24,26 @@ _MAX_ATTEMPTS = 5
 # healthy Stage-1 call on gemini-4-hydrogen has taken up to ~4.5 min, so leave
 # headroom above that. A timed-out request goes straight to the fallback model.
 _REQUEST_TIMEOUT_MS = 7 * 60 * 1000
+
+
+def _timeout_exception_types() -> tuple:
+    """Exception types a timed-out Gemini request can raise.
+
+    google-genai < 3.x is built on ``httpx``; newer releases (as installed in CI)
+    depend on ``httpx2`` instead, and neither is guaranteed to be present. Do
+    not import either one unconditionally: an ``import httpx`` crashed every
+    run on 2026-12-16. Neither library's timeout subclasses TimeoutError.
+    """
+    found = [TimeoutError]
+    for module_name in ("httpx2", "httpx"):
+        try:
+            found.append(importlib.import_module(module_name).TimeoutException)
+        except (ImportError, AttributeError):
+            pass
+    return tuple(found)
+
+
+_TIMEOUT_ERRORS = _timeout_exception_types()
 
 # Gemini's default safety thresholds are tuned for open-ended chat and can
 # false-positive on a large news digest (headlines about war, drugs, weapons
@@ -228,7 +248,7 @@ class GeminiProvider(BaseLLMProvider):
                     )
                     continue
                 raise
-            except httpx.TimeoutException as e:
+            except _TIMEOUT_ERRORS as e:
                 # A stalled model is usually stalled for a while; retrying it
                 # would just burn another full timeout, so fall back directly.
                 last_error = e
