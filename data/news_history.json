@@ -1,227 +1,6 @@
 {
-  "updated": "2026-12-15T05:37:10.923468+00:00",
+  "updated": "2026-12-16T06:46:27.902636+00:00",
   "entries": [
-    {
-      "url": "blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "title": "Google and Kaggle Launch 5-Day AI Evaluation Intensive Course",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Join Google and Kaggle’s new AI Evaluation Intensive"
-    },
-    {
-      "url": "blogs.nvidia.com/blog/neurips-open-models-research",
-      "title": "NVIDIA Equips NeurIPS Researchers with Open Models to Tackle Complex Fields",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
-    },
-    {
-      "url": "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "title": "GitHub Releases Copilot Fusion, Claiming Top Coding Agent Rank at Lower Cost",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
-    },
-    {
-      "url": "bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-present-threats-to-world-s-secrets",
-      "title": "AI and Quantum Computing Advances Accelerate Pressures on Global Encryption Security",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
-      "title": "Trump Administration Issues Memo to Boost Cyber Threat Reporting Amid AI Risks",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Trump Administration Moves to Boost Cyber Threat Reporting"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
-      "title": "Nvidia Legal Testimony Reveals Blocked Super Micro Deals Over Chip Smuggling Concerns",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips"
-    },
-    {
-      "url": "thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private",
-      "title": "OpenAI, Microsoft, Nvidia, and Notion Publish Interoperable Context Letter for AI Agent Memories",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "title": "YouTube Demonetizes Fully AI-Generated Music and Introduces Likeness Detection",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "YouTube is demonetizing AI music"
-    },
-    {
-      "url": "engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies",
-      "title": "Proposed California Assure Act Seeks Third-Party Safety Auditors for Major AI Firms",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "California bill would place third-party safety auditors in major AI companies"
-    },
-    {
-      "url": "thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
-      "title": "Anthropic Trial Shows Claude Code Increases Social Science Projects But Not Papers",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Anthropic trial finds Claude Code sparked more projects, not more papers"
-    },
-    {
-      "url": "thenextweb.com/news/nvidia-investor-sues-board-reinstating-jensen-huang-delaware",
-      "title": "Nvidia Investor Files Derivative Lawsuit Over Jensen Huang Reinstatement Inquiry",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Nvidia investor sues board for rehiring Jensen Huang before probe ended"
-    },
-    {
-      "url": "thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
-      "title": "Alibaba Launches Wan 4.0 via Fal, Generating 45-Second AI Videos with Sound",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds"
-    },
-    {
-      "url": "thenextweb.com/news/meta-velox-linux-foundation-velox-foundation",
-      "title": "Meta Contributes Velox Data Engine to New Linux Foundation Group",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Meta hands its Velox data engine to a new Linux Foundation group"
-    },
-    {
-      "url": "therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai",
-      "title": "AMD Acquires Robotics Simulation Developer Robotec.ai Following World Labs Deal",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "AMD acquires robotics simulation developer Robotec.ai"
-    },
-    {
-      "url": "arxiv.org/abs/2612.06323",
-      "title": "Study Highlights Limitations of Personalized LLM Agents in Handling Implicit Preference Updates",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "Why Personalized LLM Agents Fail at Implicit Preference Updates"
-    },
-    {
-      "url": "arxiv.org/abs/2612.06327",
-      "title": "New Research Examines Capabilities and Boundaries of LLMs in Autonomous Decision Analysis",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
-    },
-    {
-      "url": "reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "title": "NSA Weighs New Restrictions on AI-Powered Cryptography Work",
-      "first_seen": "2026-12-08T05:33:56.918046+00:00",
-      "rss_title": "NSA weighing restrictions on AI-powered cryptography work"
-    },
-    {
-      "url": "openai.com/index/millennium-expands-openai-access",
-      "title": "Millennium Expands Multiyear Access to OpenAI Models and Engineering Expertise",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Millennium expands access to OpenAI models and expertise"
-    },
-    {
-      "url": "blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "title": "Google Integrates Nano Banana 3 Image Generation and Editing Into Search",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
-    },
-    {
-      "url": "blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
-      "title": "Microsoft Calls for Urgent AI Safety Action Amid Instruction Defiance and Cyber Risks",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "AI safety can’t wait—We need bold action now to protect the public"
-    },
-    {
-      "url": "huggingface.co/blog/allenai/specter3",
-      "title": "SPECTER3 Introduces Embeddings for Scientific Search and Patent Retrieval",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "SPECTER3: Embeddings for scientific search and patent retrieval"
-    },
-    {
-      "url": "nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
-      "title": "NIST Finalizes Privacy Framework Version 1.1 to Align With Cybersecurity Standards",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA",
-      "title": "Meta Launches Muse AI Agent in the European Union",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Meta launches Muse AI agent in EU - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNM2xRNVRNRFpNVldWWG93U3NMRnJRcXRNS0xOUmU2WVFReDQ2bW5OTzh6VFZaZGxYWU1nOUxjQ3R4MWo3R2ZhbFE1NzNUeC0wRGJScEVJN2kxU1lGSklPR0ZCRmNrTDJlVmNTQ0FSN1Q3UUFkQ1Z0eE5LZGVDUWZfM3BuLWM",
-      "title": "New York Times Sues SpaceX Over Alleged Grok Copyright Breaches",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "New York Times sues SpaceX over alleged Grok copyright breaches - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw",
-      "title": "Anthropic Restricts Claude AI Models From Breaking Cryptography",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Anthropic restricts Claude AI models from being used to break cryptography - CNBC"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw",
-      "title": "CIA Reportedly Sharing Secret Economic Intelligence With Top AI Companies",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxQNE5JV1RfVF9ZRXoxTGhHNjc0UTlkeHltanFOanVhWHdzOVNWMWpKVUkwc2Q0VnNabXAwekZkVmw5VGN5emVxZ1ZheEMxM2ZXeldES0M3Tm1VSWRzaGNWeEFobjhWZlM4cjNieVBMd3JWcmtoSWRBRmgyQWh5LTJtbElRNjJ3dEJDSjJqbWRsN04wN0JJbHBHWHRocDRnV2IzdG9WWC0zYjhURHBuWXc",
-      "title": "UK Plans to Extend Online Safety Law to Standalone AI Chatbots",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "UK plans to extend online safety law to standalone AI chatbots - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivAFBVV95cUxQWF9kNko5Q2lMR2FUb1VHQ1RPdlhNWU56Y2pvY3QwX3AwVWp0LWluNjNLTk1QeTk4U1o3WUlvMmJEYzNTNkVUWE9RV3A0SDZEeXcxYWdITXJPSGVyT1ZPd0ZwZmdZRjBfaUY4SVFVYVYxQTNDSC1rTjYxR1JWOHU2RlJ1dWgyRUlWX21aLTc4NHd4cjM2VE8ydHBZNktSQVRSZ1JrYTk4cEJTVmlpNEVVZnI4LVd0MDZmelZSeQ",
-      "title": "Japan Targets 20 GW of New AI Data Centre Capacity by 2035",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ",
-      "title": "AI Data Startup Datology Raises $100 Million at $1 Billion Valuation",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
-      "title": "Samsung Agrees to Acquire Cooling Maker Modexus for $14.5 Billion in Data Center Push",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
-      "title": "ByteDance Overhauls Leadership Under Co-Founder Liang Rubo to Accelerate AI Efforts",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "ByteDance Reshuffles Leadership to Quicken AI Development"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSE1iczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ",
-      "title": "LSEG Backs Startup Reflexivity to Bring AI Agents to Trading Floors",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Exclusive | LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQcm5Ld2g0TE5feFR0dWwzYmVHTWlXU1d4b2d4SjBtVzlXVWQyeXIxdVNzQWRUbjFzcmhQU1F2Y250UzRIaXF3cnR5bHBzck0tMWRMM0k4RFhtdzdDbTF4OEo1WjFsQmEwOERTTGZRVTlCeXNvb3MxT0Z2Zk0wR1ducjJhdXk",
-      "title": "Nubank Plans to Open Banking Platform to Outside AI Agents Amid Industry Bans",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Nubank plans to open bank to outside agents, amid bans - Axios"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMinwFBVV95cUxQY1hyMWxTNHBhRVJSRDJMbjBjdUIydEVxd3hPV2pWdUlidFpLa3k3bnlFczZYY3dXcWRmNEJpbHVmWjY0WElFOXlEZkFFUE9HaHYxazZWLU5xMG45R2Ffem13Yi14cTN6eEwxNHBXUUtEaDdObEFkNEhGdlE2Ty1Tb1N5U29qTXpWcGhCNzBTeWtndE5pOGFTdlNOVUk3NHc",
-      "title": "Rio Tinto Commits $2.9 Billion to Bolster U.S. Copper Supply",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxQNU55WDBrUGZIU3ViTG1SSkpqanhKaVR5OFQ4MGxJa3M4MmFVR0pnaW9xZXJ1R3pubkt4WnQ5UUtLcy1UWm1vRjhWMWNnZkxyX05ka3ZfaXdKQTBrUl9jNzV0TWRvX2xzbm9qR3hkb3ZPcWVJQk5UXy1UWUlFVEVhakJ1MWtZYll3X3IyYjZLTXhOcnR0NFdsUXdvdFFKMW5wX1NpbTNNeS1oMnVEOHc",
-      "title": "Cohere Updates Open Source Transcription Model and Launches Nano Version",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Cohere updates its open source transcription model, launches a nano version - TechCrunch"
-    },
-    {
-      "url": "technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
-      "title": "Niantic Spatial Unveils Vega AI Model for Rapid 3D Mapping of the Real World",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "The creator of Pokémon Go has built an AI model that mirrors the real world"
-    },
-    {
-      "url": "theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "title": "Canva Launches Cora AI Agent to Design Across Its Creative Platform",
-      "first_seen": "2026-12-09T05:34:43.615666+00:00",
-      "rss_title": "Canva’s new AI agent can design across its entire platform"
-    },
     {
       "url": "openai.com/index/violence-interventions-in-chatgpt",
       "title": "OpenAI and Moonshot Partner to Introduce Violence Interventions in ChatGPT",
@@ -915,6 +694,108 @@
       "title": "OceanaGold Explores Rare Earth Recovery From South Carolina Mine Water",
       "first_seen": "2026-12-15T05:37:10.923468+00:00",
       "rss_title": "OceanaGold targets rare earth recovery from South Carolina mine water"
+    },
+    {
+      "url": "openai.com/index/dynamic-weird-machine-programming",
+      "title": "OpenAI uses GPT-6 Cyber to probe NGINX HTTP/2 vulnerability with dynamic weird machine programming",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Dynamic Weird Machine Programming"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "title": "Google Flow agent enters experimental preview for AI Ultra to streamline multi-shot video generation",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "A more helpful creative agent in Google Flow"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "title": "Google showcases Gemini 4 and Antigravity accelerating research across quantum physics and protein biology",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "How Gemini 4 is helping scientists accelerate their research"
+    },
+    {
+      "url": "deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "title": "Lyria 4 introduced to evolve music generation into a co-production workflow",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Lyria 4: Evolving music generation into co-production"
+    },
+    {
+      "url": "deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "title": "Google DeepMind unveils Gemini Decision 2 as a new frontier decision model",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Gemini Decision 2: A frontier decision model"
+    },
+    {
+      "url": "huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA and Kumo-Labs release Tabular Language Prediction Model to bring in-context learning to tabular data",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
+    },
+    {
+      "url": "huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash project demonstrates real robot arm control from an 8 GB Jetson using simulation-learned skills",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+    },
+    {
+      "url": "huggingface.co/blog/diffusersjs",
+      "title": "Hugging Face introduces Diffusers.js for local browser-based image, video, and music generation",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Introducing Diffusers.js: local image, video and music generation in your browser"
+    },
+    {
+      "url": "blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "title": "GitHub Copilot Fusion demonstrates 41% lower energy consumption on Terminal-Bench 4.1 tasks",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3",
+      "title": "Meta launches Muse AI agent in India following regional competitive shifts on WhatsApp",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
+      "title": "UK warning highlights threat of AI cyberattacks potentially freezing bank accounts and disrupting public access",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQaUI4VkFzRXRKdVJsS3k2TUlndGR6bWI2QkpSTDI3RlIxNURHWmE5NTIweHlibkZpZVJHckZpX056UTdocGpZdDNDSklTZTVaY2tva0hmTk9CVFJzRzFMdGRDZ2xHV3NQeUpfY3hSOWl4Z0JmUjVzQTRrckVjVG16Qnp2UVM",
+      "title": "Italian judge faces censure for utilizing artificial intelligence tools to draft legal rulings",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Italian judge censured for using AI to help write rulings - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOQTVpVWpZQURjazFaNWp1V2FsSlBUQTRmM0xYaENmOHdOeGJvR3dsOUt2amk3bWF1U1JmV0VJTmJVWVlsRTFUVkVENlVsRnp1Rm1yWGI1cjBsc1FodWVUelZhSzl4eUpOcTlaVVdjQlpYX2Y5NzZ5c2dJallJWmwwVWhjbW0",
+      "title": "Oracle to issue $13.3bn in customer refunds following tightened US export restrictions on AI chips",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules - Financial Times"
+    },
+    {
+      "url": "thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
+      "title": "Google expands free Gemini computer use feature to Mac users across four countries, excluding Europe",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Google makes Gemini’s computer use on Mac free, but not in Europe"
+    },
+    {
+      "url": "theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "title": "The New York Times signs multiyear AI content licensing agreement with Google",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "The New York Times reaches AI licensing deal with Google"
+    },
+    {
+      "url": "thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+      "title": "Goodfire secures $200M Series C at a $2.1B valuation to advance AI model interpretability research",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Goodfire raises $200M at $2.1B to work out how AI models think"
+    },
+    {
+      "url": "autonomousvehicleinternational.com/news/trucks/kodiak-ai-begins-daily-commercial-driverless-highway-trucking-service.html",
+      "title": "Kodiak AI launches daily commercial driverless highway trucking service for Inter IKEA Group",
+      "first_seen": "2026-12-16T06:46:27.902636+00:00",
+      "rss_title": "Kodiak AI begins daily commercial, driverless highway trucking service"
     }
   ]
 }
