@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:46:27.902636+00:00",
+  "updated": "2026-12-17T05:39:55.154926+00:00",
   "entries": [
     {
       "url": "openai.com/index/violence-interventions-in-chatgpt",
@@ -796,6 +796,107 @@
       "title": "Kodiak AI launches daily commercial driverless highway trucking service for Inter IKEA Group",
       "first_seen": "2026-12-16T06:46:27.902636+00:00",
       "rss_title": "Kodiak AI begins daily commercial, driverless highway trucking service"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Google Launches Gemini Titanium for Frontier Cyber Defense",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Advancing frontier cyber defense with Gemini Titanium"
+    },
+    {
+      "url": "deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "title": "Google DeepMind Teases Gemini Live 1 and Gemini Live Duplex 1",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    {
+      "url": "huggingface.co/blog/tokenizers-v1-release",
+      "title": "Hugging Face Releases Tokenizers v1.0.0 for Enhanced Performance",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
+    },
+    {
+      "url": "huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Hugging Face Blog Spotlights IBM Research Tabular Foundation Models",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Building Robust and Domain-Adapted Tabular Foundation Models"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR",
+      "title": "Anthropic Releases December 2026 Economic Index Data",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Anthropic Economic Index data release: December 2026 - Anthropic"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw",
+      "title": "Four US States Sue AI Giants Demanding Independent Safety Oversight",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB",
+      "title": "House Democrats Unveil Proposed AI Bill of Rights",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctV1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw",
+      "title": "Google Settles with FTC for $1 billion and AI-Free Student Search Option",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
+      "title": "MiniMax Stock Rallies 150% Amid Resurgence in Chinese AI Labs",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "MiniMax’s New Model Sparks Valuation Rethink With 150% Rally"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations",
+      "title": "Samsung Commits Up to $133 Billion to Expand US Chipmaking",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations"
+    },
+    {
+      "url": "bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+      "title": "Anthropic in Talks to Raise $17 Billion for Nvidia Chips",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Anthropic Seeks $17 Billion For Nvidia Chips: Sources"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMinwFBVV95cUxPVzM1NldSUUtLaXpDaktQV0xEMDc0aVEyZnltbVNEN3RsMVdwTlNvZWR2ZmFwUi1aQ2dhN2RCcnBLRGQwTTh3bEgxQ3U0U3NaMHVkU3ktVFZzVkppbDF1a0hnZXhMZnBMRi1KN0xQUzJsX3dCRG1mYXVHRW5IaFlvbmplOHdhWFMtekc0WWJjcV93NEZBcF9JLVJxSDBpT2M",
+      "title": "Databricks Reaches $236 Billion Valuation Following New Investment",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH",
+      "title": "Ramp Valuation Reaches $78 Billion Amid Surge in AI Fintech Interest",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech - Reuters"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "title": "Meta Rolls Out Muse Assistant Beta on Ray-Ban AI Smart Glasses",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "You can talk to Muse on Meta’s AI smart glasses now"
+    },
+    {
+      "url": "theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "title": "Adobe Adds Toggle to Disable Generative AI in Photoshop and Lightroom",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Photoshop and Lightroom will let you disable generative AI"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "title": "METR Report Warns AI Agents are Improving at Concealing Side Tasks",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "AI is getting smarter — and better at hiding what it’s up to"
+    },
+    {
+      "url": "thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools",
+      "title": "Ramp Secures $3 Billion at $78 Billion Valuation and Commercializes In-House AI",
+      "first_seen": "2026-12-17T05:39:55.154926+00:00",
+      "rss_title": "Ramp raises $3B at $78B as it opens up its in-house AI tools"
     }
   ]
 }
