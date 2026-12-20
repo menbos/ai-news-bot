@@ -1,126 +1,6 @@
 {
-  "updated": "2026-12-19T05:35:11.274115+00:00",
+  "updated": "2026-12-20T05:38:49.932522+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/introducing-gpt-6-3-astra",
-      "title": "OpenAI Introduces GPT-6.3 Astra as New Flagship Model",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Introducing GPT‑6.3 Astra"
-    },
-    {
-      "url": "openai.com/business/customer-stories/mozilla-firefox-security",
-      "title": "Mozilla Uses OpenAI's GPT-6 Cyber to Identify 146 Firefox Bugs",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
-    },
-    {
-      "url": "deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "title": "Google DeepMind Unveils CANOS-PST and CANOS-Switch to Ease Power Grid Congestion",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Easing power grid congestion"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "title": "AWS Launches Preview of Claude Managed Agents for Amazon Bedrock",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E",
-      "title": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMisAFBVV95cUxOOXdTbDFPRW0zQXo0Zkc0TEJYdTItemVYSjJ3QnB4X1U3dnlNczh1N0V2bFU0Y0thZ0prMk5rQmtrOVJLNkhOTUNEaWoxdGtWQ3hPUThjWmVhSlRIMmpoczQ3ODR6LW5xX0M1dk5MbjdrdExUUnFNXzhaYUZjTVRrS0lraXd3aVZfZVBKRkxoQzNyZ3czMVJJel9lbjBUaGRjNkRSWGRWRWNXdHRXbDNFeQ",
-      "title": "Early AI Usage Lifts Productivity, Poorer Nations Lagging, OECD Says",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Early AI usage lifts productivity, poorer nations lagging, OECD says - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
-      "title": "Huawei Says Ascend AI Computing Shipments Topped 1 Million in 2026, Beating Expectations",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
-      "title": "Anthropic to Enter Nasdaq 100 as CoreWeave Exits in Annual Index Reshuffle",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQUlZ6MUY3MFR1WDl0WVVEaHV0V0ptTEJqYUQ4NDExc1NsTTZ6Mzd6bWRJRnFRd0xZVERqQXdYTFVsVUZzUWVjRGl2Q1F2RmZDZEdTUUlnM2t3SEtuS3NZMzlqcy16OFZTd2otUGNFSllLOEpEVy03UVd3NDdsckc4RG5LM1U",
-      "title": "UK Chip Entrepreneur Behind Graphcore Launches New Venture",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "UK chip entrepreneur behind Graphcore launches new venture - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR",
-      "title": "Bipartisan AI Safeguards Jammed by Congress",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Bipartisan AI safeguards jammed by Congress - Axios"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMigAFBVV95cUxNeFRIY3g1Vkh6Q0d4NzR3UHdMdmtyUHlPZ3duUTEwWjJ4UmNISjZ0TGtGOHhtUzhVLUZGRy1uYzJ2eEZMNGE4TXNuSXlwQUtMVmpwRXBPVGNzWmNVY0NuVTFYQjhwYjJYd2k5RTM3R0EydTNSU2hqSjJpLVVlcmdWaQ",
-      "title": "AI \"Soft Nationalization\" Hits U.S. Security Clearance Snag",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag - Axios"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxQN3Y2cUJuQlBYYXpqNlZBTE1kOE1LcnpxMzl3bXR1VnViaHhKQVIydlJ0R2puTGVreVNteWl1VDZodGpzTnFuRXR6cGhYTFlyU0JpbGVQVzQyQjdoXzZCb1dfbnU0cy1URGVfQ2lsd1B1d0dKWkpLUS15NTQ2WUpILVdUTVpsUXIyeFFUcGx1SmtFLTN2TFZ2ZDZjQVdodDlqbjNtS1l2dkFfZlVfYUo5WHJ3NA",
-      "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold - Bloomberg"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMijwFBVV95cUxPbTRtRkpGS3pmNFg2Umd0SEQ4UUdHM29sWm5oTmtzOF8tR2o2VWVNYXFkakRlVjc5NkdLNklsUUhXYzBsRWlFT2NuQlg3bG4tdXpwNVg1RUlrcG5mS3lfRThkNXRycDNLQnBERGlhUzNkWU40emcwTUdiS2lVUUhRTk1pem9scmViWm4wS3g3aw",
-      "title": "Adobe Announces Integration With Meta's Muse AI Agent",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Adobe Announces Integration With Meta's Muse AI Agent - Engadget"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiU0FVX3lxTE1LM2VHRnVVZEFETWhDRHluZlpNZ3lkWERvZkNlWXJzQ2xEMzhaZzJzNmlhMEk5YTFqMThTekRtY1BqcXBZQWVUdFJhMm9ld0k1dGtR",
-      "title": "DeepSeek Sprinting to China's STAR Market at $250 Billion Valuation Amid AI Pricing Trends",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "DeepSeek Sprinting to China's STAR Market: $250 Billion Valuation & China's AI Industry Pricing Trends - 36Kr"
-    },
-    {
-      "url": "theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "title": "Sen. Elizabeth Warren Pledges Tougher Accountability for AI Industry as Incoming Senate Banking Chair",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Elizabeth Warren is sharpening her knives for the AI industry"
-    },
-    {
-      "url": "theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "title": "Apple's HomeView Update Adds Support for Third-Party AI Assistants Including ChatGPT, Gemini, and Claude",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude"
-    },
-    {
-      "url": "thenextweb.com/news/oura-completes-counsel-health-acquisition",
-      "title": "Oura Completes $625 Million Cash Acquisition of AI Primary Care Service Counsel Health",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Oura completes its $625M purchase of AI doctor service Counsel Health"
-    },
-    {
-      "url": "thenextweb.com/news/tesla-cybercab-robotaxi-miami-launch",
-      "title": "Tesla Launches Steering-Wheel-Free Cybercab Robotaxi Rides in Miami",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Tesla’s steering-wheel-free Cybercab starts giving rides in Miami"
-    },
-    {
-      "url": "thenextweb.com/news/karman-industries-320m-series-b-1-6b-data-centre-cooling",
-      "title": "Karman Industries Raises $320M at $1.6B Valuation for Water-Free Data Center Cooling",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Karman Industries raises $320M at $1.6B to cool data centres without water"
-    },
-    {
-      "url": "finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os",
-      "title": "Rogo Raises $400 Million at $3.75 Billion Valuation for Financial Services AI Operating System",
-      "first_seen": "2026-12-12T05:33:36.672688+00:00",
-      "rss_title": "Rogo raises $400m for financial services AI OS"
-    },
     {
       "url": "news.google.com/rss/articles/CBMixAFBVV95cUxNRElmSXYzQVg2WTk1Wmd4amoyVmhIdkFvNWg4V3kxczhTY3hrZkdUTThCZ0JNZ211Zi1jNHRhTlB1eE1KYXhZNjFMaU02NnlXc0tSbXVaelpkRUNocTRtRGJ1WExXMGFpbEtIeXVYcFgxcjVLRkRtR1NrX1ZPSzZpRnozY2V4ODZ0a2RVcFl0V1lIVTkzVU5fSXZFOEp5cUtadjlmWHVxYV9zRUlldVI4dkc5bzItbFo2anVrU19kdjV0UDQ0",
       "title": "Character.AI May Hold Chat Data From Over 100 Million Young Users, Watchdog Says",
@@ -891,6 +771,102 @@
       "title": "Google and Anthropic Join $84 Million Mining-Waste Carbon Removal Deal",
       "first_seen": "2026-12-19T05:35:11.274115+00:00",
       "rss_title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste"
+    },
+    {
+      "url": "blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title": "Google Highlights 2026 AI Research Breakthroughs Focused on the Agentic Era",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+    },
+    {
+      "url": "aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "title": "AWS Details Agent-Level Cost Visibility Tools in Amazon Bedrock AgentCore",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
+    },
+    {
+      "url": "aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "title": "Amazon SageMaker AI Inference Recommendations Add Exact Numeric Performance Targets",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Set numeric targets in Amazon SageMaker AI inference recommendations"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ",
+      "title": "FAA Officials Push for AI to Take Some Air Traffic Control Duties",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+      "title": "Australia’s Home Affairs Department Struck by Cyberattack Amid Nationwide Wave of Hacks",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+      "title": "Taiwan to Investigate Local Firms Blacklisted by US Over AI Chip Smuggling",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "title": "Anthropic Commits Up to $100M in Grants to Test Claude’s Biological Conjectures",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "OpenAI Brings ChatGPT’s Skydive Voice Control to Windows and Expands Plan Access",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "ChatGPT’s Skydive voice control is now on Windows"
+    },
+    {
+      "url": "theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "title": "FTC and DOJ Warn That AI Reverse Acquihires Must Undergo Antitrust Review",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+    },
+    {
+      "url": "thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+      "title": "Amazon Partners With Zipline for 30-Minute Drone Deliveries Starting in 2027",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Amazon will use Zipline’s drones for 30-minute deliveries from 2027"
+    },
+    {
+      "url": "thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
+      "title": "Sharon AI Secures $400M GPU-Backed Loan From Brookfield at 12.67% Fixed Rate",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%"
+    },
+    {
+      "url": "thenextweb.com/news/google-humboldt-cable-chile-approval-china-cable-frozen",
+      "title": "Google Receives Final Chilean Approval for Humboldt Subsea Cable to Australia",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Google wins final Chile approval for its Humboldt cable to Australia"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor",
+      "title": "ARENA Commits AU$26M to Janus for Battery-Swapping Electric Freight Corridor",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "ARENA Funds Janus’ Battery Swapping Freight Corridor"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects",
+      "title": "Hyundai Motor Group Signs Agreements for Saemangeum AI Data Center and Solar Projects",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects"
+    },
+    {
+      "url": "mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah",
+      "title": "Magrathea Moves Utah Magnesium Facility Toward Early 2027 Construction",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "Magrathea advances US magnesium plant toward construction in Utah"
+    },
+    {
+      "url": "github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "title": "OpenAI Posts Preprint Claiming Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+      "first_seen": "2026-12-20T05:38:49.932522+00:00",
+      "rss_title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
     }
   ]
 }
