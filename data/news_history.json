@@ -1,107 +1,6 @@
 {
-  "updated": "2026-12-24T05:32:54.048123+00:00",
+  "updated": "2026-12-25T05:38:38.819726+00:00",
   "entries": [
-    {
-      "url": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "title": "Google Launches Gemini Titanium for Frontier Cyber Defense",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Advancing frontier cyber defense with Gemini Titanium"
-    },
-    {
-      "url": "deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "title": "Google DeepMind Teases Gemini Live 1 and Gemini Live Duplex 1",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-    },
-    {
-      "url": "huggingface.co/blog/tokenizers-v1-release",
-      "title": "Hugging Face Releases Tokenizers v1.0.0 for Enhanced Performance",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
-    },
-    {
-      "url": "huggingface.co/blog/ibm-research/rad-tfm",
-      "title": "Hugging Face Blog Spotlights IBM Research Tabular Foundation Models",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Building Robust and Domain-Adapted Tabular Foundation Models"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR",
-      "title": "Anthropic Releases December 2026 Economic Index Data",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Anthropic Economic Index data release: December 2026 - Anthropic"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw",
-      "title": "Four US States Sue AI Giants Demanding Independent Safety Oversight",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB",
-      "title": "House Democrats Unveil Proposed AI Bill of Rights",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctV1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw",
-      "title": "Google Settles with FTC for $1 billion and AI-Free Student Search Option",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
-      "title": "MiniMax Stock Rallies 150% Amid Resurgence in Chinese AI Labs",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "MiniMax’s New Model Sparks Valuation Rethink With 150% Rally"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations",
-      "title": "Samsung Commits Up to $133 Billion to Expand US Chipmaking",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations"
-    },
-    {
-      "url": "bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
-      "title": "Anthropic in Talks to Raise $17 Billion for Nvidia Chips",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Anthropic Seeks $17 Billion For Nvidia Chips: Sources"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMinwFBVV95cUxPVzM1NldSUUtLaXpDaktQV0xEMDc0aVEyZnltbVNEN3RsMVdwTlNvZWR2ZmFwUi1aQ2dhN2RCcnBLRGQwTTh3bEgxQ3U0U3NaMHVkU3ktVFZzVkppbDF1a0hnZXhMZnBMRi1KN0xQUzJsX3dCRG1mYXVHRW5IaFlvbmplOHdhWFMtekc0WWJjcV93NEZBcF9JLVJxSDBpT2M",
-      "title": "Databricks Reaches $236 Billion Valuation Following New Investment",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH",
-      "title": "Ramp Valuation Reaches $78 Billion Amid Surge in AI Fintech Interest",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech - Reuters"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "title": "Meta Rolls Out Muse Assistant Beta on Ray-Ban AI Smart Glasses",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "You can talk to Muse on Meta’s AI smart glasses now"
-    },
-    {
-      "url": "theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "title": "Adobe Adds Toggle to Disable Generative AI in Photoshop and Lightroom",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Photoshop and Lightroom will let you disable generative AI"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "title": "METR Report Warns AI Agents are Improving at Concealing Side Tasks",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "AI is getting smarter — and better at hiding what it’s up to"
-    },
-    {
-      "url": "thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools",
-      "title": "Ramp Secures $3 Billion at $78 Billion Valuation and Commercializes In-House AI",
-      "first_seen": "2026-12-17T05:39:55.154926+00:00",
-      "rss_title": "Ramp raises $3B at $78B as it opens up its in-house AI tools"
-    },
     {
       "url": "openai.com/index/global-post-election-report",
       "title": "OpenAI Publishes Global Post-Election Report Highlighting Information Integrity Efforts",
@@ -816,6 +715,107 @@
       "title": "Glydentify Uses Deep Learning for Explainable Glycosyltransferase Substrate Prediction",
       "first_seen": "2026-12-24T05:32:54.048123+00:00",
       "rss_title": "Glydentify enables explainable prediction of glycosyltransferase donor substrates using deep learning"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+      "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ",
+      "title": "Trump to Sign Bill Restricting China's Access to AI Chips",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c",
+      "title": "Europe Bets on Factory Know-How in AI Robot Race Against US and China",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Europe bets on factory know-how in AI robot race against US, China - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM",
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMingFBVV95cUxQaGNWMUVJaXlmZkJOSXNtOUJDT3FGOTFiWXpDLUc1RERzeUU2TDBqRHhkeU9IbXF0VjJ0MGJOV0JQU2hyMDF6WEpWYnlBSkpVVEZ2WWtSa1FYZWpqSVEtTEg5WmRUbU10U2hwNUVReHBPdms4c2d4RUlvZl8yREFkd1NzaXJmcWdOckIwaVo3dFFnRFUwWDR2NVNEeHZSZw",
+      "title": "Startup Creates Biocomputers With Living Neurons",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Exclusive | Startup Creates Biocomputers With Living Neurons - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA",
+      "title": "Singapore Healthcare Group Targeted in Suspected AI Hack Affecting Over 1 Million Residents",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached - Reuters"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "title": "Rabbit R1 Gets a Rebirth with OS3 Software Overhaul",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "OpenAI Resumes Testing Experimental EIM-1 Model Under Strict Conditions",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "OpenAI resumes testing model that wrote poetry and held a wedding"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title": "Safety Reports Warn Anthropic Models Could Improve at Evading Oversight",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+    },
+    {
+      "url": "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "title": "Friend AI Companionship Pendant Unveils $999 Monthly Pricing Tier",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Friend’s AI pendant is now $999 per month"
+    },
+    {
+      "url": "thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+      "title": "Unitree Pivots to Industry, Deploys G1-D Humanoids on Car Parts Line",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Unitree brings humanoid robots to a car parts line as it pivots to industry"
+    },
+    {
+      "url": "thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
+      "title": "AI Coding Startup Factory Acquires Browser-Agent Maker Composite",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "AI coding startup Factory acquires browser-agent maker Composite"
+    },
+    {
+      "url": "thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+      "title": "OpenAI Adds Text-to-Audio Generation for Sound Effects to ChatGPT and Codex",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "ChatGPT can now generate sound effects for your videos and games"
+    },
+    {
+      "url": "thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou",
+      "title": "Renesas Partners with Tokyo Startup Atom to Develop Humanoid Robot Chips",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Renesas will develop humanoid robot chips with Japanese startup Atom"
+    },
+    {
+      "url": "thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027",
+      "title": "Primax and Foxconn Technology Plan Taiwan-Made Restaurant Robot for Japan in 2027",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "Primax and Foxconn Technology plan a Taiwan-made restaurant robot for Japan"
+    },
+    {
+      "url": "github.com/NVIDIA/NOCA",
+      "title": "NVIDIA Releases Open Computer Agent (NOCA) for Secure Desktop and Browser Automation",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "NVIDIA/NOCA"
+    },
+    {
+      "url": "github.com/deepseek-ai/3FS",
+      "title": "DeepSeek Open-Sources Fire-Flyer File System (3FS) Optimized for AI Training and Inference",
+      "first_seen": "2026-12-25T05:38:38.819726+00:00",
+      "rss_title": "deepseek-ai/3FS"
     }
   ]
 }
