@@ -1,126 +1,6 @@
 {
-  "updated": "2026-12-26T05:44:12.501745+00:00",
+  "updated": "2026-12-27T05:37:56.263359+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/human-oversight-of-ai-research",
-      "title": "OpenAI Measures Human Oversight in Agent-Mediated AI Research",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
-    },
-    {
-      "url": "openai.com/index/introducing-gpt-live-1-2",
-      "title": "OpenAI Introduces GPT-Live-1.2 with Real-Time Full-Duplex Video",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Introducing GPT-Live-1.2 with full-duplex video"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3",
-      "title": "Mistral AI Unveils Mistral 5 Nano and Flash",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Mistral 5. Nano and Flash - Mistral AI"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi1gFBVV95cUxPbjA4M3Y2bWxvbWJWOWVUSmpwckpZVDdMeU8weWtTWGZXTnFhX21jWWpkM1ZwSEoxZVRBV01sRGdnLUhqOVV0SDlSX3VGWTNsQnB5bURwUmhqYV9xN1J6WnhtVllDMlFNWkstbEhBX1NTSUZ1Yk9sb1poTUtTamNmNE9iVVM2dWM1a0EwWHVBYWdIcTc1V2kxcGhFaHNObEN0UkxKQk1rWjRfOW4wd0ltbHoyMktYbVFWMjdpRkFrV0VQWVpkQ1V5Ukk3SzYxMWcxNUFPM1BB",
-      "title": "Curtis and Kaine Introduce Bill to Bar AI from Denying Health Care Coverage",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Curtis, Kaine Introduce Bill to Prevent AI from Denying Patients Health Care Coverage - Senator John Curtis (.gov)"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE",
-      "title": "Google Launches Gemini Helium AI Model Aimed at Cutting Coding Costs",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Google launches Gemini Helium AI model that can cut coding costs - CNBC"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8",
-      "title": "Congress Poised to Take the Lead on AI Regulation in 2027",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Congress Is Poised to Take the Lead on AI Regulation in 2027 - Bloomberg"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ",
-      "title": "Huawei Targets Over 2 Million AI Chips in 2027 Amid Memory Shortage Risks",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ",
-      "title": "Character.AI Receives Court Approval for $25 Million Business Sale",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Character.AI gets court approval to sell its business for $25 million - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR",
-      "title": "Bessent Says Nvidia H200 Is Most Advanced Chip US Will Sell to China, Limit to Rise",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
-      "title": "Amazon Plans Investment in Vistra Next-Generation Nuclear Project in Pennsylvania",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQbzR6ZUszZXlRREphaTRxVzMtM0JYa29HQnVRR0ZCT0tBbWtmSU42TWNnWVNnb3Y4TXRLY0xKT2F0V2JfMDNDaW9TRXFsd0xnOWpyaTRNQUpYbzlXOXFIcDJFczRQRW1Ndm1QWXNJbUd6c241NlRhRUdtQnhJUTJpUEhJbTY",
-      "title": "Anthropic Data Centre Partner Pays Steep Borrowing Cost on $5 Billion Debt Sale",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPYmtTYnBLYldUSmlDQXNSUGlwVXlwWjNLcy1UTGVjYzdxVExrSU1PYjlCTEtXaHotNUlqRWJPRjhmZzJFcTJ2N2lYeEs2N2tKRkd1M2NjWmM2cXFSLWxHRDBXZTRBMk1OdzF6cWRNdEtWemFKUW00MklpWjRZOVhsaUNfNE8",
-      "title": "Robinhood Users Trading with Grok AI Can Opt Out of Human Controls",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Robinhood users trading with Grok AI can opt out of human controls - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE",
-      "title": "OpenAI Reverses Summer Safety Shake-Up Following Researcher Clashes",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMinwFBVV95cUxQY1hyMWxTNHBhRVJSRDJMbjBjdUIydEVxd3hPV2pWdUlidFpLa3k3bnlFczZYY3dXcWRmNEJpbHVmWjY0WElFOXlEZkFFUE9HaHYxazZWLU5xMG45R2Ffem13Yi14cTN6eEwxNHBXUUtEaDdObEFkNEhGdlE2Ty1Tb1N5U29qTXpWcGhCNzBTeWtndE5pOGFTdlNOVUk3NHc",
-      "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply - WSJ"
-    },
-    {
-      "url": "technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
-      "title": "AI Data Center Power Plans Could Drive Surge in Methane Emissions",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "The shocking methane math of the data center boom"
-    },
-    {
-      "url": "wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
-      "title": "Proposed U.S. AI Chip Kill Switch Draws Backlash from Nvidia and Security Experts",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "A Kill Switch for AI Chips Is a Security Nightmare"
-    },
-    {
-      "url": "thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
-      "title": "Microsoft Accelerates Post-Quantum Encryption Deadline to 2027 Over AI Risks",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Microsoft moves its post-quantum encryption deadline forward to 2027"
-    },
-    {
-      "url": "thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
-      "title": "Google Cloud and Ai2 Train Next Fully Open Olmo Model on TPUs with 70% Less Compute",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Google trained Ai2’s next fully open Olmo model on its TPU chips"
-    },
-    {
-      "url": "therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
-      "title": "Boston Dynamics Targets 2x Speed Gain for Atlas Following Hyundai Plant Pilot",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Boston Dynamics targets 2x speed improvement after Atlas pilot"
-    },
-    {
-      "url": "esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
-      "title": "Google and Anthropic Join $84 Million Mining-Waste Carbon Removal Deal",
-      "first_seen": "2026-12-19T05:35:11.274115+00:00",
-      "rss_title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste"
-    },
     {
       "url": "blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
       "title": "Google Highlights 2026 AI Research Breakthroughs Focused on the Agentic Era",
@@ -809,6 +689,102 @@
       "title": "earendil-works/pi: Minimal, extensible open-source AI agent toolkit and coding CLI",
       "first_seen": "2026-12-26T05:44:12.501745+00:00",
       "rss_title": "earendil-works/pi"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMidEFVX3lxTE9xRHZmTU5YWEl0azhzdEZYSDRoTmFkUS1Xb1FHbnJKUUNhRy0yaWFtOWFCMjU4NUhMS1EwaGc1bE82dUdmWVowMEN5MFluZHRZOE9Wb2tUYjRtOEhQNzc1RnhJMDhJdEhSb1pqMlJfdFB3djhK",
+      "title": "Google Cloud Documentation Lists Gemini Helium",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Gemini Helium - Google Cloud Documentation"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMikAFBVV95cUxNbnlPV3diX1VlV3hFbmRPT0NiSkdoZk5hR3NqRjh5eWwzSUoxS2g3Q1JpS3dXMFgyRUZuc1FQd1N5NEJ2YmNGRjlSX25TM1YtQkFyT180dEo5a25ZYXU2cWtaQzBRV0JtTHk4MDNpaE5zMEpOOG5UZURrSUhHZjRPcVoxYVV6SnhsUnV4aTRTVGg",
+      "title": "Yale Management Professor Urges American Companies to Protect Open-Weight AI From Regulatory Capture",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture - Fortune"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "title": "SK Hynix Starts Mass Production of HBM4E Early Amid Competition With Samsung",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+      "title": "AI-Assisted Christmas Eve Cyberattacks Hit Over 50 Chinese Payment Institutions",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs",
+      "title": "Mexico Pursues Semiconductor Sector Buildout Driven by AI Boom",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Mexico’s drive to build a chip sector on back of AI boom - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU",
+      "title": "Japanese Robotics Boss Advises Against Humanoids for Routine Factory Work",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Forget humanoids for routine factory work, says Japanese robotics boss - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT",
+      "title": "North Korea's Hackers Used American AI to Steal Faces, Files, and Crypto",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixwFBVV95cUxNbHlhaVJGRUs2RV9GdkVEanJDWTZsSG8zZVVUWjd3cnVJTjhBdWJNdzVObEZDMlpOTnkwTVc5ZFJzLUFqTEE3a014ZzZTVzBqRURObDZDaWsyeUVBWlBOeW5CakdXQVJVX05TMXJXMkJmYkpVVWk0S3JSN01BWVBKNWxraEFYai1WTkJiLVVIQVdWRTQ0bkxtc3BxWTBmUkM1cmpLYU1HVEZVWXlXZXlSeUVqc2VHcThjZDl5YjZsLUNlcmpLcnJ3",
+      "title": "Weatherproof Hedge Funds Hit by Market AI Storms",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms - WSJ"
+    },
+    {
+      "url": "wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "title": "Mobile OS Makers Shift Update Strategies as AI Accelerates Vulnerability Discovery",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "You’ll Need to Update Your Phone More Often Now"
+    },
+    {
+      "url": "thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials",
+      "title": "Outgoing Officials in Texas and Ohio Approve AI Data Centers Ahead of New Governors",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Outgoing US officials approve AI data centres before new governors arrive"
+    },
+    {
+      "url": "thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+      "title": "Iran's IRGC Threatens U.S. AI Investments in Middle East if Air Strikes Resume",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Iran threatens US AI investments in the Middle East if strikes resume"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service",
+      "title": "XPENG Launches Public Service for YoYo Business Class Robotaxi",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "XPENG YoYo Offers Business Class Robotaxi Service"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate",
+      "title": "SpaceX Rapidly Scales Solar-Powered AI Data Centers Across Multiple U.S. States",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?"
+    },
+    {
+      "url": "github.com/alibaba/open-code-review",
+      "title": "Alibaba Open-Sources Hybrid Deterministic and LLM-Agent Code Review CLI",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "alibaba/open-code-review"
+    },
+    {
+      "url": "github.com/mlflow/mlflow",
+      "title": "MLflow Scales Open-Source AI Engineering Platform to Over 60 Million Monthly Downloads",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "mlflow/mlflow"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMimgFBVV95cUxOSEhYS3hMMzF2bmxCcTBva1llcUlpNFJaNEhtRmxoaXRsUmtlR1hVWkpuVTctYjdoRk15bHc5V1lQRUpka0tWeEMyQk1zc282YVViRGFjQnNtdlNzVWZ1dXJYQ0tDMjJ0VS04VE5yZlhWN29mS05NMGt5dG9ROXJGT19fRjU5WVdzSmF2R2Z0SHVBTFlUbUE1bW9n",
+      "title": "Congress Considers Law to Illegalize AI Making Health Insurance Denials",
+      "first_seen": "2026-12-27T05:37:56.263359+00:00",
+      "rss_title": "Congress Considering Law to Illegalize AI Making Health Insurance Denials - Futurism"
     }
   ]
 }
