@@ -195,6 +195,29 @@ def test_generate_falls_back_on_request_timeout(monkeypatch):
     assert calls == ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
 
 
+def test_generate_falls_back_on_504_without_retrying():
+    # The server reports our own request timeout as 504 DEADLINE_EXCEEDED, which
+    # failed the 2026-12-28 run. Goes through the real _generate_with_retries:
+    # one call to the stalled model, then the fallback.
+    p = _bare_provider("gemini-4-hydrogen")
+    calls = []
+
+    def generate_content(model, contents, config):
+        calls.append(model)
+        if model == "gemini-4-hydrogen":
+            raise _api_error(504)
+        response = _fake_response("STOP")
+        response.text = "ok from flash-lite"
+        return response
+
+    p.client = pytypes.SimpleNamespace(
+        models=pytypes.SimpleNamespace(generate_content=generate_content)
+    )
+    out = p.generate([{"role": "user", "content": "hi"}], max_tokens=100)
+    assert out == "ok from flash-lite"
+    assert calls == ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
+
+
 def test_client_has_request_timeout():
     from src.llm_providers import gemini_provider
 

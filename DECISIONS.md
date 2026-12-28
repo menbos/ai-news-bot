@@ -34,7 +34,9 @@
 - **Source trust** — feed tier system, `blocked_sources` blocklist, and
   publisher-level re-tiering of Google News items with an "Unverified" tier
   (commit `31d83a0`, after a content farm's fabricated story reached a digest).
-- **LLM retry** — Gemini provider retries 503/429 with jittered backoff.
+- **LLM retry** — Gemini provider retries 503/429 with jittered backoff. A
+  timeout, client-side or a server 504, skips retries and goes straight to the
+  fallback model.
   (Other providers have no retry; add only if a non-Gemini provider goes
   into real use.)
 

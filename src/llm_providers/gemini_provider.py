@@ -19,6 +19,12 @@ logger = setup_logger(__name__)
 _RETRYABLE_STATUS = {429, 503}
 _MAX_ATTEMPTS = 5
 
+# 504 DEADLINE_EXCEEDED: the SDK forwards our request timeout to the server, so
+# a stalled request usually comes back as this APIError rather than as a
+# client-side timeout exception (2026-12-28). Treated like a timeout: no retry
+# on the same model, straight to the fallback.
+_DEADLINE_STATUS = 504
+
 # Per-request HTTP timeout. The SDK default is no timeout at all, so a stalled
 # request hung the daily run until GitHub's 6h job limit (2026-12-16). A
 # healthy Stage-1 call on gemini-4-hydrogen has taken up to ~4.5 min, so leave
@@ -239,8 +245,15 @@ class GeminiProvider(BaseLLMProvider):
                 return self._generate_with_retries(prompt, config, model)
             except genai_errors.APIError as e:
                 last_error = e
-                # Advance to the fallback model only on transient overload/limit.
+                # Advance to the fallback model only on transient overload/limit
+                # or a server-side timeout.
                 is_last = index == len(models) - 1
+                if getattr(e, "code", None) == _DEADLINE_STATUS and not is_last:
+                    logger.warning(
+                        f"Gemini model '{model}' hit the server deadline (504); "
+                        f"falling back to '{models[index + 1]}'"
+                    )
+                    continue
                 if getattr(e, "code", None) in _RETRYABLE_STATUS and not is_last:
                     logger.warning(
                         f"Gemini model '{model}' still {e.code} after "
