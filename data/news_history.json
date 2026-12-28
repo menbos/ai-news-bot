@@ -1,192 +1,6 @@
 {
-  "updated": "2026-12-27T05:37:56.263359+00:00",
+  "updated": "2026-12-28T06:54:53.884756+00:00",
   "entries": [
-    {
-      "url": "blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "title": "Google Highlights 2026 AI Research Breakthroughs Focused on the Agentic Era",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
-      "title": "AWS Details Agent-Level Cost Visibility Tools in Amazon Bedrock AgentCore",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
-      "title": "Amazon SageMaker AI Inference Recommendations Add Exact Numeric Performance Targets",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Set numeric targets in Amazon SageMaker AI inference recommendations"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ",
-      "title": "FAA Officials Push for AI to Take Some Air Traffic Control Duties",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
-      "title": "Australia’s Home Affairs Department Struck by Cyberattack Amid Nationwide Wave of Hacks",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
-      "title": "Taiwan to Investigate Local Firms Blacklisted by US Over AI Chip Smuggling",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "title": "Anthropic Commits Up to $100M in Grants to Test Claude’s Biological Conjectures",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "title": "OpenAI Brings ChatGPT’s Skydive Voice Control to Windows and Expands Plan Access",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "ChatGPT’s Skydive voice control is now on Windows"
-    },
-    {
-      "url": "theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "title": "FTC and DOJ Warn That AI Reverse Acquihires Must Undergo Antitrust Review",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
-    },
-    {
-      "url": "thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
-      "title": "Amazon Partners With Zipline for 30-Minute Drone Deliveries Starting in 2027",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Amazon will use Zipline’s drones for 30-minute deliveries from 2027"
-    },
-    {
-      "url": "thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67",
-      "title": "Sharon AI Secures $400M GPU-Backed Loan From Brookfield at 12.67% Fixed Rate",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Sharon AI borrows $400M from Brookfield against its GPUs at 12.67%"
-    },
-    {
-      "url": "thenextweb.com/news/google-humboldt-cable-chile-approval-china-cable-frozen",
-      "title": "Google Receives Final Chilean Approval for Humboldt Subsea Cable to Australia",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Google wins final Chile approval for its Humboldt cable to Australia"
-    },
-    {
-      "url": "cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor",
-      "title": "ARENA Commits AU$26M to Janus for Battery-Swapping Electric Freight Corridor",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "ARENA Funds Janus’ Battery Swapping Freight Corridor"
-    },
-    {
-      "url": "cleantechnica.com/2026/12/18/hyundai-motor-group-signs-investment-agreements-for-saemangeum-ai-data-center-solar-power-projects",
-      "title": "Hyundai Motor Group Signs Agreements for Saemangeum AI Data Center and Solar Projects",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center & Solar Power Projects"
-    },
-    {
-      "url": "mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah",
-      "title": "Magrathea Moves Utah Magnesium Facility Toward Early 2027 Construction",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "Magrathea advances US magnesium plant toward construction in Utah"
-    },
-    {
-      "url": "github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "title": "OpenAI Posts Preprint Claiming Proof of Birch and Swinnerton-Dyer Rank Conjecture",
-      "first_seen": "2026-12-20T05:38:49.932522+00:00",
-      "rss_title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE",
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMingFBVV95cUxPUGEzVlprRm1jUUg2LXRTOXVUU2hIaklmYmpVUFdkZ05FbnZ1Ul9qZWgtQnU2a0xMVTJUOVJXaUlOc2NrdDRmMTh0NFl3ZGw4Y1hVRUZjeWY3eldhdDZib2p2YlBFN2ZsSzhrWGtPR0psQnNSZE9LM3VZOEQ4aWtLZllyeEoyZjZxS2ZvdjhubVBQdUFvcURlRndqZ2pLdw",
-      "title": "Watch New AI Chip Export Controls Pass US Senate",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "Watch New AI Chip Export Controls Pass US Senate - Bloomberg.com"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0",
-      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
-      "title": "Singapore Tightens Pressure on Megaspeed With New Probe",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity",
-      "title": "Walmart Heiress Speaks Out About Her Fears for Humanity",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNOFBPZkE0b3VSdVRoX1lUaDVDRG9HbWd5QWVXaDFXYnBKaXQ1dWxTR2V4ZXVqTFVOOU1Bd1lUY2tkU2J0ZWo0YTYwN1B4b0l3UWc4N21BZmdwZEhjclNXeDc1eVU0b3JGZUx5aHdMX2tqQmtPTUg2UEl6NVpwcnBCOV92bkE",
-      "title": "China’s AI industry is in a dark mood",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "China’s AI industry is in a dark mood - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQajdKV1ptUXRUSHI3WHNoM1d5YmZWRExzMnJHeHNrUEprZ0tvWkltQUpPaUl3UFlDNVRfeVFQc0E4cFI5SzJGcTRwYlJIRlRMcDJaM0RLallzdXJHVWNhaGRsVy13Sno2MXdzenR1WlJkbUtxdTN2WjNGQlZmc25EVy1FZDE",
-      "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiqgFBVV95cUxOLVhfSHM4dEJ3TEJFOE9OUGM1WUF3WkJfWG1qVG1DRjJ3cHNHSXNoTHhSMWUtU0Z3R3R2WFZyZlZIRWcxblhsYW5ZbnpwZ3BWRDRtc25MYzltWWk2cU9hOXU0dlpKNmpSTlBKVXVZLXpEN0pKV01PaC1keF9uTnFGSHlMQjNjQ3hBZ0lsYy13ZHE5MkZGb3ZxRy1ZOGktQXVuOUQ0TFVKSTg1UQ",
-      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon. - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiwAFBVV95cUxOTzIxaG1FQ0pvaFpZbnhVb0lkOTRIeFU3a0ZKRU5DYWVvRHdlRUVaOXJVTzdYc1N0UWpmZUxMdXFPS3ZqcXkycEJhR0xlN3lXal9SVTR6RTN3Nm13dnRHV2h2NnVKQTVIdWw1eWdXdnhmeEw3WUd2MzN1OEExOUVPUHBqdmNjSklWY0JHbkxMM2YxZkFRaW1ScUF5WUo0N0llMEo0M1pYRlNNVmF3M1RBdkNpLXItY2lSeFZTYkVxNDM",
-      "title": "Watch Point Capital Raises $687 Million for Government- and Defense-Tech Bets",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "Exclusive | Watch Point Capital Raises $687 Million for Government- and Defense-Tech Bets - WSJ"
-    },
-    {
-      "url": "thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu",
-      "title": "Meta releases Muse Glimmer 1.5, a free coding model for one consumer",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/ftc-doj-reverse-acquihires-hsr-merger-filing",
-      "title": "FTC and DOJ say AI ‘reverse acquihires’ now need a merger filing",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities",
-      "title": "Palo Alto Networks agrees to buy Clutch Security, reportedly for $500m",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
-      "title": "Nvidia joins backlash over Anthropic's research block as Musk agrees",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees"
-    },
-    {
-      "url": "cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00"
-    },
-    {
-      "url": "github.com/HiveForensics-AI/knolo-core",
-      "title": "HiveForensics-AI releases Knolo core framework for verifiable AI agent knowledge sharing",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "HiveForensics-AI/knolo-core"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMikAFBVV95cUxQUlg1bUdvbGQ2alNJa3BsdWQ1ck9aYkhIekMxVmlpVmlfZ09TXzFYa3VhT2RWV3NIU0UxQzI0aWpta0RYVXdSUEtYOFhGSjJPdGZibWExdDl3OGhTMVhMWExMYVBzSGZkdWFwTEtIbmR3bTRiQjJyazBzalZTUXBfVWZzVDlvQ0twNWdKLXAxdVQ",
-      "title": "Robinhood Enables AI Trading via ChatGPT, Grok, and Muse",
-      "first_seen": "2026-12-21T05:42:03.492073+00:00",
-      "rss_title": "Robinhood Enables AI Trading via ChatGPT, Grok, and Muse - entARABI"
-    },
     {
       "url": "openai.com/index/gpt-ada-physics",
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -785,6 +599,113 @@
       "title": "Congress Considers Law to Illegalize AI Making Health Insurance Denials",
       "first_seen": "2026-12-27T05:37:56.263359+00:00",
       "rss_title": "Congress Considering Law to Illegalize AI Making Health Insurance Denials - Futurism"
+    },
+    {
+      "url": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc",
+      "title": "Donald Trump says China export controls bill will become law without his signature",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "Donald Trump says China export controls bill will become law without his signature - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE",
+      "title": "China submits draft AI bill to top legislature for first review",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+      "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+      "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c",
+      "title": "OpenAI’s rocky road to IPO",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "OpenAI’s rocky road to IPO - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQVFYwc3N6SUlLeEprblo3RW93QzVZNDlnaWV1aU4zaG9TVEdNSVlTbVh3MWQ2VnVJcWpTMmR1c1lhOVVtZVIyTkF1cG9CSVNrOEdDdXFjb3h6SHlmckVjY3BKTnh0WEVBLXNITXRkcWRYYV91SEZLV1JRM2pqYjN3ZWlEQVo",
+      "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "Amazon AI health assistant duped into helping list own bugs and errors - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg",
+      "title": "AI debt insurance cost surges to record level",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "AI debt insurance cost surges to record level - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMibEFVX3lxTE4tM2F3d0dzZjlSQ0ttWmFhbXVIRUZSUWQtZzRQQk1XT1dTSWJEWjdlaERlUW5wV2M4RUxLZ0hUZGlYdlowZGdHWnZxMy1KWTBfTUVfbnMyZ1NDZXBSY2dZRTRlS09zczg1LUpsLQ",
+      "title": "AI is done waiting for your prompts, heralding a new era",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "AI is done waiting for your prompts, heralding a new era - Axios"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use - WIRED"
+    },
+    {
+      "url": "thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
+      "title": "Claude Code’s creator hasn’t read every code change ‘in a while’",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "thenextweb.com/news/data-centre-appeal-europe-opposition-killala-mayo",
+      "title": "One man’s appeal stopped a €1.5bn data centre as Europeans push back",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00"
+    },
+    {
+      "url": "github.com/Panniantong/Agent-Reach",
+      "title": "Panniantong/Agent-Reach Gives AI Agents Zero-Fee Access to 14+ Web and Social Platforms",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "Panniantong/Agent-Reach"
+    },
+    {
+      "url": "github.com/opendatalab/MinerU",
+      "title": "opendatalab/MinerU 4.5 Advances Open-Source Document Parsing for Agentic Workflows",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "opendatalab/MinerU"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMitwFBVV95cUxQXzIxa2FvYmxhaFhldFMzRXBuWkJsVjhBbU5rbW50ek42VTI3eE4tRXVzNGZMZ0pXSjlraTJpOVJCdFV5TEpNeERwOTF0MG9BTEVDQ3ZYWVVBbkFUOVB0TmNlclp1dHlFcmNrbi1NNENKWHNnUFQxTURMTjJkVUFaNXctc1JiTG14Y0FFa3FvckYwWlduMGRKR2FreTVEQzFxc1lHOVp6bmwtVHRjN3dVRUtab2dUOU0",
+      "title": "White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains - The Defense Post"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMi3AFBVV95cUxQdFdJRk1sMEpGNy1zcWVxMUZjb2pHd1VYZGpGV1Fyankwam5pWnBiWUpqc1B3VEM4b2ZnbEZPTW1JdFBhYlQtMnNfeGc1LWFNV2FFTmpoY2s2Wk14d0RGMllYS2FPbFJQM01ZU3BUVExHa2gxQmlNN2ttTmEwMjJjS3B0ZTRJU3V5cjlBR3RIOVJNX2JoMkpOeHpUdk9CeG1LUXhIcUo3Y053d2k3LXpNZ0cwREREQk13LUtGOWw3QzFKbVNVZDc2ajVJZF9sUzB2cHhrX2k5TUU3OVpV",
+      "title": "New Executive Order Targets State AI Laws; States Show No Signs Of Backing Down",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "New Executive Order Targets State AI Laws; States Show No Signs Of Backing Down - Legal 500"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn",
+      "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+      "first_seen": "2026-12-28T06:54:53.884756+00:00",
+      "rss_title": "Washington failed on AI safety all year. How Californians in Congress want to change that - Los Angeles Times"
     }
   ]
 }
