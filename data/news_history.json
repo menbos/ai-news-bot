@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:54:53.884756+00:00",
+  "updated": "2026-12-29T05:45:21.141460+00:00",
   "entries": [
     {
       "url": "openai.com/index/gpt-ada-physics",
@@ -706,6 +706,102 @@
       "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
       "first_seen": "2026-12-28T06:54:53.884756+00:00",
       "rss_title": "Washington failed on AI safety all year. How Californians in Congress want to change that - Los Angeles Times"
+    },
+    {
+      "url": "aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "title": "AWS Launches Amazon Bedrock Managed Agents for OpenAI in Preview",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirAFBVV95cUxQTENIOVVCTWc0Qmg5ZUV1eURFMGhJc09MX0o5aW95bU1NdVJmZ3FYbFhpaGlpSWFVR0VVNVF5OWFiLUhWcHhVVkNheTlILW9saGY2YnRzV3JTeDJkX3RNRkx1amlBWk5TbW8wTlg4dE9ETW5FNlhfdFI4S1lKVEV2MTN1Y3BiRDRZRnBhNlBkbFg1UmhQZmQ2cnUyMVdlWXY3Y3piS1dOdlNpb2JH",
+      "title": "Anthropic Details Device Data Collected in Controversial Test",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Anthropic broke down how much device data it collected in its controversial test - Business Insider"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw",
+      "title": "Court Documents Show Former OpenAI and Anthropic Researchers Detailed Effort to Lower Safety Standards",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE",
+      "title": "US Goods Trade Deficit Hits Record on AI-Led Imports Surge",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "US goods trade deficit hits a record on AI-led imports surge - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMisgFBVV95cUxPVDhsaVRmaDhHZnJuaFBEVUd3QXZKS09CZGdCSUd6T2lWdEViNUxfQnF0c1NFLTQ3TXdPd1QzU2w0ZXJVTFhqWGFXRmRfUjNxdlJCbU9xb2ZXU2J1Y3g2ZzVwcUhEeE80RmdRSG0yVDlxZUJCNERjX0JqZG0wcGpxV2NKbl9nOWdpaXdqRnV2RmtMQm5zSkp0LXc5ajROZG4zXy1LTkVtazBDUDNoaUlYaFZR",
+      "title": "TIM Drops Board Review of Italy's Bid for EU-Backed AI Gigafactory",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+      "title": "Pentagon Removes Chinese Memory Maker CXMT from Military Blacklist",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
+      "title": "Ant Group Unit Robbyant Raises $898 Million for Humanoid Robotics and Foundation Models",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+      "title": "Chinese AI Companion App Tipsy Chat Reaches Over $1 Billion Valuation",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiigFBVV95cUxOZE0xMnJMNVJMVU5EM0I5NHRSbWR0WDNqSXB6NW5LOWxVV1VGWEhjUDJUZDdNQzdnaV9od2VVNldLYzRHR1FnMjhEZFVwb1ZyaWx6WnBKRk5zdVVKeFBfc0xBQXhMR1BPMS02VWVYbWQ5X2ZZRmVtZWZfZGxYbW4wdHUzV1lKam04eEE",
+      "title": "AI Reshapes KPMG's Auditing Process",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "How AI Is Changing KPMG’s Auditing Process - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiugFBVV95cUxOTEJDYWNtYW5YbEZUalRTUi1hd2thUGJ5MHZmTXpmZ29GeDlwUnB0LVJzS1RUX2pRWTRDUFdmOXdHUWVxY2lSRHNOUmViWTFHek9iUlZRM3NYdXhSM1JRa2F4UHZPSEZWaXltN2R5ZXhTbjNTVGw4VE85dEROZ0I2cHFldkNESFNxY3Jlek5aVUFGT3VjdTJlQjQ5NGJYdFpTMnhLMGNCejhyVWdJWEJMRU5Ca3RLRFNHcFE",
+      "title": "Junior Hires Produce More With AI While Losing Ground on Pay",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay? - WSJ"
+    },
+    {
+      "url": "wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
+      "title": "AI's Advances in Mathematics Spark Debate Over Expert Displacement",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Math Drama Is Officially the Sexiest Drama"
+    },
+    {
+      "url": "thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+      "title": "OpenAI Codex Cloud Adds Browser-Based iPhone and iPad App Previews Without Xcode",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed"
+    },
+    {
+      "url": "thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus",
+      "title": "Reflection AI Halves Nvidia B300 GPU Footprint for 501B Beam Model",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Reflection says its Beam model now runs on half the Nvidia GPUs"
+    },
+    {
+      "url": "thenextweb.com/news/munters-record-data-centre-cooling-orders-us-colocation",
+      "title": "Munters Secures Record $450 Million US Data Center Cooling Orders",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Munters wins record $450M data centre cooling orders from a US firm"
+    },
+    {
+      "url": "thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+      "title": "German Consumer Watchdog Issues Legal Warning to Meta Over Muse AI Agent Terms",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms"
+    },
+    {
+      "url": "github.com/0x0funky/agent-sprite-forge",
+      "title": "Open-Source Agent Sprite Forge Automates 2D Game Art and Playable Browser Games",
+      "first_seen": "2026-12-29T05:45:21.141460+00:00",
+      "rss_title": "0x0funky/agent-sprite-forge"
     }
   ]
 }
