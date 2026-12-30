@@ -1,87 +1,6 @@
 {
-  "updated": "2026-12-29T05:45:21.141460+00:00",
+  "updated": "2026-12-30T05:42:56.801040+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/gpt-ada-physics",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "openai.com/index/introducing-gpt-6-2-cyber",
-      "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00",
-      "rss_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
-      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ",
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00",
-      "rss_title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m",
-      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00",
-      "rss_title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
-      "title": "Moonshot, Tencent Unveil AI Models Focusing on Affordability",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ",
-      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00",
-      "rss_title": "OpenAI Will Have to Walk an IPO Tightrope in 2027 - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiowFBVV95cUxOZlpidzhSSm5NX2FEbWJRd3NCNUNPRUFWZG1QWUpqb25Zb1E4RlRIOU1mOW5KZ1BSOHJXeTBFNjlseFZEYUZOYTRnWUgtd2steUE2V3dNb2xTSFdBdXo3ZEJoQkF3UUN1Q3Nhb1dFY2tRRUxzMmdob0tySHJsM2I2N25vcG5yRURsOUpfQWlsVV84dnl1ZC1oclZ0eXdoODNHZmZB",
-      "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00",
-      "rss_title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiqwFBVV95cUxPaWxHakpXUjVEMWRzd1BNSHJIZkZPcTg1VDFuLTRrcFJ6emdOX2tGOVpNTnUwS3BuaWRKc1c1RU82MlV4Tk1mZGFMa21vOU5oZ0JuOWZLYmFiOVo3MlBUakJTNVJQWFRJbzY5UUdXbE1QbENFdUlrS3lnQnR5MXRfZjFWbU1pdTR0WDh0V2dwZE1TdldOeXBPTU9YMkxiWXRXdVFaWU91U1IyUFk",
-      "title": "Meta Launches Muse Network, Letting Users' Personal AI Agents Work Together",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00",
-      "rss_title": "Meta Launches Muse Network, Letting Users' Personal AI Agents Work Together - Engadget"
-    },
-    {
-      "url": "theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
-      "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
-    {
-      "url": "thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
-      "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
-      "first_seen": "2026-12-22T05:35:33.343651+00:00"
-    },
     {
       "url": "openai.com/index/chatgpt-financial-services-updates",
       "title": "OpenAI Updates ChatGPT for Financial Services with GPT-6.3 Astra",
@@ -802,6 +721,119 @@
       "title": "Open-Source Agent Sprite Forge Automates 2D Game Art and Playable Browser Games",
       "first_seen": "2026-12-29T05:45:21.141460+00:00",
       "rss_title": "0x0funky/agent-sprite-forge"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMirAFBVV95cUxQYWFJVWY5OGxNUGdDcU5lbWFOVHFTUUJYTktXY0J6emtOS0FSRDJ0aEZyNnpzb2ZfTDFKUy12Z2RDOWUtbVZtbjhzTnJNcGJXdlhuV05BT3doMkg4V3NjenJ1cXVocnZTTGd3UXR4NEh4X3NyeHVKd184UTZwRURiX0k3dVRVS0M3eDJkMWpPU2xneTJTUFVkN0FkU1FGbzRvM3NST2xuYTlveE0z",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "Pallone Announces February 9 Hearing with AI CEOs | - Democrats, Energy and Commerce Committee | (.gov)"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy",
+      "title": "Google Says Hacker Stole Code of Two Gemini AI Models in Data Breach",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM",
+      "title": "Nvidia's Grip on AI Market Loosens as Huang's Troubles Persist",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
+      "title": "Singapore Cyberattacks Expose Millions of Records as AI Fuels Hacking Threats",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+      "title": "Huawei Touts 1 Trillion Yuan ($150 Billion) Sales Record and Massive AI Chip Demand",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "Huawei Touts Sales Record and Massive AI Chip Demand"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPWDB1bVRLQ0cwRnF4dENnZWlPVFZ3UGFHVmtscWlNSUFhVEwwcFVSWFNMQmNlN1dFcVVyai1qM1FubmJDVUhhUlMwbW82dFZVaExhWFJCR1NLeEZKWlIxU2VPemVDeVdaTTZ5RUl5d0NXZWViY0FMak9MN05peS1WVnJRRG0",
+      "title": "Anthropic Disables Hidden Claude Fraud Test After Spyware Accusations",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "Anthropic disables hidden Claude fraud test after spyware accusations - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQVGJheXdicFNNd2tZXzdvMlV6OVlxbE1RQWxiSFZXMlBXZWtJTUpBcEs4elgwbHdFQ2lBcU5CaUpfLUtZNFBhc24zSU1yQXRLbFdwbEJQRWZGQVBsdWd3eHFQVE9JUklXSUlHSDdmWjZXNmhicW1XbDhJallXOExaVkZ0aUE",
+      "title": "AI-Driven Megadeals Push Global M&A Above $5 Trillion",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "AI-driven megadeals push global M&A above $5tn - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMioAFBVV95cUxPVGJ1MzZPNEkzSjA5OFd3dG5RZ3M0Vm5HNzFiR0oxcEd6RkVDcHBQemhBNmpnOXBUclJSWkQzRmE3MUttc25mQ3M4Q3dyVktheEo5NVpzTlBZWldiMVpMQ2FwVVdrREh1Y0pPczZ4TFU2Zm1EdHdvY09VSDdRcktBVXBGLXNaWEhXQmRtNXN6WXN3MmIweUdnSjhWNk5mTDBH",
+      "title": "US AI Chip Curbs Turn Rare-Earth Stocks Into Bet on Non-China Magnet Supply",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China - Business Insider"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiU0FVX3lxTE01TnRpdmZJVU1RaUlROTBZUmxvVENjblBRbzV4eU9YU3g2LXprUWo2UkF2akdmSDk1SUZWdkplV1hxNktNZGk3RzFXUUtreTlaOWc0",
+      "title": "DeepSeek Captures Half the Market as China's Large AI Model Industry Launches Counteroffensive",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive - 36Kr"
+    },
+    {
+      "url": "theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "title": "Sony PlayStation May Have Trained AI on User Personal Data for Months Before Notification",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "PlayStation has been training AI on your personal data for months"
+    },
+    {
+      "url": "thenextweb.com/news/waymo-pennsylvania-driverless-approval-philadelphia",
+      "title": "Waymo Cleared to Operate Driverless Cars in Philadelphia and Pittsburgh",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "Waymo cleared to run driverless cars in Philadelphia and Pittsburgh"
+    },
+    {
+      "url": "thenextweb.com/news/south-korea-humanoid-robot-safety-guide-no-fences",
+      "title": "South Korea Issues First Safety Guide for Fenceless Humanoid Robots Working Beside Humans",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "South Korea says humanoid robots can work beside people without fences"
+    },
+    {
+      "url": "cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip",
+      "title": "XPENG's XENITH Partners with Senior Auto and JOYNEXT on Turing AI Chip and L4 Physical AI",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip"
+    },
+    {
+      "url": "arxiv.org/abs/2612.45484",
+      "title": "Training-Free Three-Stage LLM Router Matches Opus 4.8 Accuracy at 10% Cost Across Thousands of Agents",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System"
+    },
+    {
+      "url": "arxiv.org/abs/2612.45506",
+      "title": "Study Finds Benchmark Labels Disagree With Human SOP Evaluations on 23% of Enterprise Agent Runs",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents"
+    },
+    {
+      "url": "arxiv.org/abs/2612.45408",
+      "title": "GWM-Elysium-v1 Unifies Agent Planning With Real-Time Omni-Streaming World Modeling",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction"
+    },
+    {
+      "url": "arxiv.org/abs/2612.45573",
+      "title": "BRACE-KV Delivers Risk-Controlled KV-Cache Compression Using 38.86% of Full Cache Budget",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression"
+    },
+    {
+      "url": "github.com/NVIDIA/warp",
+      "title": "NVIDIA Warp Trends on GitHub as Open-Source GPU Framework for Physics and Robotics",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "NVIDIA/warp"
+    },
+    {
+      "url": "github.com/lusor-ai/lusor",
+      "title": "Lusor Open-Sources Hybrid Mobile Agent Framework With Native Rust CLI and MCP Support",
+      "first_seen": "2026-12-30T05:42:56.801040+00:00",
+      "rss_title": "lusor-ai/lusor"
     }
   ]
 }
