@@ -1,119 +1,6 @@
 {
-  "updated": "2026-12-30T05:42:56.801040+00:00",
+  "updated": "2026-12-31T05:38:27.560967+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/chatgpt-financial-services-updates",
-      "title": "OpenAI Updates ChatGPT for Financial Services with GPT-6.3 Astra",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
-    },
-    {
-      "url": "openai.com/index/voyager",
-      "title": "OpenAI Launches Voyager Program to Provide Access to Next-Generation AI Capabilities",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Introducing OpenAI Voyager"
-    },
-    {
-      "url": "deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "title": "Google DeepMind Evaluates Built-In Real-Time Security Oversight Agent",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Bringing real-time security oversight to AI agents"
-    },
-    {
-      "url": "huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "title": "LFM3 Achieves Up to 4.5x Faster Performance on Laptops and Phones Using DFlash2 Drafters",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
-    },
-    {
-      "url": "blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "title": "GitHub Explores Self-Improving Data Analytics Agent That Learns Between Requests",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "What if your data analytics agent can learn in between requests?"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ",
-      "title": "Anthropic Shares Early Results and Updates on OSS Scanner",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "OSS Scanner: Early results and updates - Anthropic"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR",
-      "title": "White House AI Task Force Says Existing US Laws Already Protect Americans",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "White House AI task force says US already has laws to protect Americans - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR",
-      "title": "China's Securities Regulator Vows Stronger Action Against AI Risks",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
-      "title": "Biggest US Power Grid Watchdog Calls for Halt to New Data Center Hookups",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
-      "title": "MiniMax Highlights China's AI Shift Toward Computing Without Nvidia Chips",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U",
-      "title": "Anthropic Expects Self-Improving AI by Next Summer, Financial Times Reports",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Anthropic expects self-improving AI to arrive by next summer - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxNVVV4d2NfelY0SWlTaXRlYzgteTgxaFVVRXBCTjh2V0tSMVctZHZxUGhFSnNXSTZnUzF6dXJQcUtDb29XUlJLUFRYOEtJQWR3R0FjRmFybTFkQkNMUlJKbUo3QTVFdmw1V053d1FLV0Y2TGdaU0s2MnI5LVk0WGxJZDc1Q2I",
-      "title": "SAP Pursues French AI Start-Up in Largest Deal for 8 Years",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "SAP targets French AI start-up in biggest deal for 8 years - Financial Times"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "title": "Grammarly Parent Superhuman Reaches $3M-$3.5M Settlement Over AI Expert Review Lawsuit",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
-    },
-    {
-      "url": "theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "title": "Google Acknowledges AI Search Features Are Reducing Website Traffic",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Google admits AI search is making ‘far fewer people’ visit websites"
-    },
-    {
-      "url": "thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg",
-      "title": "AI Startups Including Rogo, Sierra, Harvey, and Perplexity Posted Negative Gross Margins",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "AI startups’ gross margins went negative on model bills, Bloomberg reports"
-    },
-    {
-      "url": "thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
-      "title": "Drone Maker Quantum Systems Reaches $11 Billion Valuation in Series D Extension",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Quantum Systems hits an $11bn valuation as it extends its Series D"
-    },
-    {
-      "url": "esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell",
-      "title": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00"
-    },
-    {
-      "url": "esgtoday.com/amazon-backs-960-mw-advanced-nuclear-project-with-x-energy-vistra",
-      "title": "Amazon Backs 960 MW Advanced Nuclear Project with X-Energy and Vistra",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "Amazon Backs 960 MW Advanced Nuclear Project with X-Energy, Vistra"
-    },
-    {
-      "url": "cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou",
-      "title": "XPENG Opens YOYO Level 4 Robotaxi Service to the Public in Guangzhou",
-      "first_seen": "2026-12-23T05:36:05.552214+00:00",
-      "rss_title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou"
-    },
     {
       "url": "openai.com/index/animating-worlds",
       "title": "OpenAI Previews AI Tools for Creating Fully Editable Animations",
@@ -834,6 +721,114 @@
       "title": "Lusor Open-Sources Hybrid Mobile Agent Framework With Native Rust CLI and MCP Support",
       "first_seen": "2026-12-30T05:42:56.801040+00:00",
       "rss_title": "lusor-ai/lusor"
+    },
+    {
+      "url": "aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "title": "AWS Launches SageMaker Generative AI Inference Recommendations on HyperPod Clusters",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+    },
+    {
+      "url": "nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "title": "U.S. Government Reaffirms Warning on Frontier Lab Discoveries Posing Risks to Cryptography",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "USG Follow-Up Joint Statement on Post Quantum Cryptography"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g",
+      "title": "Investors Eye Space as Extension of AI Infrastructure Bets",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Investors eye space as extension of AI infrastructure bets​ - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw",
+      "title": "Indonesia States It Does Not Re-Export Nvidia Chips",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Indonesia says it does not re-export Nvidia chips - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
+      "title": "China Prepares Measured Initial Retaliation Ahead of Sweeping U.S. Chip Curbs",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "China Set to Start With Measured Retaliation to US Chip Move"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+      "title": "Italian Startup Domyn Submits Last-Minute Bid for EU AI Gigafactory in Italy",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "title": "Elon Musk Says SpaceX and Anthropic Resolved AI Model Access Dispute",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMifEFVX3lxTE5HR3VyT2lsVnoxWHd1VDlCYkh2dFY1RkJ5eTh6UWdzNFlrQ3d4ZW8yLTF0VXMwTW9mSEkwdHZQYmdRNHZLUVA3VVlEUHlBZFJOOGRTWFRCZ3pETVFBcW1EY2FhMGFEalRYRVY0a2NZeG5PWHVLeEswYk42eXQ",
+      "title": "Meta Pursues Billion-Dollar Effort to Acquire Global Book Corpora",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMitgFBVV95cUxOX1RKNGJlY00ydnhlU2JoZTdPdGlPRzJZX0pGdTI4MEJlZUt0dlFBWWtmWEg3Ml9OZFlQNF9wRDRBZnBTV0lFM3pydWZVdEN3RjlHYlFhMXBxdFR3cUxYR1BUMEJoeHYxWjZUMWNDLVExaXRTdEVEQVZfcEpyYTZabzJrNFdFNVZsVmZOWmd3YmtKQnMzMWQ2cE5waWxLVHI2TzhNNG1HRWd4MjUyeG1FRDdoVjlvUQ",
+      "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiigFBVV95cUxOVnZfZm5ZUmJKY2N1R3VwSEdRclJBOW5ZTzFkZlJPTnh6dWR0WXBXZUtteVNRdkFuVjBEMXJjZ2FTd3QxZ1UtbTVUWFcwMVlIa1k2YnJQSU9hR0ZwQ19DODFnTmpQRWY3Tzk4bGtRc2UwWnVnamZZQ0xKeTVMUlh5aFF2dFM5ZVNhQ1E",
+      "title": "Wall Street's AI Push Tests Per-Seat Software Pricing",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Wall Street's AI push tests per-seat software pricing - Axios"
+    },
+    {
+      "url": "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "title": "Google to Remove AI Camera Coach Feature From Pixel 10 and Pixel 11 Devices",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Google pulls yet another Pixel AI feature that it hyped at launch"
+    },
+    {
+      "url": "thenextweb.com/news/big-tech-capex-2027-outspend-sp-500",
+      "title": "Five Tech Giants Projected to Reach $1.2 Trillion Capex in 2027, Outspending Rest of S&P 500",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Five tech giants may outspend the rest of the S&P 500 in 2027, FT reports"
+    },
+    {
+      "url": "thenextweb.com/news/power-grid-emergency-coal-plants-data-centres-doe",
+      "title": "U.S. Energy Department Uses Emergency Powers to Keep Coal Plants Open for Data Center Demand",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "US orders old coal plants to stay ready, citing demand from data centres"
+    },
+    {
+      "url": "therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai",
+      "title": "Anyware Robotics Targets 99.9% Industrial Reliability With Physical AI Deployment Engine",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI"
+    },
+    {
+      "url": "finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london",
+      "title": "Third of UK Financial Services Workers Fear AI Skills Gap, Study Finds",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+    },
+    {
+      "url": "statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026",
+      "title": "STAT Highlights Most Influential Clinical AI Evidence Studies of 2026",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence"
+    },
+    {
+      "url": "arxiv.org/abs/2612.45468",
+      "title": "New arXiv Paper Uses Prior-Data Fitted Networks for Method-Agnostic Preference Elicitation",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network"
+    },
+    {
+      "url": "github.com/BitterSecurity/Decepticon",
+      "title": "BitterSecurity's Open-Source Autonomous Red Team Agent Decepticon Gains GitHub Traction",
+      "first_seen": "2026-12-31T05:38:27.560967+00:00",
+      "rss_title": "BitterSecurity/Decepticon"
     }
   ]
 }
