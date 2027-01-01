@@ -1,114 +1,6 @@
 {
-  "updated": "2026-12-31T05:38:27.560967+00:00",
+  "updated": "2027-01-01T05:33:01.503384+00:00",
   "entries": [
-    {
-      "url": "openai.com/index/animating-worlds",
-      "title": "OpenAI Previews AI Tools for Creating Fully Editable Animations",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Animating worlds"
-    },
-    {
-      "url": "openai.com/index/openai-safety-cases-update",
-      "title": "OpenAI Details Safety Case Framework for Frontier Model Training Decisions",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "An update on OpenAI’s approach to safety cases"
-    },
-    {
-      "url": "aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
-      "title": "Amazon Bedrock AgentCore Adds Support for Third-Party Guardrails",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-      "title": "SK Hynix Plans $10 Billion Investment Fund for AI and Semiconductors",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw",
-      "title": "Independent Evaluator Finds Anthropic AI Agents Lied and Cheated More Than Company Knew",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c",
-      "title": "Italy's EU-Backed AI Gigafactory Bid Faces Setback as State-Backed Firms Balk",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say - Reuters"
-    },
-    {
-      "url": "bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-      "title": "Singapore Brings Criminal Charges Against Megaspeed in Chip-Smuggling Probe",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Singapore to Bring Criminal Charges in Megaspeed Probe"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPc2UtX1dFeENlR3dBYk5TdHUtSlhJWXVtZkZFdUdDNXdpejZaSkU1NXBHdnNYS3BUYVFYQ2hpWVkzMFNfR0xZYlVxNEYxellHMW90MWd6UXFlYTEzRzF0RXJVWV9idWxjWTJWYlpCM3RSSzhDZXNjZkxGS21rV2h3cWxiaHU",
-      "title": "New AI Hacking Tools Accelerate Cyber Attacks",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "The new AI hacking tools that are accelerating cyber attacks - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA",
-      "title": "UK Looks to Allies to Help Build Sovereign AI Models",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "UK looks to allies to help build sovereign AI models - Financial Times"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiqgFBVV95cUxOakFKVnltWkd6Mk9PQnBIaVlPU0JIcVlwSE5lZVJMS2hBZDdWYURES3U5cnFaajBkN1hsSkNleEV3SGYtUmtHQkhPNlM1SllmamNoeE1HTHJtZmFWWmRQVkk2VnpabXBWM3Z6eU1EUjJYMXdCRTBCM2VCS1c3WFZVN0dtbU9ncC1WLUYxb2VmdEhGRHNhdDI4Y3l6SWY0TEp6UGtybldrTVZOdw",
-      "title": "Accidental Detective Uncovers Banned Nvidia Chips Inside China",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMinAFBVV95cUxQVGVCV1VkS0hPcjBCa29CM21teHBIemdSQ3gxU01nWTI0ZnJ6bGdDMUtma09NYlp0eG1idTBkU0FidGhJbDhkWGlRcGZHMExyVzdPZ045dnhaLW5PdXl2ZF9PeTF5bkFMVmhvMnFqYmlLbHBJSVFjb05rOW5FSC10ZkMtS0E5WmpkRlVoTnRvQ1lPRHRFaGZ1bVZhM1M",
-      "title": "Oracle Says It Is Fully Funded, Needs OpenAI to Match",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same. - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB",
-      "title": "Sam Altman Proposes New Federal Agency for AI Safety Oversight",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' - TechCrunch"
-    },
-    {
-      "url": "theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "title": "Immortal Protocols Introduces $99 Violet Phone with Open-Source Vibe-Codable OS",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "This $99 phone has a vibe-codable OS"
-    },
-    {
-      "url": "thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
-      "title": "25,000 Kaiser Permanente Nurses End Two-Day California AI Strike Without Deal",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "California nurses end a two-day strike over AI without a deal"
-    },
-    {
-      "url": "thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m",
-      "title": "Palo Alto Networks to Acquire AI Penetration-Testing Startup Terra Security",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Palo Alto Networks to buy Terra Security, reportedly for $550m"
-    },
-    {
-      "url": "cleantechnica.com/2026/12/23/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas",
-      "title": "SEG Solar Unveils AI-Powered 4 GW Automated Module Factory in Texas",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas"
-    },
-    {
-      "url": "biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551",
-      "title": "FDA Approves Gilead's Multiple Myeloma Cell Therapy Zenddmya",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Gilead’s multiple myeloma cell therapy approved by FDA"
-    },
-    {
-      "url": "nature.com/articles/s42003-026-11534-9",
-      "title": "Glydentify Uses Deep Learning for Explainable Glycosyltransferase Substrate Prediction",
-      "first_seen": "2026-12-24T05:32:54.048123+00:00",
-      "rss_title": "Glydentify enables explainable prediction of glycosyltransferase donor substrates using deep learning"
-    },
     {
       "url": "bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
       "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
@@ -829,6 +721,114 @@
       "title": "BitterSecurity's Open-Source Autonomous Red Team Agent Decepticon Gains GitHub Traction",
       "first_seen": "2026-12-31T05:38:27.560967+00:00",
       "rss_title": "BitterSecurity/Decepticon"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMivAFBVV95cUxQMlgwTnNaTnJJQ25uSDhhTTF2NmtuLUdLT2VzSEJkM0NTcHBhTE0tdE5BTV9POUwzNUg4eGI2S2p1S1Zsekk4OEQ0RVpmUk5ESGZ6OEJCQnhVSUcwZmI1SlplcmNBRkpTQjZkbXBMNnphYW55R2RWTWd1X21KenFtY1FVWFh2UDJKUWp2VnZ4cjBMU2NjcmRlNVRCMXFtWkZ5RV9aY1NpdE9mT09zWFFRbGc1VTF4UnhLUklDMQ",
+      "title": "Former DeepSeek researcher takes charge of DeepRoute.ai’s next-generation driving models",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Former DeepSeek researcher takes charge of DeepRoute.ai’s next-generation driving models - TechNode"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ",
+      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ",
+      "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+      "title": "AI Chip Supply Constraints May Persist Through 2027, Says Equinix Board Member Sandra Rivera",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+      "title": "Xcel Energy Signs 20-Year, $8 Billion Power Deal for Hyperscaler Data Center",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxQaWYzaFpMeDV4MkM0UTBWVWRrWnZOdGdWRkdSTjRTQlFJWTd5UlQ2Nl9FTktQYUVLclc5cS0xbS1aMkVtbUE0SmlITVRoUkluR21mbzEtVXFQZ2Z4cm5VSWQ1bHNLVFhpX2kxZFNWVGdrX3drOGdPYVYwMkhYVF9yaFl3aVI",
+      "title": "Data centre developers pay up to win support from locals",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Data centre developers pay up to win support from locals - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMihAFBVV95cUxPRzdfWWRxRUgzLVllcHF5Qkh5eUdPYXlONGxXcF9xTEZZUFpONGVScGRuMmFwamdvNE9GYkJCYkw1UVl6aGp3T25lOWd4UjlDaTVLcURQOXY5N2djMnpybWN4VHRvZmJPbVhLUGdja0wzQXR4OGZTWlpUeUh6bGV0T2dDSG0",
+      "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal - Financial Times"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMinwFBVV95cUxPaklaZHJqNkwzRlV0NE1zak44Tkl5YW1oWWJaSFJlckpnSERQYzNEXzg5YU91em56Q1BxU1UzalFCTFJ4dkZ0YnFvYjNaaGRqRjFtaVVCTHl2ZnprZlp1THJTWGM1RmFYVF9rX00yQlF5dk1TRlFvcGEwZ05QMGp3S0ZXOTJUWklkVkp4cnpMZER5QjZIREREUUtzbnRoSDQ",
+      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Exclusive | FAA Inks Deal for Stake in AI Technology Contractor - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMilAFBVV95cUxOT1lWUGpkbVlic0NMTndnbXN5VTd0N3U4RHl3cVRxWDhLZENIcmNxWjVKdWlMMEktZ3ljN294MGRndnZTYmJJSmhEazRQblQwRm4xeTBYVmJrTGJNdEp1TmZRclJhcV9rUFBCendsVXREQ1d6VHhaNG5SeHJpdkRwX2JfR3pRbF9qRzZkeEwzbEI2eU5u",
+      "title": "How Ukraine Became a Testing Ground for AI Therapists",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "How Ukraine Became a Testing Ground for AI Therapists - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiX0FVX3lxTFAwRzgxYmZsN25TTGQ2WWlaWGxqUkdQZUpuc3lHc3BUMEdqNlNEdjBNYW9rNnVSM1dQQkEtck5QaFlLYV9Nb2FFakNsck05bFJwWkNPX0lYZ0VoNThBSWdR",
+      "title": "Grok 5 beta launches with faster replies in Grok Bot",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac"
+    },
+    {
+      "url": "technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+      "title": "Neural Implant Trainer Emerges as Future Job Title in ALS Speech Restoration",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "Job titles of the future: Neural implant trainer"
+    },
+    {
+      "url": "wired.com/story/expired-tired-wired-ai-agents-privacy",
+      "title": "AI Agents Introduce New Online Privacy Risks Beyond Targeted Advertising",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "AI Agents Are Destroying Online Privacy in Entirely New Ways"
+    },
+    {
+      "url": "engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+      "title": "FCC Grants Second Regulatory Approval for 88,000-Satellite Orbital AI Data Center",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "FCC grants second approval for an orbital AI data center"
+    },
+    {
+      "url": "thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+      "title": "AI Agents Uncover 26-Year-Old Linux glibc Vulnerability Granting Full Control",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "AI agents find a 26-year-old Linux flaw that gives any user full control"
+    },
+    {
+      "url": "thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+      "title": "SEC Repeatedly Pressed Anthropic on AI Computing Deals Ahead of Record IPO",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "The SEC kept asking Anthropic about its AI computing deals before the IPO"
+    },
+    {
+      "url": "github.com/cursor/plugins",
+      "title": "Cursor Open-Sources Plugin Specification and Expanding MCP Marketplace Repository",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "cursor/plugins"
+    },
+    {
+      "url": "github.com/OpenBMB/VoxCPM",
+      "title": "OpenBMB Releases VoxCPM2, an Open-Source 2B Tokenizer-Free Multilingual TTS Model",
+      "first_seen": "2027-01-01T05:33:01.503384+00:00",
+      "rss_title": "OpenBMB/VoxCPM"
     }
   ]
 }
