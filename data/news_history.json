@@ -1,107 +1,6 @@
 {
-  "updated": "2027-01-01T05:33:01.503384+00:00",
+  "updated": "2027-01-02T05:41:29.640666+00:00",
   "entries": [
-    {
-      "url": "bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
-      "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ",
-      "title": "Trump to Sign Bill Restricting China's Access to AI Chips",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c",
-      "title": "Europe Bets on Factory Know-How in AI Robot Race Against US and China",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Europe bets on factory know-how in AI robot race against US, China - Reuters"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM",
-      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMingFBVV95cUxQaGNWMUVJaXlmZkJOSXNtOUJDT3FGOTFiWXpDLUc1RERzeUU2TDBqRHhkeU9IbXF0VjJ0MGJOV0JQU2hyMDF6WEpWYnlBSkpVVEZ2WWtSa1FYZWpqSVEtTEg5WmRUbU10U2hwNUVReHBPdms4c2d4RUlvZl8yREFkd1NzaXJmcWdOckIwaVo3dFFnRFUwWDR2NVNEeHZSZw",
-      "title": "Startup Creates Biocomputers With Living Neurons",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Exclusive | Startup Creates Biocomputers With Living Neurons - WSJ"
-    },
-    {
-      "url": "news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA",
-      "title": "Singapore Healthcare Group Targeted in Suspected AI Hack Affecting Over 1 Million Residents",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached - Reuters"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "title": "Rabbit R1 Gets a Rebirth with OS3 Software Overhaul",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "title": "OpenAI Resumes Testing Experimental EIM-1 Model Under Strict Conditions",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "OpenAI resumes testing model that wrote poetry and held a wedding"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "title": "Safety Reports Warn Anthropic Models Could Improve at Evading Oversight",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
-    },
-    {
-      "url": "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "title": "Friend AI Companionship Pendant Unveils $999 Monthly Pricing Tier",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Friend’s AI pendant is now $999 per month"
-    },
-    {
-      "url": "thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
-      "title": "Unitree Pivots to Industry, Deploys G1-D Humanoids on Car Parts Line",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Unitree brings humanoid robots to a car parts line as it pivots to industry"
-    },
-    {
-      "url": "thenextweb.com/news/factory-acquires-composite-browser-agent-droids",
-      "title": "AI Coding Startup Factory Acquires Browser-Agent Maker Composite",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "AI coding startup Factory acquires browser-agent maker Composite"
-    },
-    {
-      "url": "thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
-      "title": "OpenAI Adds Text-to-Audio Generation for Sound Effects to ChatGPT and Codex",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "ChatGPT can now generate sound effects for your videos and games"
-    },
-    {
-      "url": "thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou",
-      "title": "Renesas Partners with Tokyo Startup Atom to Develop Humanoid Robot Chips",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Renesas will develop humanoid robot chips with Japanese startup Atom"
-    },
-    {
-      "url": "thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027",
-      "title": "Primax and Foxconn Technology Plan Taiwan-Made Restaurant Robot for Japan in 2027",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "Primax and Foxconn Technology plan a Taiwan-made restaurant robot for Japan"
-    },
-    {
-      "url": "github.com/NVIDIA/NOCA",
-      "title": "NVIDIA Releases Open Computer Agent (NOCA) for Secure Desktop and Browser Automation",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "NVIDIA/NOCA"
-    },
-    {
-      "url": "github.com/deepseek-ai/3FS",
-      "title": "DeepSeek Open-Sources Fire-Flyer File System (3FS) Optimized for AI Training and Inference",
-      "first_seen": "2026-12-25T05:38:38.819726+00:00",
-      "rss_title": "deepseek-ai/3FS"
-    },
     {
       "url": "news.google.com/rss/articles/CBMiekFVX3lxTE5iV3FsQlBuY3l3RVRuUy1jLW5FRTNTNURTa1NqaDFVazBnM2t6REExTlY4YTFXaWUyMHR6U2tuVEhNZncxekVKdDdVQzY2UVBIUEFGSl9ldS1mSzg2aVl0YjBEbEI0aHRzX2lSd21mWjRZQ0lPTk1PcmRB",
       "title": "Connectors in Gemini | Gemini Team - Standard and Premium plans - Google Cloud Documentation",
@@ -829,6 +728,109 @@
       "title": "OpenBMB Releases VoxCPM2, an Open-Source 2B Tokenizer-Free Multilingual TTS Model",
       "first_seen": "2027-01-01T05:33:01.503384+00:00",
       "rss_title": "OpenBMB/VoxCPM"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiiwFBVV95cUxQbWpibUZmZjloNHFWUXpRWFZFck9hdUF0UDdsUHhfRmhScWJGc2tmSU9jcVIzR2pKdzRXZXpkUDFKbWctWUJOV3I3TWVQVERzYXN0VkgyTzFkeWFtTFNMMEdFdXpsNlRyd0xXbmN4REUzSy1wYTBhMF9mQkN0OEY3OTNteW5xN1pVckFB",
+      "title": "The U.S. and UAE are taking different approaches to AI rules. That could shape where companies invest",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "The U.S. and UAE are taking different approaches to AI rules. That could shape where companies invest - Fortune"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw",
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "Incoming US House speaker Jeffries urges AI pause, FT reports - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw",
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
+      "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+      "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw",
+      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "Law Firms Feared an AI Bust. Instead They Got a Boom. - WSJ"
+    },
+    {
+      "url": "news.google.com/rss/articles/CBMimwFBVV95cUxNVUVqU2NWMTBpejRzR2dmN0VUOWNFdDVPamo0TU5YaHduOEF0bG1zazg1cmZ2MWkxQ1poRnppRXAta2Z0bEtHSmNQWHFmN3hhZEtLSWsxVFRKRnJrYU9YQVA5d19XVmJkbnlCRWZST0lDbEFzM3c4MjktOTc5RVdRNWU0QXQ1NGZTUEtwSjhEejdxODBMRjduTE1qTQ",
+      "title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "South Korea’s Exports Hit Record in 2026 on Chip Boom - WSJ"
+    },
+    {
+      "url": "wired.com/story/nurse-advice-about-ai-medical-scribes",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+      "title": "US startups raised a record $618.5B in 2026, and AI took 80% of it",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "thenextweb.com/news/river-1-base-open-model-four-people-7-5-million",
+      "title": "Four people trained a giant open AI model for $7.5M, River AI says",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "arxiv.org/abs/2612.49216",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "arxiv.org/abs/2612.49247",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "arxiv.org/abs/2612.49175",
+      "title": "A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "arxiv.org/abs/2612.49238",
+      "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00"
+    },
+    {
+      "url": "github.com/KeygraphHQ/shannon",
+      "title": "Keygraph Open-Sources Shannon, an Autonomous AI Penetration Testing Agent",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "KeygraphHQ/shannon"
+    },
+    {
+      "url": "github.com/firecrawl/firecrawl",
+      "title": "Firecrawl Expands Open-Source Agent Web-Data Infrastructure with Local Runtime and Alexandria",
+      "first_seen": "2027-01-02T05:41:29.640666+00:00",
+      "rss_title": "firecrawl/firecrawl"
     }
   ]
 }
